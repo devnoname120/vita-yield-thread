@@ -1,0 +1,6 @@
+run_dir=yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z
+active-config.txt size=770 sha256=5b58795ccbb810557b15ea31c76539cb507e86b65459d26889385394205a9ae9
+active-vita-yield-thread.suprx size=8154 sha256=f85e7d5b79fc24eceb73f8a00562f81cdd85841e1ef1b89ad2a188e33fc6a64a
+installed-eboot.bin size=59140 sha256=63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323
+vita-yield-plugin-results.json size=5174 sha256=f0e6dfff41f8d4ff901aa6f44c42b7d017e469d6076db06df24fe76cc6385e44
+vita-yield-plugin-summary.txt size=1075 sha256=00a6380e04bb2e10bf29a5362306da39a7995c86f32bf75d82ea2148abede8c0

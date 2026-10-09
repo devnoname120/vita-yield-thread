@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-09 09:10:00 UTC",
+  "status": "CORRECTED_ARTIFACTS_DEPLOYED_NOT_HARDWARE_RETESTED",
+  "authorization": "CONTINUATION_OF_USER_AUTHORIZED_VYRP00001_DEPLOYMENT",
+  "root_cause": {
+    "hardware_core_sha256": "0357352b3c9ef1740c61ec632113b8c477657b9eca9a9e67e63ddca675b5ee4e",
+    "exception": "prefetch abort, page translation fault",
+    "pc": "0x00000000",
+    "lr": "0x81021401",
+    "call_site": "vyrPluginSourceIdentity weak import at linked 0x810013fc",
+    "tty": "Library not found: [SceLibc, ver=1]",
+    "failed_suprx_sha256": "9ed1297c3e3e99478cfd482fc81705168136f747728572ac2e590c5c5c0f354e",
+    "failed_eboot_sha256": "dd3d4a5ff3cde4d97b9c65d1faa8c0e8361a0da40df159ce65a8d9d98678d8de",
+    "failed_vpk_sha256": "c693a2db94843a015ae1699c358bde7a95636dec9e089119b0dc1dfd3d583c51"
+  },
+  "fix": {
+    "description": "Remove the unavailable SceLibc imports by using a plugin-only 64-entry static relay pool and explicit initialization.",
+    "plugin_source_identity": "ebd68c1c25a174a731083dd5a5663886b4275fe8afaedde58bd61a0352fae930",
+    "harness_source_identity": "ceda1872d0271109066ff8a0258d2133883ec70b16c43945f106ad15991c4356",
+    "scelibc_imports": 0,
+    "complete_local_verifier_runs": 2,
+    "relay_pool_regression": "PASS",
+    "frontend_pool_asan_ubsan": "PASS",
+    "frontend_pool_tsan": "PASS"
+  },
+  "active_remote_files": {
+    "config": {
+      "path": "ur0:tai/config.txt",
+      "size": 770,
+      "sha256": "5b58795ccbb810557b15ea31c76539cb507e86b65459d26889385394205a9ae9"
+    },
+    "suprx": {
+      "path": "ur0:tai/vita-yield-thread.suprx",
+      "size": 8154,
+      "sha256": "f85e7d5b79fc24eceb73f8a00562f81cdd85841e1ef1b89ad2a188e33fc6a64a",
+      "download_cmp": "PASS"
+    },
+    "installed_eboot": {
+      "path": "ux0:/app/VYRP00001/eboot.bin",
+      "size": 59140,
+      "sha256": "63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323",
+      "download_cmp": "PASS"
+    },
+    "vpk": {
+      "path": "ux0:/0VPK/vita-yield-plugin-test.vpk",
+      "size": 55715,
+      "sha256": "30556f26b3ae48bc25480c5b03148acbe91896c298b76bb6e3441b8d48302dbc",
+      "download_cmp": "PASS"
+    }
+  },
+  "rollback_files": {
+    "suprx": "ur0:/tai/vita-yield-thread.suprx.scelibc-crash-20261009T090755Z",
+    "eboot": "ux0:/app/VYRP00001/eboot.bin.scelibc-crash-20261009T090755Z",
+    "vpk": "ux0:/0VPK/vita-yield-plugin-test.vpk.scelibc-crash-20261009T090755Z"
+  },
+  "config_changed_in_this_update": false,
+  "reports_before_retest": {
+    "ux0:/data/vita-yield-plugin-results.json": "ABSENT",
+    "ux0:/data/vita-yield-plugin-summary.txt": "ABSENT"
+  },
+  "next_action": "Launch VYRP00001 once and retrieve the fresh reports or a new core dump."
+}

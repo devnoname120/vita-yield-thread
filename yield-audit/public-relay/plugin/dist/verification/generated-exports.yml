@@ -1,0 +1,15 @@
+modules:
+  vita_yield_thread:
+    nid: 0x1a78c13f
+    libraries:
+      VitaYieldThreadPlugin:
+        nid: 0x27698507
+        kernel: false
+        version: 0x1
+        functions:
+          vitaYieldThread: 0xa94ea885
+          vitaYieldThreadEx: 0x51d4be2a
+          vitaYieldThreadCleanup: 0xf1a4e65a
+          vitaYieldThreadHasRelay: 0x658ee960
+          vitaYieldThreadLiveCount: 0x5c8afb41
+          vyrPluginSourceIdentity: 0x11e97999

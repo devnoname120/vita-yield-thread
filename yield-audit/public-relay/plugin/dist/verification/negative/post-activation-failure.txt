@@ -1,0 +1,1 @@
+Assertion failed: (module_start(0, NULL) == SCE_KERNEL_START_SUCCESS), function main, file plugin_lifetime_tests.c, line 120.

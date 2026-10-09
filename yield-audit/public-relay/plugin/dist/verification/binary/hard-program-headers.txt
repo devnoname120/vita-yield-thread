@@ -1,0 +1,14 @@
+
+Elf file type is EXEC (Executable file)
+Entry point 0x810000cd
+There are 2 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x001000 0x81000000 0x81000000 0x01069 0x01069 R E 0x1000
+  LOAD           0x003000 0x81010000 0x81010000 0x00000 0x0041c RW  0x1000
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .text .vitalink.fstubs.taihen .vitalink.fstubs.SceLibKernel .vitalink.fstubs.SceThreadmgr .vitalink.fstubs.SceThreadmgrCoredumpTime .vitalink.fstubs.SceLibc .rodata 
+   01     .data .persistent .bss 

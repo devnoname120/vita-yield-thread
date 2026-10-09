@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-08 21:18:28 UTC",
+  "operation": "DEVICE_RUN_RETRIEVAL_AND_SOURCE_BOUND_VERIFICATION",
+  "host": "192.168.1.146",
+  "service": "Vita Companion FTP",
+  "port": 1337,
+  "title_id": "VYRL00001",
+  "launch_initiated_by": "user",
+  "command_port_used": false,
+  "results_remote_path": "ux0:/data/vita-yield-relay-results.json",
+  "summary_remote_path": "ux0:/data/vita-yield-relay-summary.txt",
+  "results_path": "yield-audit/public-relay/device-harness/dist/verification/device-run-3-results.json",
+  "results_sha256": "d721795c65b93a623d703296a8eca46085d4da13d2ff1d2bfe90467f60e34b60",
+  "summary_path": "yield-audit/public-relay/device-harness/dist/verification/device-run-3-summary.txt",
+  "summary_sha256": "cf6ba992365a873279396f078a56883ef2432c8a04d3ab4292b9ce637edd5e2a",
+  "relay_source_sha256": "7f791865c1cae9a45013b5b17f9d4457382e0f4f895c17c6219f4bad5f05a3df",
+  "harness_source_sha256": "5f1c1fbcc7537b084f41732e3aa8e83316bd408d3c825f75769d5f2d75bb3454",
+  "hardfp_elf_sha256": "763559d3e552de6d7257b4365de01f99e4f9082226a96129959527720994c4a9",
+  "self_sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c",
+  "vpk_sha256": "3f427e15ed90b391ad350860625deafc34f384d4f9a2ecdf746cf20313a39845",
+  "installed_eboot_remote_path": "ux0:/app/VYRL00001/eboot.bin",
+  "installed_eboot_size_bytes": 59649,
+  "installed_eboot_sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c",
+  "installed_eboot_byte_for_byte_verification": "PASS",
+  "report_matches_build_source_identities": true,
+  "overall_pass": true,
+  "fatal_error": 0,
+  "tests_passed": 9,
+  "tests_total": 9,
+  "affinity_drift_expected": -28675,
+  "affinity_drift_observed": -28675,
+  "equal_trace": [
+    0,
+    1,
+    2
+  ],
+  "round_trace_entries": 192,
+  "round_trace_validation": "EXACT_0_1_2_CYCLE_PASS",
+  "timing_us": {
+    "baseline": {
+      "count": 1000,
+      "minimum_us": 2,
+      "median_us": 2,
+      "p95_us": 3,
+      "p99_us": 3,
+      "maximum_us": 67,
+      "mean_us": 2
+    },
+    "relay": {
+      "count": 1000,
+      "minimum_us": 90,
+      "median_us": 92,
+      "p95_us": 97,
+      "p99_us": 117,
+      "maximum_us": 221,
+      "mean_us": 93,
+      "adjusted_mean": 91
+    },
+    "delay_request_200us": {
+      "count": 256,
+      "minimum_us": 231,
+      "median_us": 373,
+      "p95_us": 525,
+      "p99_us": 654,
+      "maximum_us": 710,
+      "mean_us": 376,
+      "adjusted_mean": 374
+    }
+  },
+  "structural_verification": "PASS"
+}

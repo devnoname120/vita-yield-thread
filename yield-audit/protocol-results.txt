@@ -1,0 +1,17 @@
+test_alignment_is_a_checked_precondition (__main__.ProtocolChecks.test_alignment_is_a_checked_precondition) ... ok
+test_all_cancel_positions_in_next_hook (__main__.ProtocolChecks.test_all_cancel_positions_in_next_hook) ... ok
+test_cancel_does_not_clear_another_thread_or_claimed_request (__main__.ProtocolChecks.test_cancel_does_not_clear_another_thread_or_claimed_request) ... ok
+test_idle_slots_do_not_establish_module_unload_safety (__main__.ProtocolChecks.test_idle_slots_do_not_establish_module_unload_safety) ... ok
+test_next_thread_can_yield_before_original_returns (__main__.ProtocolChecks.test_next_thread_can_yield_before_original_returns) ... ok
+test_notifier_bailout_cancels_unconsumed_request (__main__.ProtocolChecks.test_notifier_bailout_cancels_unconsumed_request) ... ok
+test_prepare_before_publish_has_no_reference_window (__main__.ProtocolChecks.test_prepare_before_publish_has_no_reference_window) ... ok
+test_preselection_can_orphan_an_already_dequeued_thread (__main__.ProtocolChecks.test_preselection_can_orphan_an_already_dequeued_thread) ... ok
+test_resumed_caller_keeps_origin_slot_across_migration (__main__.ProtocolChecks.test_resumed_caller_keeps_origin_slot_across_migration) ... ok
+test_selecting_after_remote_drain_keeps_every_thread_reachable (__main__.ProtocolChecks.test_selecting_after_remote_drain_keeps_every_thread_reachable) ... ok
+test_spurious_weak_cancel_is_not_a_valid_completion_test (__main__.ProtocolChecks.test_spurious_weak_cancel_is_not_a_valid_completion_test) ... ok
+test_taihen_reference_publication_window (__main__.ProtocolChecks.test_taihen_reference_publication_window) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

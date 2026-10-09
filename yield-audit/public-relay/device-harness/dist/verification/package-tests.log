@@ -1,0 +1,11 @@
+test_embedded_identity_check (verify_package_tests.VerifyPackageTests.test_embedded_identity_check) ... ok
+test_harness_source_identity_uses_declared_order (verify_package_tests.VerifyPackageTests.test_harness_source_identity_uses_declared_order) ... ok
+test_parse_sfo_strings (verify_package_tests.VerifyPackageTests.test_parse_sfo_strings) ... ok
+test_rejects_bad_sfo_bounds (verify_package_tests.VerifyPackageTests.test_rejects_bad_sfo_bounds) ... ok
+test_rejects_traversal_duplicate_missing_and_mismatched_eboot (verify_package_tests.VerifyPackageTests.test_rejects_traversal_duplicate_missing_and_mismatched_eboot) ... ok
+test_valid_archive (verify_package_tests.VerifyPackageTests.test_valid_archive) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK

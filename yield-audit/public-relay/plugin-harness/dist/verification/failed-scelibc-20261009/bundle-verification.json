@@ -1,0 +1,156 @@
+{
+  "schema": 2,
+  "timestamp_utc": "2026-10-09 00:22:23 UTC",
+  "status": "PASS_LOCAL_NOT_DEPLOYED",
+  "scope": "Source-bound per-title yield SUPRX plus VYRP00001 integration and multithread benchmark VPK",
+  "plugin_source_identity": "9572ec8ed3f2154afa21154726a3c37d6daddbe1515d5b72e6f28e9322fa8bd2",
+  "harness_source_identity": "ceda1872d0271109066ff8a0258d2133883ec70b16c43945f106ad15991c4356",
+  "artifacts": {
+    "vita-yield-plugin-test.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.elf",
+      "size": 131512,
+      "sha256": "0cb17805b734a8d7e625c778c83255c51fe42b4a42d23dce2ec63eb3732f4cbd"
+    },
+    "vita-yield-plugin-test.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.velf",
+      "size": 162814,
+      "sha256": "29dfe65ba7d316a4eb110fed57a7d511fdd6131a0da83241844a967b9e952394"
+    },
+    "vita-yield-plugin-test.self": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.self",
+      "size": 59140,
+      "sha256": "dd3d4a5ff3cde4d97b9c65d1faa8c0e8361a0da40df159ce65a8d9d98678d8de"
+    },
+    "vita-yield-plugin-test.vpk": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.vpk",
+      "size": 55738,
+      "sha256": "c693a2db94843a015ae1699c358bde7a95636dec9e089119b0dc1dfd3d583c51"
+    },
+    "vita-yield-plugin-test-softfp.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test-softfp.elf",
+      "size": 121684,
+      "sha256": "8e61f3976ba3875f3c90195ffd421e91ecccd3592d250c75d77f59b17dda6253"
+    },
+    "vita-yield-thread.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.elf",
+      "size": 20452,
+      "sha256": "334e4b20e5d44a328b44f6fe8c63123543823906482b8ada53d362d8e497c896"
+    },
+    "vita-yield-thread.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.velf",
+      "size": 23797,
+      "sha256": "57da9b5aaa7522dc744657d9e67275577e0ce24d2c994c92e9eadf16db46a328"
+    },
+    "vita-yield-thread.suprx": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.suprx",
+      "size": 8010,
+      "sha256": "9ed1297c3e3e99478cfd482fc81705168136f747728572ac2e590c5c5c0f354e"
+    },
+    "vita-yield-thread-softfp.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.elf",
+      "size": 20452,
+      "sha256": "cf2408eb010dd65a3eabd17896777f617cb325a11db08e15deab54ba3c7dfbd2"
+    },
+    "vita-yield-thread-softfp.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.velf",
+      "size": 23797,
+      "sha256": "2b166403ad442e0b1036a0b665d952de63a6cd22883bdc8cc1feb69457fade42"
+    },
+    "vita-yield-thread-softfp.suprx": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.suprx",
+      "size": 8012,
+      "sha256": "7f840b2810b7587d0ac5675c5256102c959215844f2b876dab8ff665d4aa374d"
+    },
+    "libvita_yield_thread_stub_weak.a": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/libvita_yield_thread_stub_weak.a",
+      "size": 5612,
+      "sha256": "83296609920c855403de7317459b4baec4becafec855970d92eb170f8e41d78c"
+    },
+    "plugin-harness-verification.json": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/plugin-harness-verification.json",
+      "size": 4712,
+      "sha256": "d6e0204b62e2257dd697b1f0e3ba813ab1e80b1e4e62070fd3fa16245817a9dc"
+    },
+    "config.txt.sample": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/config.txt.sample",
+      "size": 43,
+      "sha256": "bb3b9f816931ed3285733b10fb7bbc03e5c62a1103759cd37529d96754fcfa05"
+    }
+  },
+  "plugin_imports": {
+    "archive": {
+      "library_nid": "0x27698507",
+      "weak_functions": 6,
+      "function_nids": [
+        "0xa94ea885",
+        "0x51d4be2a",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "elf": {
+      "library_nid": "0x27698507",
+      "weak_functions": 5,
+      "function_nids": [
+        "0xa94ea885",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "velf": {
+      "offset": 70344,
+      "size": 52,
+      "version": 1,
+      "flags": "0x0008",
+      "function_count": 5,
+      "library_nid": "0x27698507"
+    },
+    "resolution": "WEAK_DEFERRED_UNTIL_TITLE_PLUGIN_EXPORT_REGISTRATION"
+  },
+  "verification": {
+    "plugin_local_verifier": "PASS",
+    "plugin_report_asan_ubsan": "PASS",
+    "package_verifier_tests": 8,
+    "scheduler_model_owner_counts": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scheduler_model": "PASS",
+    "lower_priority_helper_counterexample": "REPRODUCED",
+    "hardfp_vpk_build": "PASS",
+    "softfp_elf_link": "PASS",
+    "strict_analyzer": "PASS",
+    "package_and_source_identity": "PASS",
+    "weak_import_archive_elf_velf": "PASS",
+    "strong_import_negative_baseline": "REJECTED",
+    "strong_undefined_symbols": 0,
+    "external_atomic_runtime_references": 0,
+    "embedded_device_or_deployment_strings": 0
+  },
+  "reports_when_run": [
+    "ux0:/data/vita-yield-plugin-results.json",
+    "ux0:/data/vita-yield-plugin-summary.txt"
+  ],
+  "title_id": "VYRP00001",
+  "config_sample": "yield-audit/public-relay/plugin-harness/dist/config.txt.sample",
+  "negative_evidence": [
+    "verification/negative/strong-import-package-rejected.txt",
+    "verification/negative/missing-import-verifier-red.log",
+    "verification/negative/missing-deployment-marker-verifier-red.log"
+  ],
+  "deployment": "NOT_PERFORMED",
+  "hardware_not_verified": [
+    "SUPRX import-hook activation on PS Vita",
+    "weak title-plugin import resolution through taiHEN on PS Vita",
+    "plugin source-identity import resolution on PS Vita",
+    "one-call frontend first and steady-state latency",
+    "one-to-four-owner fairness, throughput and cleanup accounting",
+    "pass-through and multi-affinity fallback behavior through taiHEN"
+  ]
+}

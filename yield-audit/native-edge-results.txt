@@ -1,0 +1,39 @@
+{
+  "scope": "Native drain/migration checks with deterministic, sequential CPU interleavings.\n\nCPU identity, time, locks and signalling are modeled. Native queue producers,\ndraining, selection and the private switch execute; hardware SMP is not emulated.\n",
+  "results": [
+    {
+      "firmware": "3.60",
+      "drain_cases": 424,
+      "migration_cases": 192,
+      "cache_cases": {
+        "cached_current_preserved": 24,
+        "explicit_invalidation_rotates": 24
+      },
+      "late_arrival_cases": 192,
+      "rejected_preselection_orphans": 16,
+      "native_drains": 1256,
+      "native_tail_calls": 1528,
+      "native_pending_calls": 664,
+      "switch_invocations": 1240,
+      "forced_trylock_failures": 336,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "drain_cases": 424,
+      "migration_cases": 192,
+      "cache_cases": {
+        "cached_current_preserved": 24,
+        "explicit_invalidation_rotates": 24
+      },
+      "late_arrival_cases": 192,
+      "rejected_preselection_orphans": 16,
+      "native_drains": 1256,
+      "native_tail_calls": 1528,
+      "native_pending_calls": 664,
+      "switch_invocations": 1240,
+      "forced_trylock_failures": 336,
+      "status": "PASS"
+    }
+  ]
+}

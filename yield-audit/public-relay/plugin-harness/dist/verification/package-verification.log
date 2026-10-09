@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "expected": {
+    "TITLE_ID": "VYRP00001",
+    "TITLE": "Vita Yield Plugin Test",
+    "APP_VER": "01.00"
+  },
+  "package": {
+    "entries": [
+      "eboot.bin",
+      "sce_sys/param.sfo"
+    ],
+    "eboot_sha256": "63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323",
+    "sfo_sha256": "0c1fe0c6ceb7690ab0b0ece66c5294714dc81d54e12752093c50991caa9c1d87",
+    "sfo": {
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 32768,
+      "ATTRIBUTE2": 0,
+      "ATTRIBUTE_MINOR": 16,
+      "BOOT_FILE": "",
+      "CATEGORY": "gd",
+      "CONTENT_ID": "",
+      "EBOOT_APP_MEMSIZE": 0,
+      "EBOOT_ATTRIBUTE": 0,
+      "EBOOT_PHY_MEMSIZE": 0,
+      "LAREA_TYPE": 0,
+      "NP_COMMUNICATION_ID": "",
+      "PARENTAL_LEVEL": 0,
+      "PSP2_DISP_VER": "00.000",
+      "PSP2_SYSTEM_VER": 0,
+      "STITLE": "Vita Yield Plugin Test",
+      "TITLE": "Vita Yield Plugin Test",
+      "TITLE_ID": "VYRP00001",
+      "VERSION": "00.00",
+      "_version": 257
+    }
+  },
+  "artifacts": {
+    "vpk": {
+      "path": "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/.reverse-tmp/vyr-plugin-harness-crash-fix-2.nCqgFt/hard/vita-yield-plugin-test.vpk",
+      "size": 55715,
+      "sha256": "30556f26b3ae48bc25480c5b03148acbe91896c298b76bb6e3441b8d48302dbc"
+    },
+    "self": {
+      "path": "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/.reverse-tmp/vyr-plugin-harness-crash-fix-2.nCqgFt/hard/vita-yield-plugin-test.self",
+      "size": 59140,
+      "sha256": "63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323"
+    },
+    "elf": {
+      "path": "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/.reverse-tmp/vyr-plugin-harness-crash-fix-2.nCqgFt/hard/vita-yield-plugin-test",
+      "size": 131512,
+      "sha256": "9abe0ec2f84d7a0ca29aaaa6013953ed0bdcacf72f16388c807a59ef98022dba"
+    },
+    "velf": {
+      "path": "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/.reverse-tmp/vyr-plugin-harness-crash-fix-2.nCqgFt/hard/vita-yield-plugin-test.velf",
+      "size": 162814,
+      "sha256": "75f0303e02a530a630307cfd842fc7ba9fe9aa9ecaeb11cbb1041b8d6077b24c"
+    },
+    "plugin_stub": {
+      "path": "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/.reverse-tmp/vyr-plugin-harness-crash-fix-2.nCqgFt/plugin/hard/libvita_yield_thread_stub_weak.a",
+      "size": 5612,
+      "sha256": "1a3af1717cffff37a947888ffd64244d7351cef8ca54e51334c7849bba43cfff"
+    }
+  },
+  "sources": {
+    "plugin_sha256": "ebd68c1c25a174a731083dd5a5663886b4275fe8afaedde58bd61a0352fae930",
+    "harness_sha256": "ceda1872d0271109066ff8a0258d2133883ec70b16c43945f106ad15991c4356",
+    "files": {
+      "CMakeLists.txt": "635445b83112e107f926a375453ca7abb06a98d63179790ea7574675a22cd680",
+      "main.c": "28831fbe573310ca8b87a1c90a6b79b22680d4c6a7974e83cb96c6b35bf35698",
+      "plugin_tests.c": "653f70334fbb4edb87c254b7368c68736c6bd74125eb092c6723783bffe6da98",
+      "plugin_tests.h": "e2d65d3b31e6e3ffb5200f90cf729044ae7b95045094235f8569680360da3117",
+      "plugin_report.c": "77208801223e4e34207c260ded99c9ae07a956fc9b367547cb35a7e380292ee9",
+      "plugin_report.h": "dd1aa0f26ae3860a6537b0ffdb99450b7f252c562def9c0bb1af5ae67c688553",
+      "../device-harness/harness_core.c": "27b8aebda753c3c1aa82ce6f5d24877a8e474e9dbdd963ee5f64550e7a3bdb92",
+      "../device-harness/harness_core.h": "42e49dcc21939df9b09877c7d0284e4d16527b8a882b55011c2bb0f1ed4cc1cf",
+      "../plugin/vita_yield_thread_plugin.h": "6f61de5564301456f5b2c6d62c26b444bc2d1a1b2ebe05e0b0a79d35dfecc6bb"
+    }
+  },
+  "plugin_imports": {
+    "archive": {
+      "library_nid": "0x27698507",
+      "weak_functions": 6,
+      "function_nids": [
+        "0xa94ea885",
+        "0x51d4be2a",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "elf": {
+      "library_nid": "0x27698507",
+      "weak_functions": 5,
+      "function_nids": [
+        "0xa94ea885",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "velf": {
+      "offset": 70344,
+      "size": 52,
+      "version": 1,
+      "flags": "0x0008",
+      "function_count": 5,
+      "library_nid": "0x27698507"
+    },
+    "resolution": "WEAK_DEFERRED_UNTIL_TITLE_PLUGIN_EXPORT_REGISTRATION"
+  },
+  "deployment_markers": "ABSENT",
+  "deployment": "NOT_PERFORMED"
+}

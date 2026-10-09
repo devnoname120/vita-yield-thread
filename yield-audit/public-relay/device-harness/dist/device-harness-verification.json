@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "status": "PASS",
+  "expected": {
+    "TITLE_ID": "VYRL00001",
+    "TITLE": "Vita Yield Relay Test",
+    "APP_VER": "01.00"
+  },
+  "package": {
+    "entries": [
+      "eboot.bin",
+      "sce_sys/param.sfo"
+    ],
+    "eboot_sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c",
+    "sfo_sha256": "ce1ee4f66a9d173b789a91d3aa3d6ff53ae735ebe7176533bb131d57e57eed75",
+    "sfo": {
+      "APP_VER": "01.00",
+      "ATTRIBUTE": 32768,
+      "ATTRIBUTE2": 0,
+      "ATTRIBUTE_MINOR": 16,
+      "BOOT_FILE": "",
+      "CATEGORY": "gd",
+      "CONTENT_ID": "",
+      "EBOOT_APP_MEMSIZE": 0,
+      "EBOOT_ATTRIBUTE": 0,
+      "EBOOT_PHY_MEMSIZE": 0,
+      "LAREA_TYPE": 0,
+      "NP_COMMUNICATION_ID": "",
+      "PARENTAL_LEVEL": 0,
+      "PSP2_DISP_VER": "00.000",
+      "PSP2_SYSTEM_VER": 0,
+      "STITLE": "Vita Yield Relay Test",
+      "TITLE": "Vita Yield Relay Test",
+      "TITLE_ID": "VYRL00001",
+      "VERSION": "00.00",
+      "_version": 257
+    }
+  },
+  "artifacts": {
+    "vpk": {
+      "path": "yield-audit/public-relay/device-harness/dist/vita-yield-relay-device-test.vpk",
+      "size": 56179,
+      "sha256": "3f427e15ed90b391ad350860625deafc34f384d4f9a2ecdf746cf20313a39845"
+    },
+    "self": {
+      "path": "yield-audit/public-relay/device-harness/dist/vita-yield-relay-device-test.self",
+      "size": 59649,
+      "sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c"
+    },
+    "elf": {
+      "path": "yield-audit/public-relay/device-harness/dist/vita-yield-relay-device-test.elf",
+      "size": 131184,
+      "sha256": "763559d3e552de6d7257b4365de01f99e4f9082226a96129959527720994c4a9"
+    },
+    "relay_source": {
+      "path": "yield-audit/public-relay/vita_yield_relay.c",
+      "size": 10524,
+      "sha256": "7f791865c1cae9a45013b5b17f9d4457382e0f4f895c17c6219f4bad5f05a3df"
+    }
+  },
+  "sources": {
+    "harness_sha256": "5f1c1fbcc7537b084f41732e3aa8e83316bd408d3c825f75769d5f2d75bb3454",
+    "files": {
+      "CMakeLists.txt": "d47e49bdf0d04bc69416b1ddcdaf330ac707f34094d9267dbddf04ecc424c7b2",
+      "main.c": "9b0c75f0cecf09ed5e59df2ec19cce41fda6803fe06d09f44caa0cdbae490acd",
+      "vita_tests.c": "980054556c98fc83b3a121ccf64f7643bbc39ed36519be1c1c4a351b2098c2c8",
+      "vita_tests.h": "323fc78cf901b4862647b39aa68e0fbed40ad38992ecf2f36c8310030782f81a",
+      "device_report.c": "12bf2aee6dc02ef126f85a501e86b753e2fbe719b5fb5d2e43a6304dce1a57e8",
+      "device_report.h": "c7489b71ca19a11f9ada7aa8c07336ba14fab473929c58a67e4382b76c4bd2d8",
+      "harness_core.c": "27b8aebda753c3c1aa82ce6f5d24877a8e474e9dbdd963ee5f64550e7a3bdb92",
+      "harness_core.h": "42e49dcc21939df9b09877c7d0284e4d16527b8a882b55011c2bb0f1ed4cc1cf",
+      "../vita_yield_relay.c": "7f791865c1cae9a45013b5b17f9d4457382e0f4f895c17c6219f4bad5f05a3df",
+      "../vita_yield_relay.h": "07df89a374b9915d9f01caf78d581cde0a271e796f89bcff4acde639e263f940"
+    }
+  },
+  "deployment": "BUILD_ONLY; SEE verification/device-run-3-verification.json FOR HARDWARE EXECUTION"
+}

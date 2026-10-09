@@ -1,0 +1,38 @@
+#0   0x400100f3 vita_yield_thread complete
+    seg1 0x810a4000-0x810a5378 r-x 4.9 KiB
+    seg2 0x81093000-0x8109341c rw- 1.0 KiB
+#1   0x4001001f SceAppUtil complete
+    seg1 0x81098190-0x810a20f4 r-x 39.8 KiB
+    seg2 0x81092160-0x810921d0 rw- 112 B
+#2   0x4001001d SceLibPvf complete
+    seg1 0xe0146fa0-0xe0156eb4 r-x 63.8 KiB
+    seg2 0xe001f600-0xe001f608 rw- 8 B
+#3   0x4001001b SceLibft2 complete
+    seg1 0xe00c33f0-0xe01142f4 r-x 323.8 KiB
+    seg2 0xe003ce40-0xe003d134 rw- 756 B
+#4   0x40010019 SceLibDbg complete
+    seg1 0xe006fd00-0xe00702b4 r-x 1.4 KiB
+    seg2 0xe001e9a0-0xe001ea2c rw- 140 B
+#5   0x40010017 SceCommonDialog complete
+    seg1 0xe01a2900-0xe01b1dc8 r-x 61.2 KiB
+    seg2 0xe004afb0-0xe004b2d1 rw- 801 B
+#6   0x40010015 SceShellSvc complete
+    seg1 0xe01806b0-0xe0192cc4 r-x 73.5 KiB
+    seg2 0xe003e940-0xe003f229 rw- 2.2 KiB
+#7   0x40010013 SceGxm complete
+    seg1 0xe008eff0-0xe00b2cf4 r-x 143.3 KiB
+    seg2 0xe001c260-0xe001c98c rw- 1.8 KiB
+#8   0x40010011 SceGpuEs4User complete
+    seg1 0xe0060f80-0xe0063784 r-x 10.0 KiB
+    seg2 0xe001bc00-0xe001bc3c rw- 60 B
+#9   0x4001000f SceAvcodecUser complete
+    seg1 0xe0052bd0-0xe00550c0 r-x 9.2 KiB
+#10  0x4001000d SceDriverUser complete
+    seg1 0xe0028040-0xe0037214 r-x 60.5 KiB
+    seg2 0xe00405b0-0xe00494f0 rw- 35.8 KiB
+#11  0x4001000b SceLibKernel complete
+    seg1 0xe0001e50-0xe0010728 r-x 58.2 KiB
+    seg2 0xe001a400-0xe001a448 rw- 72 B
+#12  0x40010001 vita-yield-plugin-test complete
+    seg1 0x81020000-0x810305b8 r-x 65.4 KiB
+    seg2 0x810c0000-0x8111b720 rw- 365.8 KiB

@@ -1,0 +1,247 @@
+{
+  "scope": "Compiled entry and native switch tests; context transfer is initially modeled.\n\nA modeled save/restore validates the wrapper ABI, not MMU, VFP, IRQ delivery,\nor the native exception-return implementation. No device is modified.\n",
+  "results": [
+    {
+      "firmware": "3.60",
+      "no_peer_cases": 72,
+      "rejection_cases": 116,
+      "rotation_cases": [
+        {
+          "cpu": 0,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        }
+      ],
+      "migration_resumptions": 96,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "no_peer_cases": 72,
+      "rejection_cases": 116,
+      "rotation_cases": [
+        {
+          "cpu": 0,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 0,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 1,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 2,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 64,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 128,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 251,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        },
+        {
+          "cpu": 3,
+          "priority": 252,
+          "schedule": "ABCABCABC",
+          "resumed_calls": 5,
+          "suspended_calls": 3
+        }
+      ],
+      "migration_resumptions": 96,
+      "status": "PASS"
+    }
+  ]
+}

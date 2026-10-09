@@ -1,0 +1,77 @@
+{
+  "scope": "Run native 3.60/3.65 context-save/restore instructions through exception return.\n\nPMU/debug coprocessor state, CPU identity, time and locks are modeled. The MMU\nis disabled, and there is no hardware interrupt delivery or simultaneous SMP.\n",
+  "results": [
+    {
+      "firmware": "3.60",
+      "intrmgr_sha256": "808e42d16fb07de23cb1f5c7fe0d8eee8b0b307820455d43cd8bd5276e326b51",
+      "fp_context": "none",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 24568,
+      "native_restore_instructions": 26536,
+      "exception_returns": 248,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.60",
+      "intrmgr_sha256": "808e42d16fb07de23cb1f5c7fe0d8eee8b0b307820455d43cd8bd5276e326b51",
+      "fp_context": "full",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 26936,
+      "native_restore_instructions": 35216,
+      "exception_returns": 248,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.60",
+      "intrmgr_sha256": "808e42d16fb07de23cb1f5c7fe0d8eee8b0b307820455d43cd8bd5276e326b51",
+      "fp_context": "tagged",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 26936,
+      "native_restore_instructions": 35216,
+      "exception_returns": 248,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "intrmgr_sha256": "31ea874abc6b8702fa58a41cb80ab63893d5c52f5245bcbf3b9ade70b729b599",
+      "fp_context": "none",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 24568,
+      "native_restore_instructions": 26536,
+      "exception_returns": 248,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "intrmgr_sha256": "31ea874abc6b8702fa58a41cb80ab63893d5c52f5245bcbf3b9ade70b729b599",
+      "fp_context": "full",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 26936,
+      "native_restore_instructions": 35216,
+      "exception_returns": 248,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "intrmgr_sha256": "31ea874abc6b8702fa58a41cb80ab63893d5c52f5245bcbf3b9ade70b729b599",
+      "fp_context": "tagged",
+      "no_peer_calls": 72,
+      "rotation_traces": 16,
+      "migrated_resumptions": 96,
+      "native_save_instructions": 26936,
+      "native_restore_instructions": 35216,
+      "exception_returns": 248,
+      "status": "PASS"
+    }
+  ]
+}

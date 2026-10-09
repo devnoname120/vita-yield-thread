@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-08 12:35:44 UTC",
+  "operation": "DEVICE_RUN_RETRIEVAL_AND_STRUCTURAL_VERIFICATION",
+  "host": "192.168.1.146",
+  "service": "Vita Companion FTP",
+  "port": 1337,
+  "title_id": "VYRL00001",
+  "launch_initiated_by": "user",
+  "command_port_used": false,
+  "results_remote_path": "ux0:/data/vita-yield-relay-results.json",
+  "summary_remote_path": "ux0:/data/vita-yield-relay-summary.txt",
+  "results_path": "yield-audit/public-relay/device-harness/dist/verification/device-run-2-results.json",
+  "results_sha256": "d21d1bbfd2154024d48b23ead0df92fe08081332b75e5bc22d9effb56889327e",
+  "summary_path": "yield-audit/public-relay/device-harness/dist/verification/device-run-2-summary.txt",
+  "summary_sha256": "909c1f3c16caf6e5dd92cad0601cd0b64e5ed4a2da69fbc82ee2bca7cb5e7cfc",
+  "relay_source_sha256": "d3df878f41cde3805b7e4820f4a8ffa877aebb8c104c7b8750f5b4416e4d5502",
+  "harness_source_sha256": "d959173566735eb32be5de5dd25d8ca35263575be94e48c167717745c161ad58",
+  "overall_pass": true,
+  "fatal_error": 0,
+  "tests_passed": 9,
+  "tests_total": 9,
+  "affinity_drift_expected": -28675,
+  "affinity_drift_observed": -28675,
+  "equal_trace": [0, 1, 2],
+  "round_trace_entries": 192,
+  "round_trace_validation": "EXACT_0_1_2_CYCLE_PASS",
+  "timing_us": {
+    "baseline": {
+      "count": 1000,
+      "minimum": 2,
+      "median": 2,
+      "p95": 3,
+      "p99": 3,
+      "maximum": 23,
+      "mean": 2
+    },
+    "relay": {
+      "count": 1000,
+      "minimum": 90,
+      "median": 92,
+      "p95": 97,
+      "p99": 121,
+      "maximum": 210,
+      "mean": 93,
+      "adjusted_mean": 91
+    },
+    "delay_request_200us": {
+      "count": 256,
+      "minimum": 229,
+      "median": 372,
+      "p95": 481,
+      "p99": 588,
+      "maximum": 660,
+      "mean": 370,
+      "adjusted_mean": 368
+    }
+  },
+  "structural_verification": "PASS"
+}

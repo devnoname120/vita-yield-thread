@@ -1,0 +1,44 @@
+{
+  "scope": "Test the compiled C validator/builder, including rebasing and native execution.",
+  "sha256_cases": 137,
+  "profiles": [
+    {
+      "profile": "thread360",
+      "rebases": 32,
+      "single_byte_mutations_rejected": 3562,
+      "status": "PASS"
+    },
+    {
+      "profile": "thread365",
+      "rebases": 32,
+      "single_byte_mutations_rejected": 3562,
+      "status": "PASS"
+    },
+    {
+      "profile": "intr360",
+      "rebases": 32,
+      "single_byte_mutations_rejected": 1220,
+      "status": "PASS"
+    },
+    {
+      "profile": "intr365",
+      "rebases": 32,
+      "single_byte_mutations_rejected": 1220,
+      "status": "PASS"
+    }
+  ],
+  "native_execution": [
+    {
+      "firmware": "3.60",
+      "native_drain_cases": 424,
+      "native_migration_cases": 192,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "native_drain_cases": 424,
+      "native_migration_cases": 192,
+      "status": "PASS"
+    }
+  ]
+}

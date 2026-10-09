@@ -1,0 +1,1 @@
+Assertion failed: (module_stop(0, NULL) == SCE_KERNEL_STOP_CANCEL), function main, file plugin_lifetime_tests.c, line 73.

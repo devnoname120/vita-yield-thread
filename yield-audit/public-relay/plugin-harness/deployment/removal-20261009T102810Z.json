@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-09 10:28:10 UTC",
+  "operation": "VYRP00001_TEST_CONFIGURATION_AND_SUPRX_REMOVAL",
+  "authorization": "USER_REQUESTED_REMOVE_AFTER_HARDWARE_VALIDATION",
+  "host": "192.168.1.146",
+  "service": "Vita Companion FTP",
+  "port": 1337,
+  "before": {
+    "config_path": "ur0:tai/config.txt",
+    "retrieved_path": "yield-audit/public-relay/plugin-harness/deployment/config.before-removal-20261009T102810Z.txt",
+    "size_bytes": 770,
+    "sha256": "5b58795ccbb810557b15ea31c76539cb507e86b65459d26889385394205a9ae9",
+    "title_section_count": 1,
+    "plugin_path_count": 1
+  },
+  "after": {
+    "config_path": "ur0:tai/config.txt",
+    "retrieved_path": "yield-audit/public-relay/plugin-harness/deployment/config.after-removal-20261009T102810Z.txt",
+    "size_bytes": 726,
+    "sha256": "0c09159d2fa0d5e16d62b62ffbdf15595d8e4b862efe033d6decaad77d4bc9b9",
+    "matches_preserved_pre_test_config_sha256": true,
+    "title_section_count": 0,
+    "plugin_path_count": 0,
+    "active_suprx_present_in_listing": false,
+    "listing_path": "yield-audit/public-relay/plugin-harness/deployment/tai-listing-after-removal-20261009T102810Z.txt",
+    "listing_sha256": "f1e702d3989931afb47a8060107bbc553e3fe0a6749fce223b13ec72f5fbd5bc"
+  },
+  "remote_rollback_config": "ur0:tai/config.txt.vyrp-pre-remove-20261009T102810Z",
+  "preserved_device_artifacts": [
+    "ux0:/app/VYRP00001/eboot.bin",
+    "ux0:/0VPK/vita-yield-plugin-test.vpk",
+    "ux0:/data/vita-yield-plugin-results.json",
+    "ux0:/data/vita-yield-plugin-summary.txt"
+  ],
+  "preserved_failed_suprx_rollback": "ur0:tai/vita-yield-thread.suprx.scelibc-crash-20261009T090755Z",
+  "result": "PASS"
+}

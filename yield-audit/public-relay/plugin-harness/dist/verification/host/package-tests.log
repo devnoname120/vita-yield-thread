@@ -1,0 +1,13 @@
+test_deployment_marker_check_ignores_numeric_source_hashes (verify_package_tests.VerifyPluginPackageTests.test_deployment_marker_check_ignores_numeric_source_hashes) ... ok
+test_embedded_identity_check (verify_package_tests.VerifyPluginPackageTests.test_embedded_identity_check) ... ok
+test_harness_source_identity_uses_declared_order (verify_package_tests.VerifyPluginPackageTests.test_harness_source_identity_uses_declared_order) ... ok
+test_plugin_import_records_require_weak_deferred_imports (verify_package_tests.VerifyPluginPackageTests.test_plugin_import_records_require_weak_deferred_imports) ... ok
+test_rejects_bad_archive_shapes (verify_package_tests.VerifyPluginPackageTests.test_rejects_bad_archive_shapes) ... ok
+test_rejects_bad_identity_and_sfo_bounds (verify_package_tests.VerifyPluginPackageTests.test_rejects_bad_identity_and_sfo_bounds) ... ok
+test_valid_archive_and_sfo (verify_package_tests.VerifyPluginPackageTests.test_valid_archive_and_sfo) ... ok
+test_velf_descriptor_preserves_weak_plugin_import (verify_package_tests.VerifyPluginPackageTests.test_velf_descriptor_preserves_weak_plugin_import) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.020s
+
+OK

@@ -1,0 +1,3 @@
+  #0   0x40010003 waiting        stop=0x00000 pc=SceLibKernel@1+0x66c4          VYRP00001
+* #1   0x4002005b running        stop=0x30003 pc=0x00000000                     VYRP coordinator
+  #2   0x400100c3 waiting        stop=0x00000 pc=SceLibKernel@1+0x6304          SceCommonDialogWorker

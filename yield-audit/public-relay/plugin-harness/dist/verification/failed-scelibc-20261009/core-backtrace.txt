@@ -1,0 +1,7 @@
+ARM EHABI: stopped; verified transitions=0; stop=unmapped-runtime-pc
+#0  captured-registers 0x00000000
+Qualified fallback (not unwind-verified):
+#0  pc         0x00000000
+#1  lr         vita-yield-plugin-test@1+0x1400
+#2  stack-scan SceLibKernel@1+0x73c
+Qualification: PC is architectural; LR and stack-scan entries are not unwind-verified.

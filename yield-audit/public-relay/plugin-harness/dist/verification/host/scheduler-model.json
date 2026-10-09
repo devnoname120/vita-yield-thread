@@ -1,0 +1,41 @@
+{
+  "scope": "Idealized fixed-priority/FIFO model for one through four plugin owners.",
+  "results": [
+    {
+      "owners": 1,
+      "rounds": 64,
+      "trace_entries": 64,
+      "peak_helpers": 1,
+      "status": "PASS"
+    },
+    {
+      "owners": 2,
+      "rounds": 64,
+      "trace_entries": 128,
+      "peak_helpers": 2,
+      "status": "PASS"
+    },
+    {
+      "owners": 3,
+      "rounds": 64,
+      "trace_entries": 192,
+      "peak_helpers": 3,
+      "status": "PASS"
+    },
+    {
+      "owners": 4,
+      "rounds": 64,
+      "trace_entries": 256,
+      "peak_helpers": 4,
+      "status": "PASS"
+    }
+  ],
+  "lower_priority_helper_counterexample": {
+    "trace": [
+      0
+    ],
+    "lower_ran": true,
+    "live_helpers": 1,
+    "peak_helpers": 1
+  }
+}

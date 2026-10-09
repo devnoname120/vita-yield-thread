@@ -1,0 +1,3 @@
+Testing helper wait failure 1
+Testing helper wait failure 2
+Relay protocol PASS: repeated handoffs; eight concurrent owner/helper pairs; spurious wakeups; publication-before-lock race; creation, synchronization, query and teardown failures; partial-creation cleanup; public affinity ABI; owner/configuration guards

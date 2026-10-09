@@ -1,0 +1,19 @@
+vita_yield_thread:
+  attributes: 0
+  version:
+    major: 1
+    minor: 0
+  main:
+    start: module_start
+    stop: module_stop
+  libraries:
+    VitaYieldThreadPlugin:
+      syscall: false
+      version: 1
+      functions:
+        - vitaYieldThread
+        - vitaYieldThreadEx
+        - vitaYieldThreadCleanup
+        - vitaYieldThreadHasRelay
+        - vitaYieldThreadLiveCount
+        - vyrPluginSourceIdentity

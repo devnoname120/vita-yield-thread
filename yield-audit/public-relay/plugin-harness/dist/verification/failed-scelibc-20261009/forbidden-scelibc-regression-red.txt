@@ -1,0 +1,7 @@
+00000000 a SceLibc_SceLibc_calloc.o
+00000000 a SceLibc_SceLibc_free.o
+00000000 a SceLibc_SceLibc_memset.o
+81000fa0 T calloc
+81000fb0 T free
+81000fc0 T memset
+forbidden SceLibc dependency in SUPRX input

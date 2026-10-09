@@ -1,0 +1,21 @@
+test_deployment_marker_check_ignores_numeric_source_hashes (verify_package_tests.VerifyPluginPackageTests.test_deployment_marker_check_ignores_numeric_source_hashes) ... ERROR
+test_embedded_identity_check (verify_package_tests.VerifyPluginPackageTests.test_embedded_identity_check) ... ok
+test_harness_source_identity_uses_declared_order (verify_package_tests.VerifyPluginPackageTests.test_harness_source_identity_uses_declared_order) ... ok
+test_plugin_import_records_require_weak_deferred_imports (verify_package_tests.VerifyPluginPackageTests.test_plugin_import_records_require_weak_deferred_imports) ... ok
+test_rejects_bad_archive_shapes (verify_package_tests.VerifyPluginPackageTests.test_rejects_bad_archive_shapes) ... ok
+test_rejects_bad_identity_and_sfo_bounds (verify_package_tests.VerifyPluginPackageTests.test_rejects_bad_identity_and_sfo_bounds) ... ok
+test_valid_archive_and_sfo (verify_package_tests.VerifyPluginPackageTests.test_valid_archive_and_sfo) ... ok
+
+======================================================================
+ERROR: test_deployment_marker_check_ignores_numeric_source_hashes (verify_package_tests.VerifyPluginPackageTests.test_deployment_marker_check_ignores_numeric_source_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/public-relay/plugin-harness/verify_package_tests.py", line 67, in test_deployment_marker_check_ignores_numeric_source_hashes
+    verify_package.verify_no_deployment_markers(
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'verify_package' has no attribute 'verify_no_deployment_markers'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.019s
+
+FAILED (errors=1)

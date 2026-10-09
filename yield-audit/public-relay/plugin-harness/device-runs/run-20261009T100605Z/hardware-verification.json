@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-09 10:09:25 UTC",
+  "operation": "VYRP00001_CORRECTED_PLUGIN_HARDWARE_RUN_RETRIEVAL_AND_SOURCE_BOUND_VERIFICATION",
+  "host": "192.168.1.146",
+  "service": "Vita Companion FTP",
+  "port": 1337,
+  "title_id": "VYRP00001",
+  "launch_initiated_by": "user",
+  "results_remote_path": "ux0:/data/vita-yield-plugin-results.json",
+  "summary_remote_path": "ux0:/data/vita-yield-plugin-summary.txt",
+  "results_path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/vita-yield-plugin-results.json",
+  "results_size_bytes": 5174,
+  "results_sha256": "f0e6dfff41f8d4ff901aa6f44c42b7d017e469d6076db06df24fe76cc6385e44",
+  "summary_path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/vita-yield-plugin-summary.txt",
+  "summary_size_bytes": 1075,
+  "summary_sha256": "00a6380e04bb2e10bf29a5362306da39a7995c86f32bf75d82ea2148abede8c0",
+  "plugin_source_sha256": "ebd68c1c25a174a731083dd5a5663886b4275fe8afaedde58bd61a0352fae930",
+  "harness_source_sha256": "ceda1872d0271109066ff8a0258d2133883ec70b16c43945f106ad15991c4356",
+  "report_matches_build_source_identities": true,
+  "active_suprx": {
+    "remote_path": "ur0:tai/vita-yield-thread.suprx",
+    "retrieved_path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/active-vita-yield-thread.suprx",
+    "size_bytes": 8154,
+    "sha256": "f85e7d5b79fc24eceb73f8a00562f81cdd85841e1ef1b89ad2a188e33fc6a64a",
+    "matches_frozen_artifact": true
+  },
+  "installed_eboot": {
+    "remote_path": "ux0:/app/VYRP00001/eboot.bin",
+    "retrieved_path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/installed-eboot.bin",
+    "size_bytes": 59140,
+    "sha256": "63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323",
+    "matches_frozen_self": true
+  },
+  "archived_vpk": {
+    "remote_path": "ux0:/0VPK/vita-yield-plugin-test.vpk",
+    "local_path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.vpk",
+    "sha256": "30556f26b3ae48bc25480c5b03148acbe91896c298b76bb6e3441b8d48302dbc"
+  },
+  "active_config": {
+    "retrieved_path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/active-config.txt",
+    "size_bytes": 770,
+    "sha256": "5b58795ccbb810557b15ea31c76539cb507e86b65459d26889385394205a9ae9",
+    "title_section_count": 1,
+    "plugin_path_count": 1,
+    "validation": "EXACTLY_ONE_SECTION_AND_PATH_PASS"
+  },
+  "overall_pass": true,
+  "fatal_error": 0,
+  "tests_passed": 8,
+  "tests_total": 8,
+  "owner_runs": [
+    {
+      "owners": 1,
+      "rounds": 64,
+      "passed": true,
+      "primary_error": 0,
+      "cleanup_error": 0,
+      "live_before": 0,
+      "live_peak": 1,
+      "live_after": 0,
+      "operations": 64,
+      "total_wall_us": 6904,
+      "operations_per_second": 9269,
+      "first_call_us": [
+        665
+      ],
+      "completions": [
+        64
+      ],
+      "steady": {
+        "count": 63,
+        "minimum_us": 90,
+        "median_us": 92,
+        "p95_us": 98,
+        "p99_us": 233,
+        "maximum_us": 233,
+        "mean_us": 94
+      }
+    },
+    {
+      "owners": 2,
+      "rounds": 64,
+      "passed": true,
+      "primary_error": 0,
+      "cleanup_error": 0,
+      "live_before": 0,
+      "live_peak": 2,
+      "live_after": 0,
+      "operations": 128,
+      "total_wall_us": 13558,
+      "operations_per_second": 9440,
+      "first_call_us": [
+        1290,
+        852
+      ],
+      "completions": [
+        64,
+        64
+      ],
+      "steady": {
+        "count": 126,
+        "minimum_us": 173,
+        "median_us": 187,
+        "p95_us": 202,
+        "p99_us": 255,
+        "maximum_us": 255,
+        "mean_us": 189
+      }
+    },
+    {
+      "owners": 3,
+      "rounds": 64,
+      "passed": true,
+      "primary_error": 0,
+      "cleanup_error": 0,
+      "live_before": 0,
+      "live_peak": 3,
+      "live_after": 0,
+      "operations": 192,
+      "total_wall_us": 20339,
+      "operations_per_second": 9439,
+      "first_call_us": [
+        1913,
+        1483,
+        1056
+      ],
+      "completions": [
+        64,
+        64,
+        64
+      ],
+      "steady": {
+        "count": 189,
+        "minimum_us": 254,
+        "median_us": 284,
+        "p95_us": 300,
+        "p99_us": 351,
+        "maximum_us": 355,
+        "mean_us": 286
+      }
+    },
+    {
+      "owners": 4,
+      "rounds": 64,
+      "passed": true,
+      "primary_error": 0,
+      "cleanup_error": 0,
+      "live_before": 0,
+      "live_peak": 4,
+      "live_after": 0,
+      "operations": 256,
+      "total_wall_us": 27286,
+      "operations_per_second": 9382,
+      "first_call_us": [
+        2562,
+        2144,
+        1725,
+        1283
+      ],
+      "completions": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "steady": {
+        "count": 252,
+        "minimum_us": 333,
+        "median_us": 381,
+        "p95_us": 424,
+        "p99_us": 472,
+        "maximum_us": 475,
+        "mean_us": 385
+      }
+    }
+  ],
+  "trace_validation": "EXACT_CYCLE_FOR_1_2_3_4_OWNERS_PASS",
+  "benchmarks_us": {
+    "direct_first_us": 640,
+    "hooked_first_us": 626,
+    "baseline": {
+      "count": 1000,
+      "minimum_us": 2,
+      "median_us": 2,
+      "p95_us": 3,
+      "p99_us": 3,
+      "maximum_us": 3,
+      "mean_us": 2
+    },
+    "tls_lookup": {
+      "count": 1000,
+      "minimum_us": 2,
+      "median_us": 2,
+      "p95_us": 3,
+      "p99_us": 3,
+      "maximum_us": 124,
+      "mean_us": 2
+    },
+    "thread_id": {
+      "count": 1000,
+      "minimum_us": 2,
+      "median_us": 2,
+      "p95_us": 3,
+      "p99_us": 3,
+      "maximum_us": 66,
+      "mean_us": 2
+    },
+    "direct_steady": {
+      "count": 512,
+      "minimum_us": 91,
+      "median_us": 92,
+      "p95_us": 98,
+      "p99_us": 124,
+      "maximum_us": 174,
+      "mean_us": 93
+    },
+    "hooked_steady": {
+      "count": 512,
+      "minimum_us": 90,
+      "median_us": 92,
+      "p95_us": 97,
+      "p99_us": 127,
+      "maximum_us": 163,
+      "mean_us": 92
+    },
+    "delay_request_2us": {
+      "count": 256,
+      "minimum_us": 231,
+      "median_us": 373,
+      "p95_us": 534,
+      "p99_us": 612,
+      "maximum_us": 709,
+      "mean_us": 377
+    },
+    "delay_request_200us": {
+      "count": 256,
+      "minimum_us": 231,
+      "median_us": 381,
+      "p95_us": 496,
+      "p99_us": 629,
+      "maximum_us": 677,
+      "mean_us": 378
+    }
+  },
+  "steady_hook_overhead": {
+    "median_us": 0,
+    "mean_us": -1
+  },
+  "core_dump_observation": {
+    "new_core_after_corrected_run": false,
+    "newest_core_listing_entry": "-rw-r--r-- 1 vita vita 72016 Oct 9  08:47 psp2core-1791535656-0x00000625d1-eboot.bin.psp2dmp",
+    "report_listing_entry": "-rw-r--r-- 1 vita vita 5174 Oct 9  10:05 vita-yield-plugin-results.json"
+  },
+  "structural_verification": "PASS"
+}

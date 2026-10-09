@@ -1,0 +1,14 @@
+Vita Yield Relay Test
+Overall: PASS
+Fatal error: 0
+smoke_no_peer: PASS primary=0 cleanup=0 expected=0 observed=0
+equal_priority_fifo: PASS primary=0 cleanup=0 expected=3 observed=3
+lower_priority_exclusion: PASS primary=0 cleanup=0 expected=0 observed=0
+wrong_owner_guard: PASS primary=0 cleanup=0 expected=-28674 observed=-28674
+affinity_drift_guard: PASS primary=0 cleanup=0 expected=-28675 observed=-28675
+priority_drift_guard: PASS primary=0 cleanup=0 expected=-28675 observed=-28675
+lifecycle_stress: PASS primary=0 cleanup=0 expected=256 observed=256
+three_owner_round_robin: PASS primary=0 cleanup=0 expected=192 observed=192
+timing: PASS primary=0 cleanup=0 expected=2256 observed=2256
+Relay latency us: min=90 median=92 p95=97 p99=121 max=210 mean=93
+Delay(200) us: min=229 median=372 p95=481 p99=588 max=660 mean=370

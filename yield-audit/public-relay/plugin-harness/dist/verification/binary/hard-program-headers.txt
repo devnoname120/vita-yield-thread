@@ -1,0 +1,16 @@
+
+Elf file type is EXEC (Executable file)
+Entry point 0x810002cd
+There are 3 program headers, starting at offset 52
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  ARM_EXIDX      0x011054 0x81010054 0x81010054 0x00008 0x00008 R   0x4
+  LOAD           0x001000 0x81000000 0x81000000 0x10060 0x10060 R E 0x1000
+  LOAD           0x012000 0x81030000 0x81030000 0x009e4 0x5b720 RW  0x1000
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .ARM.extab .ARM.exidx 
+   01     .init .text .vitalink.fstubs.VitaYieldThreadPlugin .vitalink.fstubs.SceLibKernel .vitalink.fstubs.SceThreadmgr .vitalink.fstubs.SceIofilemgr .vitalink.fstubs.SceRtcUser .vitalink.fstubs.SceSysmem .vitalink.fstubs.SceThreadmgrCoredumpTime .vitalink.fstubs.SceProcessmgr .vitalink.fstubs.SceNet .fini .rodata .ARM.extab .ARM.exidx .eh_frame 
+   02     .init_array .fini_array .data .bss 

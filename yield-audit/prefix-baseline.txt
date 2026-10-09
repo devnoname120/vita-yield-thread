@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/prefix_checks.py", line 211, in <module>
+    main()
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/prefix_checks.py", line 197, in main
+    result = validate(fw, machine)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/selector_emulation.py", line 264, in validate
+    machine.run(p, [Candidate(p), Candidate(p)], cpu=cpu)
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/prefix_checks.py", line 84, in run
+    super().run(priority, candidates, **kwargs)
+  File "/Users/paul/.codexify/scratch/conversations/1242d2960e715183f16724e7/2e2cbb3eb7baa02f48a051f55b62f6cbaf810312b327be459f81144db89b35bc/yield-audit/selector_emulation.py", line 230, in run
+    assert selected == expected, (self.firmware.name, priority, cpu, candidates, hex(selected), hex(expected))
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('3.60', 0, 0, [Candidate(priority=0, affinity=15, process_affinity=15), Candidate(priority=0, affinity=15, process_affinity=15)], '0x10020000', '0x10020400')

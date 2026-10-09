@@ -1,0 +1,675 @@
+{
+  "scope": "Execute ordinary native switch paths after the experimental prefix checkpoint.\n\nCPU identification, lock operations, time and remote-ready draining are synthetic.\nTracing, debug controls and user-event paths are disabled. Context restore is not run.\n",
+  "results": [
+    {
+      "firmware": "3.60",
+      "native_switch_cases": 136,
+      "executed_instructions": 42844,
+      "status": "PASS",
+      "shadow": {
+        "source_sha256": "5d950399c07dcdcd2a36ab241d3fffa52c7df062632e0bf56eca3e2769dae6b4",
+        "shadow_sha256": "f7522e3731a6a4f5d10b6b4d3629decae4aeb7b79a256e875f6130fa7cdb402b",
+        "native_instructions": 400,
+        "code_bytes": 1244,
+        "semantic_overrides": 3,
+        "relocated_calls": [
+          {
+            "native_site": "0xbab354",
+            "original_target": "0xba16e4",
+            "destination": "0xba16e5",
+            "veneer": "0x2000146c"
+          },
+          {
+            "native_site": "0xbab378",
+            "original_target": "0xbcf124",
+            "destination": "0xbcf124",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0xbab38e",
+            "original_target": "0xbcf154",
+            "destination": "0xbcf154",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0xbab3b0",
+            "original_target": "0xbcefe4",
+            "destination": "0xbcefe4",
+            "veneer": "0x20001484"
+          },
+          {
+            "native_site": "0xbab3f6",
+            "original_target": "0xbaa4f8",
+            "destination": "0xbaa4f9",
+            "veneer": "0x2000148c"
+          },
+          {
+            "native_site": "0xbab3fc",
+            "original_target": "0xbab29c",
+            "destination": "0xbab29d",
+            "veneer": "0x20001494"
+          },
+          {
+            "native_site": "0xbab48c",
+            "original_target": "0xba157c",
+            "destination": "0xba157d",
+            "veneer": "0x2000149c"
+          },
+          {
+            "native_site": "0xbab494",
+            "original_target": "0xbcf154",
+            "destination": "0xbcf154",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0xbab4a0",
+            "original_target": "0xbaa148",
+            "destination": "0xbaa149",
+            "veneer": "0x200014a4"
+          },
+          {
+            "native_site": "0xbab4f0",
+            "original_target": "0xbcf254",
+            "destination": "0xbcf254",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0xbab4fe",
+            "original_target": "0xbcf124",
+            "destination": "0xbcf124",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0xbab516",
+            "original_target": "0xbcf124",
+            "destination": "0xbcf124",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0xbab522",
+            "original_target": "0xbcf154",
+            "destination": "0xbcf154",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0xbab52c",
+            "original_target": "0xbcefe4",
+            "destination": "0xbcefe4",
+            "veneer": "0x20001484"
+          },
+          {
+            "native_site": "0xbab554",
+            "original_target": "0xbaa4f8",
+            "destination": "0xbaa4f9",
+            "veneer": "0x2000148c"
+          },
+          {
+            "native_site": "0xbab616",
+            "original_target": "0xba16e4",
+            "destination": "0xba16e5",
+            "veneer": "0x2000146c"
+          },
+          {
+            "native_site": "0xbab624",
+            "original_target": "0xbaa148",
+            "destination": "0xbaa149",
+            "veneer": "0x200014a4"
+          },
+          {
+            "native_site": "0xbab640",
+            "original_target": "0xba178c",
+            "destination": "0xba15a5",
+            "veneer": "0x200014b4"
+          },
+          {
+            "native_site": "0xbab676",
+            "original_target": "0xbcf154",
+            "destination": "0xbcf154",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0xbab6a8",
+            "original_target": "0xbcf254",
+            "destination": "0xbcf254",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0xbab6b8",
+            "original_target": "0xbcf134",
+            "destination": "0xbcf134",
+            "veneer": "0x200014bc"
+          },
+          {
+            "native_site": "0xbab6d6",
+            "original_target": "0xbafa70",
+            "destination": "0xbafa71",
+            "veneer": "0x200014c4"
+          },
+          {
+            "native_site": "0xbab6ea",
+            "original_target": "0xbcf254",
+            "destination": "0xbcf254",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0xbab6f0",
+            "original_target": "0xbaa694",
+            "destination": "0x2000008d",
+            "veneer": "0x200014cc"
+          },
+          {
+            "native_site": "0xbab71e",
+            "original_target": "0xba57c0",
+            "destination": "0xba57c1",
+            "veneer": "0x200014d4"
+          },
+          {
+            "native_site": "0xbab760",
+            "original_target": "0xba178c",
+            "destination": "0xba15a5",
+            "veneer": "0x200014b4"
+          }
+        ]
+      },
+      "corrected_round_robin": [
+        {
+          "priority": 64,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        }
+      ],
+      "rejected_prefix_starvation": [
+        {
+          "priority": 64,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        }
+      ]
+    },
+    {
+      "firmware": "3.65",
+      "native_switch_cases": 136,
+      "executed_instructions": 42844,
+      "status": "PASS",
+      "shadow": {
+        "source_sha256": "d673b5820b49de0336ade66b17be16940e24f9f9d8ccd19da202d48785f2fb8f",
+        "shadow_sha256": "4cd52ee3413b251e0cc56173a9f97b99a7ef8c4cbc2f503dae8eab3cbd774e76",
+        "native_instructions": 400,
+        "code_bytes": 1244,
+        "semantic_overrides": 3,
+        "relocated_calls": [
+          {
+            "native_site": "0x8100b3e0",
+            "original_target": "0x810016e4",
+            "destination": "0x810016e5",
+            "veneer": "0x2000146c"
+          },
+          {
+            "native_site": "0x8100b404",
+            "original_target": "0x8102f1c0",
+            "destination": "0x8102f1c0",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0x8100b41a",
+            "original_target": "0x8102f1f0",
+            "destination": "0x8102f1f0",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0x8100b43c",
+            "original_target": "0x8102f070",
+            "destination": "0x8102f070",
+            "veneer": "0x20001484"
+          },
+          {
+            "native_site": "0x8100b482",
+            "original_target": "0x8100a584",
+            "destination": "0x8100a585",
+            "veneer": "0x2000148c"
+          },
+          {
+            "native_site": "0x8100b488",
+            "original_target": "0x8100b328",
+            "destination": "0x8100b329",
+            "veneer": "0x20001494"
+          },
+          {
+            "native_site": "0x8100b518",
+            "original_target": "0x8100157c",
+            "destination": "0x8100157d",
+            "veneer": "0x2000149c"
+          },
+          {
+            "native_site": "0x8100b520",
+            "original_target": "0x8102f1f0",
+            "destination": "0x8102f1f0",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0x8100b52c",
+            "original_target": "0x8100a1d4",
+            "destination": "0x8100a1d5",
+            "veneer": "0x200014a4"
+          },
+          {
+            "native_site": "0x8100b57c",
+            "original_target": "0x8102f2e0",
+            "destination": "0x8102f2e0",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0x8100b58a",
+            "original_target": "0x8102f1c0",
+            "destination": "0x8102f1c0",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0x8100b5a2",
+            "original_target": "0x8102f1c0",
+            "destination": "0x8102f1c0",
+            "veneer": "0x20001474"
+          },
+          {
+            "native_site": "0x8100b5ae",
+            "original_target": "0x8102f1f0",
+            "destination": "0x8102f1f0",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0x8100b5b8",
+            "original_target": "0x8102f070",
+            "destination": "0x8102f070",
+            "veneer": "0x20001484"
+          },
+          {
+            "native_site": "0x8100b5e0",
+            "original_target": "0x8100a584",
+            "destination": "0x8100a585",
+            "veneer": "0x2000148c"
+          },
+          {
+            "native_site": "0x8100b6a2",
+            "original_target": "0x810016e4",
+            "destination": "0x810016e5",
+            "veneer": "0x2000146c"
+          },
+          {
+            "native_site": "0x8100b6b0",
+            "original_target": "0x8100a1d4",
+            "destination": "0x8100a1d5",
+            "veneer": "0x200014a4"
+          },
+          {
+            "native_site": "0x8100b6cc",
+            "original_target": "0x8100178c",
+            "destination": "0x810015a5",
+            "veneer": "0x200014b4"
+          },
+          {
+            "native_site": "0x8100b702",
+            "original_target": "0x8102f1f0",
+            "destination": "0x8102f1f0",
+            "veneer": "0x2000147c"
+          },
+          {
+            "native_site": "0x8100b734",
+            "original_target": "0x8102f2e0",
+            "destination": "0x8102f2e0",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0x8100b744",
+            "original_target": "0x8102f1d0",
+            "destination": "0x8102f1d0",
+            "veneer": "0x200014bc"
+          },
+          {
+            "native_site": "0x8100b762",
+            "original_target": "0x8100fafc",
+            "destination": "0x8100fafd",
+            "veneer": "0x200014c4"
+          },
+          {
+            "native_site": "0x8100b776",
+            "original_target": "0x8102f2e0",
+            "destination": "0x8102f2e0",
+            "veneer": "0x200014ac"
+          },
+          {
+            "native_site": "0x8100b77c",
+            "original_target": "0x8100a720",
+            "destination": "0x2000008d",
+            "veneer": "0x200014cc"
+          },
+          {
+            "native_site": "0x8100b7aa",
+            "original_target": "0x81005828",
+            "destination": "0x81005829",
+            "veneer": "0x200014d4"
+          },
+          {
+            "native_site": "0x8100b7ec",
+            "original_target": "0x8100178c",
+            "destination": "0x810015a5",
+            "veneer": "0x200014b4"
+          }
+        ]
+      },
+      "corrected_round_robin": [
+        {
+          "priority": 64,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 64,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 128,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 251,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 0,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 1,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 2,
+          "schedule": "ABCABCABC"
+        },
+        {
+          "priority": 252,
+          "cpu": 3,
+          "schedule": "ABCABCABC"
+        }
+      ],
+      "rejected_prefix_starvation": [
+        {
+          "priority": 64,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 64,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 128,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 251,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 0,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 1,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 2,
+          "schedule": "ABABABABA"
+        },
+        {
+          "priority": 252,
+          "cpu": 3,
+          "schedule": "ABABABABA"
+        }
+      ]
+    }
+  ]
+}

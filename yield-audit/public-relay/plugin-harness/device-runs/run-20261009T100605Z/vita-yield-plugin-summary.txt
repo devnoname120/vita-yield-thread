@@ -1,0 +1,19 @@
+Vita Yield Plugin Test
+Overall: PASS
+Fatal error: 0
+Plugin: ebd68c1c25a174a731083dd5a5663886b4275fe8afaedde58bd61a0352fae930
+plugin_source_identity: PASS primary=0 cleanup=0 expected=1 observed=1
+hooked_delay1_smoke: PASS primary=0 cleanup=0 expected=1 observed=1
+non_one_passthrough: PASS primary=0 cleanup=0 expected=0 observed=0
+multi_cpu_affinity_fallback: PASS primary=0 cleanup=0 expected=0 observed=0
+cleanup_recreation: PASS primary=0 cleanup=0 expected=2 observed=2
+plugin_lifecycle_stress: PASS primary=0 cleanup=0 expected=128 observed=128
+single_thread_timing: PASS primary=0 cleanup=0 expected=4536 observed=4536
+multithread_owner_runs: PASS primary=0 cleanup=0 expected=4 observed=4
+owners=1: PASS operations=64 wall_us=6904 ops_s=9269 live=0/1/0
+owners=2: PASS operations=128 wall_us=13558 ops_s=9440 live=0/2/0
+owners=3: PASS operations=192 wall_us=20339 ops_s=9439 live=0/3/0
+owners=4: PASS operations=256 wall_us=27286 ops_s=9382 live=0/4/0
+First direct/hooked us: 640/626
+Steady direct us median=92 p95=98 mean=93
+Steady hooked us median=92 p95=97 mean=92

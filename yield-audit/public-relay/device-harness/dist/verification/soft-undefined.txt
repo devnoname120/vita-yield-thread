@@ -1,0 +1,6 @@
+         w _ITM_deregisterTMCloneTable
+         w _ITM_registerTMCloneTable
+         w __deregister_frame_info
+         w __libc_fini
+         w __register_frame_info
+         w _newlib_heap_size_user

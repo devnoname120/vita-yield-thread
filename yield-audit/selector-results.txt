@@ -1,0 +1,21 @@
+{
+  "scope": "Native selector/removal instructions; synthetic CPU, queues and locks",
+  "results": [
+    {
+      "firmware": "3.60",
+      "elf_sha256": "f3e6e43b29faae22e2dc156caecc02b7d54838ae6537a36c524f4b33fa6655d5",
+      "selector_cases": 7096,
+      "instructions": 1119820,
+      "forced_trylock_failures": 992,
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "elf_sha256": "8df01058ca5dde798fd8a08e1410b71abc7de27acb63baf71cace0b479486e08",
+      "selector_cases": 7096,
+      "instructions": 1119820,
+      "forced_trylock_failures": 992,
+      "status": "PASS"
+    }
+  ]
+}

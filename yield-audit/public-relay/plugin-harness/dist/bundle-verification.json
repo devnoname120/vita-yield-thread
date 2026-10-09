@@ -1,0 +1,178 @@
+{
+  "schema": 3,
+  "status": "PASS_LOCAL_AND_HARDWARE_VERIFIED_AFTER_SCELIBC_FIX",
+  "scope": "Source-bound VYRP00001 SUPRX and multithread harness rebuilt after first-device-run SceLibc load failure and verified by corrected hardware execution",
+  "root_cause": {
+    "hardware_core_sha256": "0357352b3c9ef1740c61ec632113b8c477657b9eca9a9e67e63ddca675b5ee4e",
+    "exception": "prefetch abort, page translation fault",
+    "pc": "0x00000000",
+    "lr": "0x81021401",
+    "call_site": "vyrPluginSourceIdentity weak import at linked 0x810013fc",
+    "tty": "Library not found: [SceLibc, ver=1]",
+    "old_imports": [
+      "SceLibc:calloc",
+      "SceLibc:free",
+      "SceLibc:memset"
+    ],
+    "evidence": "verification/failed-scelibc-20261009/ROOT_CAUSE.md"
+  },
+  "fix": {
+    "relay_allocator": "plugin-only lock-free static pool",
+    "pool_capacity": 64,
+    "scelibc_imports": 0,
+    "calloc_free_memset_symbols": 0,
+    "heap_allocating_static_library_unchanged": true
+  },
+  "plugin_source_identity": "ebd68c1c25a174a731083dd5a5663886b4275fe8afaedde58bd61a0352fae930",
+  "harness_source_identity": "ceda1872d0271109066ff8a0258d2133883ec70b16c43945f106ad15991c4356",
+  "artifacts": {
+    "vita-yield-plugin-test.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.elf",
+      "size": 131512,
+      "sha256": "9abe0ec2f84d7a0ca29aaaa6013953ed0bdcacf72f16388c807a59ef98022dba"
+    },
+    "vita-yield-plugin-test.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.velf",
+      "size": 162814,
+      "sha256": "75f0303e02a530a630307cfd842fc7ba9fe9aa9ecaeb11cbb1041b8d6077b24c"
+    },
+    "vita-yield-plugin-test.self": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.self",
+      "size": 59140,
+      "sha256": "63470ee256cf3bb33168eceaa8ddcb98ec4c8706afe987ee2446077ace03c323"
+    },
+    "vita-yield-plugin-test.vpk": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test.vpk",
+      "size": 55715,
+      "sha256": "30556f26b3ae48bc25480c5b03148acbe91896c298b76bb6e3441b8d48302dbc"
+    },
+    "vita-yield-plugin-test-softfp.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-plugin-test-softfp.elf",
+      "size": 121684,
+      "sha256": "2e442d14c073100dccc77f19063f014a42bf3fe0eac972e9e8e1f3706b4c433d"
+    },
+    "vita-yield-thread.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.elf",
+      "size": 20148,
+      "sha256": "3bf44b3de4d96a6b54f5641b9a9d6c8f67af099bb876b3d6828541be59f5e672"
+    },
+    "vita-yield-thread.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.velf",
+      "size": 23361,
+      "sha256": "4b7c9a776311dc4f99252afbc77b70fba0633846c27334b900c1ace3cd85aabc"
+    },
+    "vita-yield-thread.suprx": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread.suprx",
+      "size": 8154,
+      "sha256": "f85e7d5b79fc24eceb73f8a00562f81cdd85841e1ef1b89ad2a188e33fc6a64a"
+    },
+    "vita-yield-thread-softfp.elf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.elf",
+      "size": 20148,
+      "sha256": "ada5fbf69c8485308b1509452e6995d881c133f264553589a85b9b1bdfa8720a"
+    },
+    "vita-yield-thread-softfp.velf": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.velf",
+      "size": 23361,
+      "sha256": "c74ff00050000350a45d92757c3b9c9f36b90060aa47e85ff46382d48dcc2ec8"
+    },
+    "vita-yield-thread-softfp.suprx": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/vita-yield-thread-softfp.suprx",
+      "size": 8156,
+      "sha256": "2c81c9e5c959004dcfc80969ed51303ece7993c759fd6bc744346c7f5ae2536f"
+    },
+    "libvita_yield_thread_stub_weak.a": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/libvita_yield_thread_stub_weak.a",
+      "size": 5612,
+      "sha256": "1a3af1717cffff37a947888ffd64244d7351cef8ca54e51334c7849bba43cfff"
+    },
+    "plugin-harness-verification.json": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/plugin-harness-verification.json",
+      "size": 4742,
+      "sha256": "2d15642cf855c45e53739f8378c5a2a91cb731cd8bfa7a4b322c81d81220e62f"
+    },
+    "config.txt.sample": {
+      "path": "yield-audit/public-relay/plugin-harness/dist/config.txt.sample",
+      "size": 43,
+      "sha256": "bb3b9f816931ed3285733b10fb7bbc03e5c62a1103759cd37529d96754fcfa05"
+    }
+  },
+  "plugin_imports": {
+    "archive": {
+      "library_nid": "0x27698507",
+      "weak_functions": 6,
+      "function_nids": [
+        "0xa94ea885",
+        "0x51d4be2a",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "elf": {
+      "library_nid": "0x27698507",
+      "weak_functions": 5,
+      "function_nids": [
+        "0xa94ea885",
+        "0xf1a4e65a",
+        "0x658ee960",
+        "0x5c8afb41",
+        "0x11e97999"
+      ]
+    },
+    "velf": {
+      "offset": 70344,
+      "size": 52,
+      "version": 1,
+      "flags": "0x0008",
+      "function_count": 5,
+      "library_nid": "0x27698507"
+    },
+    "resolution": "WEAK_DEFERRED_UNTIL_TITLE_PLUGIN_EXPORT_REGISTRATION"
+  },
+  "verification": {
+    "complete_verifier_runs": 2,
+    "plugin_local_verifier": "PASS",
+    "relay_static_pool_asan_ubsan": "PASS",
+    "frontend_static_pool_asan_ubsan": "PASS",
+    "frontend_static_pool_tsan": "PASS",
+    "existing_frontend_asan_ubsan_tsan": "PASS",
+    "plugin_lifecycle_and_hook_policy": "PASS",
+    "hardfp_suprx_build": "PASS",
+    "softfp_suprx_build": "PASS",
+    "hardfp_vpk_build": "PASS",
+    "softfp_harness_link": "PASS",
+    "strict_analyzer": "PASS",
+    "forbidden_scelibc_regression": "PASS",
+    "strong_undefined_symbols": 0,
+    "external_atomic_runtime_references": 0,
+    "package_and_source_identity": "PASS"
+  },
+  "title_id": "VYRP00001",
+  "reports_when_run": [
+    "ux0:/data/vita-yield-plugin-results.json",
+    "ux0:/data/vita-yield-plugin-summary.txt"
+  ],
+  "deployment": "HARDWARE_VERIFICATION_PASS_CURRENT_CORRECTED_SUPRX",
+  "active_device": {
+    "suprx": "ur0:tai/vita-yield-thread.suprx",
+    "installed_eboot": "ux0:/app/VYRP00001/eboot.bin",
+    "vpk_archive": "ux0:/0VPK/vita-yield-plugin-test.vpk",
+    "config_change_required": false,
+    "deployment_record": "../deployment/crash-fix-deployment-20261009T090755Z.json",
+    "reports_before_retest": "ABSENT",
+    "hardware_run": {
+      "path": "yield-audit/public-relay/plugin-harness/device-runs/run-20261009T100605Z/hardware-verification.json",
+      "sha256": "7cdb7f3b5455cd334cb4426d5d9310c0567b3d49e6f3a9ddd03133d977b95d78",
+      "results_sha256": "f0e6dfff41f8d4ff901aa6f44c42b7d017e469d6076db06df24fe76cc6385e44",
+      "summary_sha256": "00a6380e04bb2e10bf29a5362306da39a7995c86f32bf75d82ea2148abede8c0",
+      "overall_pass": true,
+      "fatal_error": 0,
+      "tests_passed": 8,
+      "tests_total": 8,
+      "trace_validation": "EXACT_CYCLE_FOR_1_2_3_4_OWNERS_PASS",
+      "new_core_after_corrected_run": false
+    }
+  }
+}

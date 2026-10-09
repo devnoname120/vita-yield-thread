@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-08 23:58:00 UTC",
+  "status": "PASS_LOCAL_NOT_DEPLOYED",
+  "scope": "Current one-call frontend, per-title taiHEN SUPRX, generated import stubs, activation/lifetime regression matrix and dual-ABI binary inspection",
+  "plugin_source_identity": "9572ec8ed3f2154afa21154726a3c37d6daddbe1515d5b72e6f28e9322fa8bd2",
+  "taihen_source_commit": "309b3800bcb8ebbd5e4f5e5e920af3da3590b829",
+  "sources": {
+    "yield-audit/public-relay/plugin/CMakeLists.txt": "58d0c6b5f88803c5506fb8fbae9fb112a76eac5d61baa560e5bb9ffffaffb9c6",
+    "yield-audit/public-relay/plugin/main.c": "4e15423ed9f631caba1ca9745bad4dabf36f529ab5d1dd79950007a4ffb50769",
+    "yield-audit/public-relay/plugin/delay_hook_policy.c": "b4acb89ba490193046084cad1664e533384cafb98a53e3f8aec6837e57f87460",
+    "yield-audit/public-relay/plugin/delay_hook_policy.h": "a50e81b01e7cc28af655366f20f643b17b2e950711b03cf2a6b729cdd82eeb4b",
+    "yield-audit/public-relay/plugin/vita_yield_thread_plugin.h": "6f61de5564301456f5b2c6d62c26b444bc2d1a1b2ebe05e0b0a79d35dfecc6bb",
+    "yield-audit/public-relay/plugin/vita-yield-thread.yml": "12b81f2434731f3c90acff2d8adb5b894963d8091caa285530778e1c195bc1aa",
+    "yield-audit/public-relay/vita_yield_thread.c": "d0bda88f8bd8607f8260f1d44877390222a8d57ad6708f23c19c2b39bf4a224d",
+    "yield-audit/public-relay/vita_yield_thread.h": "ba917d04280b7a2aa164c7e403e189a9dbec5572bd5589c70bdf1e7fd3c9e12f",
+    "yield-audit/public-relay/vita_yield_relay.c": "7f791865c1cae9a45013b5b17f9d4457382e0f4f895c17c6219f4bad5f05a3df",
+    "yield-audit/public-relay/vita_yield_relay.h": "07df89a374b9915d9f01caf78d581cde0a271e796f89bcff4acde639e263f940",
+    "yield-audit/public-relay/vita_yield_relay_internal.h": "73ac3dff367fe4ab933de9eb781d4cb264e5e951568972c13051d832df16bb35"
+  },
+  "exports": {
+    "module_nid": "0x1a78c13f",
+    "library": "VitaYieldThreadPlugin",
+    "library_nid": "0x27698507",
+    "functions": {
+      "vitaYieldThread": "0xa94ea885",
+      "vitaYieldThreadEx": "0x51d4be2a",
+      "vitaYieldThreadCleanup": "0xf1a4e65a",
+      "vitaYieldThreadHasRelay": "0x658ee960",
+      "vitaYieldThreadLiveCount": "0x5c8afb41",
+      "vyrPluginSourceIdentity": "0x11e97999"
+    }
+  },
+  "artifacts": {
+    "hardfp_elf": {
+      "path": "yield-audit/public-relay/plugin/dist/vita-yield-thread.elf",
+      "size": 20452,
+      "sha256": "334e4b20e5d44a328b44f6fe8c63123543823906482b8ada53d362d8e497c896"
+    },
+    "hardfp_suprx": {
+      "path": "yield-audit/public-relay/plugin/dist/vita-yield-thread.suprx",
+      "size": 8010,
+      "sha256": "9ed1297c3e3e99478cfd482fc81705168136f747728572ac2e590c5c5c0f354e"
+    },
+    "hardfp_stub": {
+      "path": "yield-audit/public-relay/plugin/dist/libvita_yield_thread_stub.a",
+      "size": 5606,
+      "sha256": "95c4036f267caa0551158dc7c20081c3c97322bd6041d5b160c2a58c2de9995c"
+    },
+    "hardfp_weak_stub": {
+      "path": "yield-audit/public-relay/plugin/dist/libvita_yield_thread_stub_weak.a",
+      "size": 5612,
+      "sha256": "85b714b120dea86d609ec4e5b110fe0be424b72ca07fea27597ccf463cd2d295"
+    },
+    "softfp_elf": {
+      "path": "yield-audit/public-relay/plugin/dist/vita-yield-thread-softfp.elf",
+      "size": 20452,
+      "sha256": "cf2408eb010dd65a3eabd17896777f617cb325a11db08e15deab54ba3c7dfbd2"
+    },
+    "softfp_suprx": {
+      "path": "yield-audit/public-relay/plugin/dist/vita-yield-thread-softfp.suprx",
+      "size": 8012,
+      "sha256": "7f840b2810b7587d0ac5675c5256102c959215844f2b876dab8ff665d4aa374d"
+    },
+    "softfp_stub": {
+      "path": "yield-audit/public-relay/plugin/dist/libvita_yield_thread_stub-softfp.a",
+      "size": 5606,
+      "sha256": "3d2851c04964ab9616eb6e6bca677d3de7a4c804d929c670770b3ba60cc64ad2"
+    },
+    "softfp_weak_stub": {
+      "path": "yield-audit/public-relay/plugin/dist/libvita_yield_thread_stub_weak-softfp.a",
+      "size": 5612,
+      "sha256": "740eca5def072cf520429605b1b6375e6bf0168f039931a9a72857ddc7ca5315"
+    }
+  },
+  "host": {
+    "hook_policy_asan_ubsan": "PASS",
+    "lifecycle_success_asan_ubsan": "PASS",
+    "lifecycle_optional_failure_asan_ubsan": "PASS",
+    "lifecycle_delay_failure_asan_ubsan": "PASS",
+    "lifecycle_post_activation_failure_asan_ubsan": "PASS",
+    "thread_api_asan_ubsan": "PASS",
+    "thread_api_tsan": "PASS",
+    "thread_cap_asan_ubsan": "PASS",
+    "thread_cap_tsan": "PASS"
+  },
+  "vita": {
+    "compiler": "arm-vita-eabi-gcc 15.2.0",
+    "hardfp_image": "sha256:fd82d88ff456d118eef16533ebf9a3a6ae0e292684fb8a3a35f15f0707b4692d",
+    "softfp_image": "sha256:ff22a5b76368579df0f64f52a163fe61d78b1db174f0d3a40bbaab209be335c1",
+    "hardfp_build": "PASS",
+    "softfp_build": "PASS",
+    "generated_import_stubs": "PASS",
+    "strict_analyzer": "PASS",
+    "strong_undefined_symbols": 0,
+    "external_atomic_runtime_references": 0,
+    "hardfp_abi": "PASS",
+    "softfp_abi": "PASS"
+  },
+  "lifetime": {
+    "module_stop": "ALWAYS_CANCEL",
+    "normal_end": "PROCESS_TERMINATION",
+    "manual_late_load": "UNSUPPORTED",
+    "config_start_order": "MAIN_THREAD_STARTS_AFTER_SYNCHRONOUS_PLUGIN_LOAD",
+    "pre_publication_original_path": "SUPRX_INDEPENDENT_IMPORT",
+    "post_publication_original_path": "TAI_CONTINUE_CHAIN",
+    "negative_mandatory_hook_result": "KEEP_MODULE_RESIDENT"
+  },
+  "deployment": "NOT_PERFORMED",
+  "hardware_not_verified": [
+    "SUPRX hook installation and pass-through on PS Vita",
+    "one-call frontend latency on PS Vita",
+    "explicit exit-hook cleanup coverage on PS Vita",
+    "plugin benchmark fairness, throughput and resource accounting"
+  ]
+}

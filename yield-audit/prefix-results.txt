@@ -1,0 +1,51 @@
+{
+  "interpretation": "Selector/frame checks only. Prefix-only yield is REJECTED: native head requeue starves a third peer; see switch-body-results.json.",
+  "scope": "Compiled prefix, native selector/removal and epilogue; CPU ID and drain stubbed, native switch body not executed",
+  "object_sha256": "3868e057766be1afaf89b93d1c2a83f9f5f4872f9656734e04a50098f773d730",
+  "results": [
+    {
+      "firmware": "3.60",
+      "elf_sha256": "f3e6e43b29faae22e2dc156caecc02b7d54838ae6537a36c524f4b33fa6655d5",
+      "selector_cases": 7096,
+      "instructions": 1395600,
+      "forced_trylock_failures": 992,
+      "status": "PASS",
+      "prefix_cases": 6072,
+      "delayed_drain": false,
+      "injected_arrivals": 0
+    },
+    {
+      "firmware": "3.60",
+      "elf_sha256": "f3e6e43b29faae22e2dc156caecc02b7d54838ae6537a36c524f4b33fa6655d5",
+      "selector_cases": 7096,
+      "instructions": 1395600,
+      "forced_trylock_failures": 992,
+      "status": "PASS",
+      "prefix_cases": 6072,
+      "delayed_drain": true,
+      "injected_arrivals": 5048
+    },
+    {
+      "firmware": "3.65",
+      "elf_sha256": "8df01058ca5dde798fd8a08e1410b71abc7de27acb63baf71cace0b479486e08",
+      "selector_cases": 7096,
+      "instructions": 1395600,
+      "forced_trylock_failures": 992,
+      "status": "PASS",
+      "prefix_cases": 6072,
+      "delayed_drain": false,
+      "injected_arrivals": 0
+    },
+    {
+      "firmware": "3.65",
+      "elf_sha256": "8df01058ca5dde798fd8a08e1410b71abc7de27acb63baf71cace0b479486e08",
+      "selector_cases": 7096,
+      "instructions": 1395600,
+      "forced_trylock_failures": 992,
+      "status": "PASS",
+      "prefix_cases": 6072,
+      "delayed_drain": true,
+      "injected_arrivals": 5048
+    }
+  ]
+}

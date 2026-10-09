@@ -1,0 +1,1637 @@
+
+/src/.reverse-tmp/vyr-plugin-local.ddZvhF/hard/vita-yield-thread:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+81000000 <sceKernelDelayThreadHook>:
+81000000:	b500      	push	{lr}
+81000002:	2100      	movs	r1, #0
+81000004:	b083      	sub	sp, #12
+81000006:	f240 0321 	movw	r3, #33	@ 0x21
+8100000a:	f240 029d 	movw	r2, #157	@ 0x9d
+8100000e:	f2c8 1300 	movt	r3, #33024	@ 0x8100
+81000012:	f2c8 1200 	movt	r2, #33024	@ 0x8100
+81000016:	9100      	str	r1, [sp, #0]
+81000018:	f000 f8c4 	bl	810001a4 <vyrHookDelay>
+8100001c:	b003      	add	sp, #12
+8100001e:	bd00      	pop	{pc}
+
+81000020 <call_yield>:
+81000020:	f000 b96e 	b.w	81000300 <vitaYieldThreadEx>
+
+81000024 <sceKernelExitThreadHook>:
+81000024:	b510      	push	{r4, lr}
+81000026:	4604      	mov	r4, r0
+81000028:	f000 fa0e 	bl	81000448 <vitaYieldThreadCleanup>
+8100002c:	f240 0300 	movw	r3, #0
+81000030:	f2c8 1301 	movt	r3, #33025	@ 0x8101
+81000034:	681a      	ldr	r2, [r3, #0]
+81000036:	f3bf 8f5b 	dmb	ish
+8100003a:	b162      	cbz	r2, 81000056 <sceKernelExitThreadHook+0x32>
+8100003c:	685a      	ldr	r2, [r3, #4]
+8100003e:	6813      	ldr	r3, [r2, #0]
+81000040:	b923      	cbnz	r3, 8100004c <sceKernelExitThreadHook+0x28>
+81000042:	4620      	mov	r0, r4
+81000044:	6893      	ldr	r3, [r2, #8]
+81000046:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+8100004a:	4718      	bx	r3
+8100004c:	4620      	mov	r0, r4
+8100004e:	685b      	ldr	r3, [r3, #4]
+81000050:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000054:	4718      	bx	r3
+81000056:	4620      	mov	r0, r4
+81000058:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+8100005c:	f000 bedc 	b.w	81000e18 <__sceKernelExitThread_from_thumb>
+
+81000060 <sceKernelExitDeleteThreadHook>:
+81000060:	b510      	push	{r4, lr}
+81000062:	4604      	mov	r4, r0
+81000064:	f000 f9f0 	bl	81000448 <vitaYieldThreadCleanup>
+81000068:	f240 0300 	movw	r3, #0
+8100006c:	f2c8 1301 	movt	r3, #33025	@ 0x8101
+81000070:	689a      	ldr	r2, [r3, #8]
+81000072:	f3bf 8f5b 	dmb	ish
+81000076:	b162      	cbz	r2, 81000092 <sceKernelExitDeleteThreadHook+0x32>
+81000078:	68da      	ldr	r2, [r3, #12]
+8100007a:	6813      	ldr	r3, [r2, #0]
+8100007c:	b923      	cbnz	r3, 81000088 <sceKernelExitDeleteThreadHook+0x28>
+8100007e:	4620      	mov	r0, r4
+81000080:	6893      	ldr	r3, [r2, #8]
+81000082:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000086:	4718      	bx	r3
+81000088:	4620      	mov	r0, r4
+8100008a:	685b      	ldr	r3, [r3, #4]
+8100008c:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000090:	4718      	bx	r3
+81000092:	4620      	mov	r0, r4
+81000094:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000098:	f000 bece 	b.w	81000e38 <__sceKernelExitDeleteThread_from_thumb>
+
+8100009c <call_original>:
+8100009c:	f240 0300 	movw	r3, #0
+810000a0:	f2c8 1301 	movt	r3, #33025	@ 0x8101
+810000a4:	691a      	ldr	r2, [r3, #16]
+810000a6:	f3bf 8f5b 	dmb	ish
+810000aa:	b132      	cbz	r2, 810000ba <call_original+0x1e>
+810000ac:	695a      	ldr	r2, [r3, #20]
+810000ae:	6813      	ldr	r3, [r2, #0]
+810000b0:	b90b      	cbnz	r3, 810000b6 <call_original+0x1a>
+810000b2:	6893      	ldr	r3, [r2, #8]
+810000b4:	4718      	bx	r3
+810000b6:	685b      	ldr	r3, [r3, #4]
+810000b8:	4718      	bx	r3
+810000ba:	f000 beb5 	b.w	81000e28 <__sceKernelDelayThread_from_thumb>
+810000be:	bf00      	nop
+
+810000c0 <vyrPluginSourceIdentity>:
+810000c0:	f640 70d0 	movw	r0, #4048	@ 0xfd0
+810000c4:	f2c8 1000 	movt	r0, #33024	@ 0x8100
+810000c8:	4770      	bx	lr
+810000ca:	bf00      	nop
+
+810000cc <module_start>:
+810000cc:	b510      	push	{r4, lr}
+810000ce:	f240 0400 	movw	r4, #0
+810000d2:	b086      	sub	sp, #24
+810000d4:	eddf 0b2a 	vldr	d16, [pc, #168]	@ 81000180 <module_start+0xb4>
+810000d8:	2114      	movs	r1, #20
+810000da:	f2c8 1401 	movt	r4, #33025	@ 0x8101
+810000de:	f240 0301 	movw	r3, #1
+810000e2:	2200      	movs	r2, #0
+810000e4:	f2c8 1300 	movt	r3, #33024	@ 0x8100
+810000e8:	9100      	str	r1, [sp, #0]
+810000ea:	f104 0014 	add.w	r0, r4, #20
+810000ee:	4669      	mov	r1, sp
+810000f0:	edcd 0b02 	vstr	d16, [sp, #8]
+810000f4:	9201      	str	r2, [sp, #4]
+810000f6:	9304      	str	r3, [sp, #16]
+810000f8:	f000 eeaa 	blx	81000e50 <taiHookFunctionImportForUser>
+810000fc:	2800      	cmp	r0, #0
+810000fe:	db2b      	blt.n	81000158 <module_start+0x8c>
+81000100:	6963      	ldr	r3, [r4, #20]
+81000102:	bb63      	cbnz	r3, 8100015e <module_start+0x92>
+81000104:	eddf 0b20 	vldr	d16, [pc, #128]	@ 81000188 <module_start+0xbc>
+81000108:	2114      	movs	r1, #20
+8100010a:	f240 0361 	movw	r3, #97	@ 0x61
+8100010e:	2200      	movs	r2, #0
+81000110:	f2c8 1300 	movt	r3, #33024	@ 0x8100
+81000114:	9100      	str	r1, [sp, #0]
+81000116:	4820      	ldr	r0, [pc, #128]	@ (81000198 <module_start+0xcc>)
+81000118:	4669      	mov	r1, sp
+8100011a:	edcd 0b02 	vstr	d16, [sp, #8]
+8100011e:	9201      	str	r2, [sp, #4]
+81000120:	9304      	str	r3, [sp, #16]
+81000122:	f000 ee96 	blx	81000e50 <taiHookFunctionImportForUser>
+81000126:	2800      	cmp	r0, #0
+81000128:	db01      	blt.n	8100012e <module_start+0x62>
+8100012a:	68e3      	ldr	r3, [r4, #12]
+8100012c:	b9e3      	cbnz	r3, 81000168 <module_start+0x9c>
+8100012e:	eddf 0b18 	vldr	d16, [pc, #96]	@ 81000190 <module_start+0xc4>
+81000132:	2014      	movs	r0, #20
+81000134:	f240 0325 	movw	r3, #37	@ 0x25
+81000138:	2200      	movs	r2, #0
+8100013a:	f2c8 1300 	movt	r3, #33024	@ 0x8100
+8100013e:	9000      	str	r0, [sp, #0]
+81000140:	4669      	mov	r1, sp
+81000142:	4816      	ldr	r0, [pc, #88]	@ (8100019c <module_start+0xd0>)
+81000144:	edcd 0b02 	vstr	d16, [sp, #8]
+81000148:	9201      	str	r2, [sp, #4]
+8100014a:	9304      	str	r3, [sp, #16]
+8100014c:	f000 ee80 	blx	81000e50 <taiHookFunctionImportForUser>
+81000150:	2800      	cmp	r0, #0
+81000152:	db01      	blt.n	81000158 <module_start+0x8c>
+81000154:	6863      	ldr	r3, [r4, #4]
+81000156:	b963      	cbnz	r3, 81000172 <module_start+0xa6>
+81000158:	2000      	movs	r0, #0
+8100015a:	b006      	add	sp, #24
+8100015c:	bd10      	pop	{r4, pc}
+8100015e:	2301      	movs	r3, #1
+81000160:	f3bf 8f5b 	dmb	ish
+81000164:	6123      	str	r3, [r4, #16]
+81000166:	e7cd      	b.n	81000104 <module_start+0x38>
+81000168:	2301      	movs	r3, #1
+8100016a:	f3bf 8f5b 	dmb	ish
+8100016e:	60a3      	str	r3, [r4, #8]
+81000170:	e7dd      	b.n	8100012e <module_start+0x62>
+81000172:	2301      	movs	r3, #1
+81000174:	f3bf 8f5b 	dmb	ish
+81000178:	6023      	str	r3, [r4, #0]
+8100017a:	2000      	movs	r0, #0
+8100017c:	b006      	add	sp, #24
+8100017e:	bd10      	pop	{r4, pc}
+81000180:	859a24b1 	.word	0x859a24b1
+81000184:	4b675d05 	.word	0x4b675d05
+81000188:	859a24b1 	.word	0x859a24b1
+8100018c:	1d17decf 	.word	0x1d17decf
+81000190:	5e8d0e22 	.word	0x5e8d0e22
+81000194:	0c8a38e1 	.word	0x0c8a38e1
+81000198:	8101000c 	.word	0x8101000c
+8100019c:	81010004 	.word	0x81010004
+
+810001a0 <module_stop>:
+810001a0:	2001      	movs	r0, #1
+810001a2:	4770      	bx	lr
+
+810001a4 <vyrHookDelay>:
+810001a4:	2b00      	cmp	r3, #0
+810001a6:	bf18      	it	ne
+810001a8:	2a00      	cmpne	r2, #0
+810001aa:	b530      	push	{r4, r5, lr}
+810001ac:	b083      	sub	sp, #12
+810001ae:	9c06      	ldr	r4, [sp, #24]
+810001b0:	d01f      	beq.n	810001f2 <vyrHookDelay+0x4e>
+810001b2:	2900      	cmp	r1, #0
+810001b4:	bf08      	it	eq
+810001b6:	2801      	cmpeq	r0, #1
+810001b8:	bf14      	ite	ne
+810001ba:	f04f 0c01 	movne.w	ip, #1
+810001be:	f04f 0c00 	moveq.w	ip, #0
+810001c2:	d10c      	bne.n	810001de <vyrHookDelay+0x3a>
+810001c4:	4621      	mov	r1, r4
+810001c6:	f10d 0007 	add.w	r0, sp, #7
+810001ca:	f88d c007 	strb.w	ip, [sp, #7]
+810001ce:	4615      	mov	r5, r2
+810001d0:	4798      	blx	r3
+810001d2:	b110      	cbz	r0, 810001da <vyrHookDelay+0x36>
+810001d4:	f89d 3007 	ldrb.w	r3, [sp, #7]
+810001d8:	b133      	cbz	r3, 810001e8 <vyrHookDelay+0x44>
+810001da:	b003      	add	sp, #12
+810001dc:	bd30      	pop	{r4, r5, pc}
+810001de:	4621      	mov	r1, r4
+810001e0:	b003      	add	sp, #12
+810001e2:	e8bd 4030 	ldmia.w	sp!, {r4, r5, lr}
+810001e6:	4710      	bx	r2
+810001e8:	4621      	mov	r1, r4
+810001ea:	2001      	movs	r0, #1
+810001ec:	47a8      	blx	r5
+810001ee:	b003      	add	sp, #12
+810001f0:	bd30      	pop	{r4, r5, pc}
+810001f2:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+810001f6:	e7f0      	b.n	810001da <vyrHookDelay+0x36>
+
+810001f8 <slot_for_current>:
+810001f8:	2300      	movs	r3, #0
+810001fa:	b570      	push	{r4, r5, r6, lr}
+810001fc:	4606      	mov	r6, r0
+810001fe:	600b      	str	r3, [r1, #0]
+81000200:	4618      	mov	r0, r3
+81000202:	460d      	mov	r5, r1
+81000204:	f000 ee4c 	blx	81000ea0 <sceKernelGetTLSAddr>
+81000208:	2800      	cmp	r0, #0
+8100020a:	d043      	beq.n	81000294 <slot_for_current+0x9c>
+8100020c:	0c84      	lsrs	r4, r0, #18
+8100020e:	f647 13b1 	movw	r3, #31153	@ 0x79b1
+81000212:	f6c9 6337 	movt	r3, #40503	@ 0x9e37
+81000216:	ea84 0490 	eor.w	r4, r4, r0, lsr #2
+8100021a:	f240 0c18 	movw	ip, #24
+8100021e:	f2c8 1c01 	movt	ip, #33025	@ 0x8101
+81000222:	fb03 f404 	mul.w	r4, r3, r4
+81000226:	f104 0140 	add.w	r1, r4, #64	@ 0x40
+8100022a:	4622      	mov	r2, r4
+8100022c:	e001      	b.n	81000232 <slot_for_current+0x3a>
+8100022e:	428a      	cmp	r2, r1
+81000230:	d010      	beq.n	81000254 <slot_for_current+0x5c>
+81000232:	f002 033f 	and.w	r3, r2, #63	@ 0x3f
+81000236:	011b      	lsls	r3, r3, #4
+81000238:	eb0c 0e03 	add.w	lr, ip, r3
+8100023c:	f85c 3003 	ldr.w	r3, [ip, r3]
+81000240:	f3bf 8f5b 	dmb	ish
+81000244:	4283      	cmp	r3, r0
+81000246:	f102 0201 	add.w	r2, r2, #1
+8100024a:	d1f0      	bne.n	8100022e <slot_for_current+0x36>
+8100024c:	f8c5 e000 	str.w	lr, [r5]
+81000250:	2000      	movs	r0, #0
+81000252:	bd70      	pop	{r4, r5, r6, pc}
+81000254:	2e00      	cmp	r6, #0
+81000256:	d0fb      	beq.n	81000250 <slot_for_current+0x58>
+81000258:	f004 033f 	and.w	r3, r4, #63	@ 0x3f
+8100025c:	f3bf 8f5b 	dmb	ish
+81000260:	eb0c 1303 	add.w	r3, ip, r3, lsl #4
+81000264:	e853 2f00 	ldrex	r2, [r3]
+81000268:	2a00      	cmp	r2, #0
+8100026a:	d104      	bne.n	81000276 <slot_for_current+0x7e>
+8100026c:	e843 0e00 	strex	lr, r0, [r3]
+81000270:	f1be 0f00 	cmp.w	lr, #0
+81000274:	d1f6      	bne.n	81000264 <slot_for_current+0x6c>
+81000276:	f3bf 8f5b 	dmb	ish
+8100027a:	d105      	bne.n	81000288 <slot_for_current+0x90>
+8100027c:	2200      	movs	r2, #0
+8100027e:	e9c3 2201 	strd	r2, r2, [r3, #4]
+81000282:	60da      	str	r2, [r3, #12]
+81000284:	602b      	str	r3, [r5, #0]
+81000286:	e7e3      	b.n	81000250 <slot_for_current+0x58>
+81000288:	4290      	cmp	r0, r2
+8100028a:	f104 0401 	add.w	r4, r4, #1
+8100028e:	d006      	beq.n	8100029e <slot_for_current+0xa6>
+81000290:	428c      	cmp	r4, r1
+81000292:	d1e1      	bne.n	81000258 <slot_for_current+0x60>
+81000294:	f648 70f9 	movw	r0, #36857	@ 0x8ff9
+81000298:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+8100029c:	bd70      	pop	{r4, r5, r6, pc}
+8100029e:	602b      	str	r3, [r5, #0]
+810002a0:	e7d6      	b.n	81000250 <slot_for_current+0x58>
+810002a2:	bf00      	nop
+
+810002a4 <destroy_relay>:
+810002a4:	6802      	ldr	r2, [r0, #0]
+810002a6:	b1fa      	cbz	r2, 810002e8 <destroy_relay+0x44>
+810002a8:	b500      	push	{lr}
+810002aa:	b085      	sub	sp, #20
+810002ac:	9001      	str	r0, [sp, #4]
+810002ae:	a803      	add	r0, sp, #12
+810002b0:	9203      	str	r2, [sp, #12]
+810002b2:	f000 fbfd 	bl	81000ab0 <vyrRelayDestroyTrustedCurrent>
+810002b6:	9a03      	ldr	r2, [sp, #12]
+810002b8:	9b01      	ldr	r3, [sp, #4]
+810002ba:	601a      	str	r2, [r3, #0]
+810002bc:	b980      	cbnz	r0, 810002e0 <destroy_relay+0x3c>
+810002be:	b9b2      	cbnz	r2, 810002ee <destroy_relay+0x4a>
+810002c0:	490e      	ldr	r1, [pc, #56]	@ (810002fc <destroy_relay+0x58>)
+810002c2:	609a      	str	r2, [r3, #8]
+810002c4:	f3bf 8f5b 	dmb	ish
+810002c8:	e851 3f00 	ldrex	r3, [r1]
+810002cc:	3b01      	subs	r3, #1
+810002ce:	e841 3200 	strex	r2, r3, [r1]
+810002d2:	2a00      	cmp	r2, #0
+810002d4:	d1f8      	bne.n	810002c8 <destroy_relay+0x24>
+810002d6:	2000      	movs	r0, #0
+810002d8:	f3bf 8f5b 	dmb	ish
+810002dc:	b005      	add	sp, #20
+810002de:	bd00      	pop	{pc}
+810002e0:	2201      	movs	r2, #1
+810002e2:	609a      	str	r2, [r3, #8]
+810002e4:	b005      	add	sp, #20
+810002e6:	bd00      	pop	{pc}
+810002e8:	6082      	str	r2, [r0, #8]
+810002ea:	2000      	movs	r0, #0
+810002ec:	4770      	bx	lr
+810002ee:	f648 70fa 	movw	r0, #36858	@ 0x8ffa
+810002f2:	2201      	movs	r2, #1
+810002f4:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+810002f8:	609a      	str	r2, [r3, #8]
+810002fa:	e7f3      	b.n	810002e4 <destroy_relay+0x40>
+810002fc:	81010418 	.word	0x81010418
+
+81000300 <vitaYieldThreadEx>:
+81000300:	b510      	push	{r4, lr}
+81000302:	4604      	mov	r4, r0
+81000304:	b084      	sub	sp, #16
+81000306:	b108      	cbz	r0, 8100030c <vitaYieldThreadEx+0xc>
+81000308:	2300      	movs	r3, #0
+8100030a:	7003      	strb	r3, [r0, #0]
+8100030c:	a902      	add	r1, sp, #8
+8100030e:	2001      	movs	r0, #1
+81000310:	f7ff ff72 	bl	810001f8 <slot_for_current>
+81000314:	2800      	cmp	r0, #0
+81000316:	d14b      	bne.n	810003b0 <vitaYieldThreadEx+0xb0>
+81000318:	9b02      	ldr	r3, [sp, #8]
+8100031a:	689a      	ldr	r2, [r3, #8]
+8100031c:	2a00      	cmp	r2, #0
+8100031e:	d17d      	bne.n	8100041c <vitaYieldThreadEx+0x11c>
+81000320:	68d9      	ldr	r1, [r3, #12]
+81000322:	2001      	movs	r0, #1
+81000324:	6098      	str	r0, [r3, #8]
+81000326:	2900      	cmp	r1, #0
+81000328:	d12a      	bne.n	81000380 <vitaYieldThreadEx+0x80>
+8100032a:	6858      	ldr	r0, [r3, #4]
+8100032c:	2800      	cmp	r0, #0
+8100032e:	d145      	bne.n	810003bc <vitaYieldThreadEx+0xbc>
+81000330:	a903      	add	r1, sp, #12
+81000332:	4602      	mov	r2, r0
+81000334:	4608      	mov	r0, r1
+81000336:	9300      	str	r3, [sp, #0]
+81000338:	9203      	str	r2, [sp, #12]
+8100033a:	9101      	str	r1, [sp, #4]
+8100033c:	f000 fc4a 	bl	81000bd4 <vitaYieldRelayCreate>
+81000340:	9a03      	ldr	r2, [sp, #12]
+81000342:	9b00      	ldr	r3, [sp, #0]
+81000344:	2a00      	cmp	r2, #0
+81000346:	d066      	beq.n	81000416 <vitaYieldThreadEx+0x116>
+81000348:	605a      	str	r2, [r3, #4]
+8100034a:	1e02      	subs	r2, r0, #0
+8100034c:	bf18      	it	ne
+8100034e:	2201      	movne	r2, #1
+81000350:	60da      	str	r2, [r3, #12]
+81000352:	f3bf 8f5b 	dmb	ish
+81000356:	4a39      	ldr	r2, [pc, #228]	@ (8100043c <vitaYieldThreadEx+0x13c>)
+81000358:	e852 1f00 	ldrex	r1, [r2]
+8100035c:	3101      	adds	r1, #1
+8100035e:	e842 1c00 	strex	ip, r1, [r2]
+81000362:	f1bc 0f00 	cmp.w	ip, #0
+81000366:	d1f7      	bne.n	81000358 <vitaYieldThreadEx+0x58>
+81000368:	f3bf 8f5b 	dmb	ish
+8100036c:	2800      	cmp	r0, #0
+8100036e:	d147      	bne.n	81000400 <vitaYieldThreadEx+0x100>
+81000370:	9a03      	ldr	r2, [sp, #12]
+81000372:	2a00      	cmp	r2, #0
+81000374:	d040      	beq.n	810003f8 <vitaYieldThreadEx+0xf8>
+81000376:	f88d 000c 	strb.w	r0, [sp, #12]
+8100037a:	9901      	ldr	r1, [sp, #4]
+8100037c:	6858      	ldr	r0, [r3, #4]
+8100037e:	e021      	b.n	810003c4 <vitaYieldThreadEx+0xc4>
+81000380:	1d18      	adds	r0, r3, #4
+81000382:	9301      	str	r3, [sp, #4]
+81000384:	9200      	str	r2, [sp, #0]
+81000386:	f7ff ff8d 	bl	810002a4 <destroy_relay>
+8100038a:	9b01      	ldr	r3, [sp, #4]
+8100038c:	2800      	cmp	r0, #0
+8100038e:	d02d      	beq.n	810003ec <vitaYieldThreadEx+0xec>
+81000390:	9a00      	ldr	r2, [sp, #0]
+81000392:	f88d 200c 	strb.w	r2, [sp, #12]
+81000396:	2c00      	cmp	r4, #0
+81000398:	d037      	beq.n	8100040a <vitaYieldThreadEx+0x10a>
+8100039a:	7022      	strb	r2, [r4, #0]
+8100039c:	685a      	ldr	r2, [r3, #4]
+8100039e:	1e11      	subs	r1, r2, #0
+810003a0:	bf18      	it	ne
+810003a2:	2101      	movne	r1, #1
+810003a4:	60d9      	str	r1, [r3, #12]
+810003a6:	b1ca      	cbz	r2, 810003dc <vitaYieldThreadEx+0xdc>
+810003a8:	2200      	movs	r2, #0
+810003aa:	609a      	str	r2, [r3, #8]
+810003ac:	b004      	add	sp, #16
+810003ae:	bd10      	pop	{r4, pc}
+810003b0:	f648 70f9 	movw	r0, #36857	@ 0x8ff9
+810003b4:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+810003b8:	b004      	add	sp, #16
+810003ba:	bd10      	pop	{r4, pc}
+810003bc:	a903      	add	r1, sp, #12
+810003be:	2200      	movs	r2, #0
+810003c0:	f88d 200c 	strb.w	r2, [sp, #12]
+810003c4:	9300      	str	r3, [sp, #0]
+810003c6:	f000 f9fb 	bl	810007c0 <vyrRelayYieldTrustedCurrent>
+810003ca:	9b00      	ldr	r3, [sp, #0]
+810003cc:	b114      	cbz	r4, 810003d4 <vitaYieldThreadEx+0xd4>
+810003ce:	f89d 200c 	ldrb.w	r2, [sp, #12]
+810003d2:	7022      	strb	r2, [r4, #0]
+810003d4:	bb38      	cbnz	r0, 81000426 <vitaYieldThreadEx+0x126>
+810003d6:	685a      	ldr	r2, [r3, #4]
+810003d8:	2a00      	cmp	r2, #0
+810003da:	d1e5      	bne.n	810003a8 <vitaYieldThreadEx+0xa8>
+810003dc:	e9c3 2201 	strd	r2, r2, [r3, #4]
+810003e0:	60da      	str	r2, [r3, #12]
+810003e2:	f3bf 8f5b 	dmb	ish
+810003e6:	601a      	str	r2, [r3, #0]
+810003e8:	b004      	add	sp, #16
+810003ea:	bd10      	pop	{r4, pc}
+810003ec:	6858      	ldr	r0, [r3, #4]
+810003ee:	2800      	cmp	r0, #0
+810003f0:	d09e      	beq.n	81000330 <vitaYieldThreadEx+0x30>
+810003f2:	68da      	ldr	r2, [r3, #12]
+810003f4:	2a00      	cmp	r2, #0
+810003f6:	d0e1      	beq.n	810003bc <vitaYieldThreadEx+0xbc>
+810003f8:	f648 70fa 	movw	r0, #36858	@ 0x8ffa
+810003fc:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000400:	2200      	movs	r2, #0
+81000402:	f88d 200c 	strb.w	r2, [sp, #12]
+81000406:	2c00      	cmp	r4, #0
+81000408:	d1c7      	bne.n	8100039a <vitaYieldThreadEx+0x9a>
+8100040a:	685a      	ldr	r2, [r3, #4]
+8100040c:	1b11      	subs	r1, r2, r4
+8100040e:	bf18      	it	ne
+81000410:	2101      	movne	r1, #1
+81000412:	60d9      	str	r1, [r3, #12]
+81000414:	e7c7      	b.n	810003a6 <vitaYieldThreadEx+0xa6>
+81000416:	2800      	cmp	r0, #0
+81000418:	d1f2      	bne.n	81000400 <vitaYieldThreadEx+0x100>
+8100041a:	e7ed      	b.n	810003f8 <vitaYieldThreadEx+0xf8>
+8100041c:	f648 70fa 	movw	r0, #36858	@ 0x8ffa
+81000420:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000424:	e7c2      	b.n	810003ac <vitaYieldThreadEx+0xac>
+81000426:	685a      	ldr	r2, [r3, #4]
+81000428:	f89d 400c 	ldrb.w	r4, [sp, #12]
+8100042c:	1e11      	subs	r1, r2, #0
+8100042e:	bf18      	it	ne
+81000430:	2101      	movne	r1, #1
+81000432:	2c01      	cmp	r4, #1
+81000434:	bf08      	it	eq
+81000436:	2000      	moveq	r0, #0
+81000438:	60d9      	str	r1, [r3, #12]
+8100043a:	e7b4      	b.n	810003a6 <vitaYieldThreadEx+0xa6>
+8100043c:	81010418 	.word	0x81010418
+
+81000440 <vitaYieldThread>:
+81000440:	2000      	movs	r0, #0
+81000442:	f7ff bf5d 	b.w	81000300 <vitaYieldThreadEx>
+81000446:	bf00      	nop
+
+81000448 <vitaYieldThreadCleanup>:
+81000448:	b510      	push	{r4, lr}
+8100044a:	b084      	sub	sp, #16
+8100044c:	a903      	add	r1, sp, #12
+8100044e:	2000      	movs	r0, #0
+81000450:	f7ff fed2 	bl	810001f8 <slot_for_current>
+81000454:	b9d8      	cbnz	r0, 8100048e <vitaYieldThreadCleanup+0x46>
+81000456:	9b03      	ldr	r3, [sp, #12]
+81000458:	b1bb      	cbz	r3, 8100048a <vitaYieldThreadCleanup+0x42>
+8100045a:	689a      	ldr	r2, [r3, #8]
+8100045c:	b9ea      	cbnz	r2, 8100049a <vitaYieldThreadCleanup+0x52>
+8100045e:	2201      	movs	r2, #1
+81000460:	1d18      	adds	r0, r3, #4
+81000462:	609a      	str	r2, [r3, #8]
+81000464:	1d1c      	adds	r4, r3, #4
+81000466:	9301      	str	r3, [sp, #4]
+81000468:	f7ff ff1c 	bl	810002a4 <destroy_relay>
+8100046c:	9b01      	ldr	r3, [sp, #4]
+8100046e:	b118      	cbz	r0, 81000478 <vitaYieldThreadCleanup+0x30>
+81000470:	2200      	movs	r2, #0
+81000472:	609a      	str	r2, [r3, #8]
+81000474:	b004      	add	sp, #16
+81000476:	bd10      	pop	{r4, pc}
+81000478:	685a      	ldr	r2, [r3, #4]
+8100047a:	2a00      	cmp	r2, #0
+8100047c:	d1f8      	bne.n	81000470 <vitaYieldThreadCleanup+0x28>
+8100047e:	605a      	str	r2, [r3, #4]
+81000480:	e9c4 2201 	strd	r2, r2, [r4, #4]
+81000484:	f3bf 8f5b 	dmb	ish
+81000488:	601a      	str	r2, [r3, #0]
+8100048a:	2000      	movs	r0, #0
+8100048c:	e7f2      	b.n	81000474 <vitaYieldThreadCleanup+0x2c>
+8100048e:	f648 70f9 	movw	r0, #36857	@ 0x8ff9
+81000492:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000496:	b004      	add	sp, #16
+81000498:	bd10      	pop	{r4, pc}
+8100049a:	f648 70fa 	movw	r0, #36858	@ 0x8ffa
+8100049e:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+810004a2:	e7e7      	b.n	81000474 <vitaYieldThreadCleanup+0x2c>
+
+810004a4 <vitaYieldThreadHasRelay>:
+810004a4:	b500      	push	{lr}
+810004a6:	b083      	sub	sp, #12
+810004a8:	a901      	add	r1, sp, #4
+810004aa:	2000      	movs	r0, #0
+810004ac:	f7ff fea4 	bl	810001f8 <slot_for_current>
+810004b0:	b938      	cbnz	r0, 810004c2 <vitaYieldThreadHasRelay+0x1e>
+810004b2:	9b01      	ldr	r3, [sp, #4]
+810004b4:	b11b      	cbz	r3, 810004be <vitaYieldThreadHasRelay+0x1a>
+810004b6:	6858      	ldr	r0, [r3, #4]
+810004b8:	3800      	subs	r0, #0
+810004ba:	bf18      	it	ne
+810004bc:	2001      	movne	r0, #1
+810004be:	b003      	add	sp, #12
+810004c0:	bd00      	pop	{pc}
+810004c2:	2000      	movs	r0, #0
+810004c4:	b003      	add	sp, #12
+810004c6:	bd00      	pop	{pc}
+
+810004c8 <vitaYieldThreadLiveCount>:
+810004c8:	f240 0318 	movw	r3, #24
+810004cc:	f2c8 1301 	movt	r3, #33025	@ 0x8101
+810004d0:	f8d3 0400 	ldr.w	r0, [r3, #1024]	@ 0x400
+810004d4:	f3bf 8f5b 	dmb	ish
+810004d8:	4770      	bx	lr
+810004da:	bf00      	nop
+810004dc:	0000      	movs	r0, r0
+	...
+
+810004e0 <release_owned>:
+810004e0:	b510      	push	{r4, lr}
+810004e2:	b090      	sub	sp, #64	@ 0x40
+810004e4:	4604      	mov	r4, r0
+810004e6:	2238      	movs	r2, #56	@ 0x38
+810004e8:	2100      	movs	r1, #0
+810004ea:	a802      	add	r0, sp, #8
+810004ec:	f000 ed68 	blx	81000fc0 <memset>
+810004f0:	233c      	movs	r3, #60	@ 0x3c
+810004f2:	68a0      	ldr	r0, [r4, #8]
+810004f4:	a901      	add	r1, sp, #4
+810004f6:	9301      	str	r3, [sp, #4]
+810004f8:	f000 ecca 	blx	81000e90 <sceKernelGetMutexInfo>
+810004fc:	2800      	cmp	r0, #0
+810004fe:	db08      	blt.n	81000512 <release_owned+0x32>
+81000500:	f000 ecde 	blx	81000ec0 <sceKernelGetThreadId>
+81000504:	2800      	cmp	r0, #0
+81000506:	db04      	blt.n	81000512 <release_owned+0x32>
+81000508:	9b0e      	ldr	r3, [sp, #56]	@ 0x38
+8100050a:	4283      	cmp	r3, r0
+8100050c:	bf18      	it	ne
+8100050e:	2000      	movne	r0, #0
+81000510:	d001      	beq.n	81000516 <release_owned+0x36>
+81000512:	b010      	add	sp, #64	@ 0x40
+81000514:	bd10      	pop	{r4, pc}
+81000516:	68a0      	ldr	r0, [r4, #8]
+81000518:	2101      	movs	r1, #1
+8100051a:	f000 ed32 	blx	81000f80 <sceKernelUnlockMutex>
+8100051e:	e7f8      	b.n	81000512 <release_owned+0x32>
+
+81000520 <helper_main>:
+81000520:	fab1 f281 	clz	r2, r1
+81000524:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
+81000528:	0952      	lsrs	r2, r2, #5
+8100052a:	ed2d 8b02 	vpush	{d8}
+8100052e:	2804      	cmp	r0, #4
+81000530:	bf0c      	ite	eq
+81000532:	4614      	moveq	r4, r2
+81000534:	f042 0401 	orrne.w	r4, r2, #1
+81000538:	2c00      	cmp	r4, #0
+8100053a:	f040 8130 	bne.w	8100079e <helper_main+0x27e>
+8100053e:	680e      	ldr	r6, [r1, #0]
+81000540:	4622      	mov	r2, r4
+81000542:	2101      	movs	r1, #1
+81000544:	68b0      	ldr	r0, [r6, #8]
+81000546:	f000 ecc4 	blx	81000ed0 <sceKernelLockMutex>
+8100054a:	1e05      	subs	r5, r0, #0
+8100054c:	f2c0 80c4 	blt.w	810006d8 <helper_main+0x1b8>
+81000550:	2301      	movs	r3, #1
+81000552:	62b3      	str	r3, [r6, #40]	@ 0x28
+81000554:	f000 ecac 	blx	81000eb0 <sceKernelGetThreadCurrentPriority>
+81000558:	2800      	cmp	r0, #0
+8100055a:	db5d      	blt.n	81000618 <helper_main+0xf8>
+8100055c:	6973      	ldr	r3, [r6, #20]
+8100055e:	4298      	cmp	r0, r3
+81000560:	d156      	bne.n	81000610 <helper_main+0xf0>
+81000562:	4620      	mov	r0, r4
+81000564:	f000 ecfc 	blx	81000f60 <sceKernelGetThreadCpuAffinityMask>
+81000568:	2800      	cmp	r0, #0
+8100056a:	db55      	blt.n	81000618 <helper_main+0xf8>
+8100056c:	69b3      	ldr	r3, [r6, #24]
+8100056e:	4298      	cmp	r0, r3
+81000570:	d14e      	bne.n	81000610 <helper_main+0xf0>
+81000572:	6930      	ldr	r0, [r6, #16]
+81000574:	f000 ecfc 	blx	81000f70 <sceKernelSignalCond>
+81000578:	1e05      	subs	r5, r0, #0
+8100057a:	db60      	blt.n	8100063e <helper_main+0x11e>
+8100057c:	ed9f 8b8e 	vldr	d8, [pc, #568]	@ 810007b8 <helper_main+0x298>
+81000580:	f106 082c 	add.w	r8, r6, #44	@ 0x2c
+81000584:	6b73      	ldr	r3, [r6, #52]	@ 0x34
+81000586:	2b00      	cmp	r3, #0
+81000588:	d172      	bne.n	81000670 <helper_main+0x150>
+8100058a:	f106 0738 	add.w	r7, r6, #56	@ 0x38
+8100058e:	f3bf 8f5b 	dmb	ish
+81000592:	6bb3      	ldr	r3, [r6, #56]	@ 0x38
+81000594:	f3bf 8f5b 	dmb	ish
+81000598:	b17b      	cbz	r3, 810005ba <helper_main+0x9a>
+8100059a:	e069      	b.n	81000670 <helper_main+0x150>
+8100059c:	6b73      	ldr	r3, [r6, #52]	@ 0x34
+8100059e:	2b00      	cmp	r3, #0
+810005a0:	d166      	bne.n	81000670 <helper_main+0x150>
+810005a2:	f3bf 8f5b 	dmb	ish
+810005a6:	683c      	ldr	r4, [r7, #0]
+810005a8:	f3bf 8f5b 	dmb	ish
+810005ac:	4621      	mov	r1, r4
+810005ae:	b93c      	cbnz	r4, 810005c0 <helper_main+0xa0>
+810005b0:	68f0      	ldr	r0, [r6, #12]
+810005b2:	f000 ec9e 	blx	81000ef0 <sceKernelWaitCond>
+810005b6:	1e05      	subs	r5, r0, #0
+810005b8:	db6b      	blt.n	81000692 <helper_main+0x172>
+810005ba:	6af3      	ldr	r3, [r6, #44]	@ 0x2c
+810005bc:	2b00      	cmp	r3, #0
+810005be:	d0ed      	beq.n	8100059c <helper_main+0x7c>
+810005c0:	6b73      	ldr	r3, [r6, #52]	@ 0x34
+810005c2:	2b00      	cmp	r3, #0
+810005c4:	d154      	bne.n	81000670 <helper_main+0x150>
+810005c6:	f3bf 8f5b 	dmb	ish
+810005ca:	6bb4      	ldr	r4, [r6, #56]	@ 0x38
+810005cc:	f3bf 8f5b 	dmb	ish
+810005d0:	2c00      	cmp	r4, #0
+810005d2:	d14d      	bne.n	81000670 <helper_main+0x150>
+810005d4:	f908 878f 	vst1.32	{d8}, [r8]
+810005d8:	6930      	ldr	r0, [r6, #16]
+810005da:	f000 ecca 	blx	81000f70 <sceKernelSignalCond>
+810005de:	1e05      	subs	r5, r0, #0
+810005e0:	dad0      	bge.n	81000584 <helper_main+0x64>
+810005e2:	2101      	movs	r1, #1
+810005e4:	68b0      	ldr	r0, [r6, #8]
+810005e6:	f000 eccc 	blx	81000f80 <sceKernelUnlockMutex>
+810005ea:	68b0      	ldr	r0, [r6, #8]
+810005ec:	4622      	mov	r2, r4
+810005ee:	2101      	movs	r1, #1
+810005f0:	f000 ec6e 	blx	81000ed0 <sceKernelLockMutex>
+810005f4:	f3bf 8f5b 	dmb	ish
+810005f8:	42a0      	cmp	r0, r4
+810005fa:	f2c0 80d3 	blt.w	810007a4 <helper_main+0x284>
+810005fe:	e857 3f00 	ldrex	r3, [r7]
+81000602:	2b00      	cmp	r3, #0
+81000604:	d15a      	bne.n	810006bc <helper_main+0x19c>
+81000606:	e847 5200 	strex	r2, r5, [r7]
+8100060a:	2a00      	cmp	r2, #0
+8100060c:	d056      	beq.n	810006bc <helper_main+0x19c>
+8100060e:	e7f6      	b.n	810005fe <helper_main+0xde>
+81000610:	f648 70fd 	movw	r0, #36861	@ 0x8ffd
+81000614:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000618:	f106 0338 	add.w	r3, r6, #56	@ 0x38
+8100061c:	f3bf 8f5b 	dmb	ish
+81000620:	e853 2f00 	ldrex	r2, [r3]
+81000624:	2a00      	cmp	r2, #0
+81000626:	d103      	bne.n	81000630 <helper_main+0x110>
+81000628:	e843 0100 	strex	r1, r0, [r3]
+8100062c:	2900      	cmp	r1, #0
+8100062e:	d1f7      	bne.n	81000620 <helper_main+0x100>
+81000630:	f3bf 8f5b 	dmb	ish
+81000634:	6930      	ldr	r0, [r6, #16]
+81000636:	f000 ec9c 	blx	81000f70 <sceKernelSignalCond>
+8100063a:	1e05      	subs	r5, r0, #0
+8100063c:	da9e      	bge.n	8100057c <helper_main+0x5c>
+8100063e:	2101      	movs	r1, #1
+81000640:	68b0      	ldr	r0, [r6, #8]
+81000642:	f000 ec9e 	blx	81000f80 <sceKernelUnlockMutex>
+81000646:	68b0      	ldr	r0, [r6, #8]
+81000648:	2200      	movs	r2, #0
+8100064a:	2101      	movs	r1, #1
+8100064c:	f000 ec40 	blx	81000ed0 <sceKernelLockMutex>
+81000650:	2800      	cmp	r0, #0
+81000652:	f2c0 8098 	blt.w	81000786 <helper_main+0x266>
+81000656:	f106 0338 	add.w	r3, r6, #56	@ 0x38
+8100065a:	f3bf 8f5b 	dmb	ish
+8100065e:	e853 2f00 	ldrex	r2, [r3]
+81000662:	2a00      	cmp	r2, #0
+81000664:	d12a      	bne.n	810006bc <helper_main+0x19c>
+81000666:	e843 5100 	strex	r1, r5, [r3]
+8100066a:	2900      	cmp	r1, #0
+8100066c:	d026      	beq.n	810006bc <helper_main+0x19c>
+8100066e:	e7f6      	b.n	8100065e <helper_main+0x13e>
+81000670:	68b0      	ldr	r0, [r6, #8]
+81000672:	2101      	movs	r1, #1
+81000674:	f000 ec84 	blx	81000f80 <sceKernelUnlockMutex>
+81000678:	1e05      	subs	r5, r0, #0
+8100067a:	db60      	blt.n	8100073e <helper_main+0x21e>
+8100067c:	f3bf 8f5b 	dmb	ish
+81000680:	6bb0      	ldr	r0, [r6, #56]	@ 0x38
+81000682:	f3bf 8f5b 	dmb	ish
+81000686:	4605      	mov	r5, r0
+81000688:	ecbd 8b02 	vpop	{d8}
+8100068c:	4628      	mov	r0, r5
+8100068e:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
+81000692:	2101      	movs	r1, #1
+81000694:	68b0      	ldr	r0, [r6, #8]
+81000696:	f000 ec74 	blx	81000f80 <sceKernelUnlockMutex>
+8100069a:	68b0      	ldr	r0, [r6, #8]
+8100069c:	4622      	mov	r2, r4
+8100069e:	2101      	movs	r1, #1
+810006a0:	f000 ec16 	blx	81000ed0 <sceKernelLockMutex>
+810006a4:	f3bf 8f5b 	dmb	ish
+810006a8:	42a0      	cmp	r0, r4
+810006aa:	db3f      	blt.n	8100072c <helper_main+0x20c>
+810006ac:	e857 3f00 	ldrex	r3, [r7]
+810006b0:	2b00      	cmp	r3, #0
+810006b2:	d103      	bne.n	810006bc <helper_main+0x19c>
+810006b4:	e847 5200 	strex	r2, r5, [r7]
+810006b8:	2a00      	cmp	r2, #0
+810006ba:	d1f7      	bne.n	810006ac <helper_main+0x18c>
+810006bc:	f3bf 8f5b 	dmb	ish
+810006c0:	6930      	ldr	r0, [r6, #16]
+810006c2:	f000 ec56 	blx	81000f70 <sceKernelSignalCond>
+810006c6:	68b0      	ldr	r0, [r6, #8]
+810006c8:	2101      	movs	r1, #1
+810006ca:	f000 ec5a 	blx	81000f80 <sceKernelUnlockMutex>
+810006ce:	ecbd 8b02 	vpop	{d8}
+810006d2:	4628      	mov	r0, r5
+810006d4:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
+810006d8:	2101      	movs	r1, #1
+810006da:	68b0      	ldr	r0, [r6, #8]
+810006dc:	f000 ec50 	blx	81000f80 <sceKernelUnlockMutex>
+810006e0:	68b0      	ldr	r0, [r6, #8]
+810006e2:	4622      	mov	r2, r4
+810006e4:	2101      	movs	r1, #1
+810006e6:	f000 ebf4 	blx	81000ed0 <sceKernelLockMutex>
+810006ea:	42a0      	cmp	r0, r4
+810006ec:	db0c      	blt.n	81000708 <helper_main+0x1e8>
+810006ee:	f106 0338 	add.w	r3, r6, #56	@ 0x38
+810006f2:	f3bf 8f5b 	dmb	ish
+810006f6:	e853 2f00 	ldrex	r2, [r3]
+810006fa:	2a00      	cmp	r2, #0
+810006fc:	d1de      	bne.n	810006bc <helper_main+0x19c>
+810006fe:	e843 5100 	strex	r1, r5, [r3]
+81000702:	2900      	cmp	r1, #0
+81000704:	d0da      	beq.n	810006bc <helper_main+0x19c>
+81000706:	e7f6      	b.n	810006f6 <helper_main+0x1d6>
+81000708:	3638      	adds	r6, #56	@ 0x38
+8100070a:	f3bf 8f5b 	dmb	ish
+8100070e:	e856 3f00 	ldrex	r3, [r6]
+81000712:	42a3      	cmp	r3, r4
+81000714:	d103      	bne.n	8100071e <helper_main+0x1fe>
+81000716:	e846 5200 	strex	r2, r5, [r6]
+8100071a:	2a00      	cmp	r2, #0
+8100071c:	d1f7      	bne.n	8100070e <helper_main+0x1ee>
+8100071e:	f3bf 8f5b 	dmb	ish
+81000722:	ecbd 8b02 	vpop	{d8}
+81000726:	4628      	mov	r0, r5
+81000728:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
+8100072c:	e857 3f00 	ldrex	r3, [r7]
+81000730:	42a3      	cmp	r3, r4
+81000732:	d1f4      	bne.n	8100071e <helper_main+0x1fe>
+81000734:	e847 5200 	strex	r2, r5, [r7]
+81000738:	2a00      	cmp	r2, #0
+8100073a:	d0f0      	beq.n	8100071e <helper_main+0x1fe>
+8100073c:	e7f6      	b.n	8100072c <helper_main+0x20c>
+8100073e:	2101      	movs	r1, #1
+81000740:	68b0      	ldr	r0, [r6, #8]
+81000742:	f000 ec1e 	blx	81000f80 <sceKernelUnlockMutex>
+81000746:	68b0      	ldr	r0, [r6, #8]
+81000748:	2200      	movs	r2, #0
+8100074a:	2101      	movs	r1, #1
+8100074c:	f000 ebc0 	blx	81000ed0 <sceKernelLockMutex>
+81000750:	2800      	cmp	r0, #0
+81000752:	db0c      	blt.n	8100076e <helper_main+0x24e>
+81000754:	f106 0338 	add.w	r3, r6, #56	@ 0x38
+81000758:	f3bf 8f5b 	dmb	ish
+8100075c:	e853 2f00 	ldrex	r2, [r3]
+81000760:	2a00      	cmp	r2, #0
+81000762:	d1ab      	bne.n	810006bc <helper_main+0x19c>
+81000764:	e843 5100 	strex	r1, r5, [r3]
+81000768:	2900      	cmp	r1, #0
+8100076a:	d0a7      	beq.n	810006bc <helper_main+0x19c>
+8100076c:	e7f6      	b.n	8100075c <helper_main+0x23c>
+8100076e:	3638      	adds	r6, #56	@ 0x38
+81000770:	f3bf 8f5b 	dmb	ish
+81000774:	e856 3f00 	ldrex	r3, [r6]
+81000778:	2b00      	cmp	r3, #0
+8100077a:	d1d0      	bne.n	8100071e <helper_main+0x1fe>
+8100077c:	e846 5200 	strex	r2, r5, [r6]
+81000780:	2a00      	cmp	r2, #0
+81000782:	d0cc      	beq.n	8100071e <helper_main+0x1fe>
+81000784:	e7f6      	b.n	81000774 <helper_main+0x254>
+81000786:	3638      	adds	r6, #56	@ 0x38
+81000788:	f3bf 8f5b 	dmb	ish
+8100078c:	e856 3f00 	ldrex	r3, [r6]
+81000790:	2b00      	cmp	r3, #0
+81000792:	d1c4      	bne.n	8100071e <helper_main+0x1fe>
+81000794:	e846 5200 	strex	r2, r5, [r6]
+81000798:	2a00      	cmp	r2, #0
+8100079a:	d0c0      	beq.n	8100071e <helper_main+0x1fe>
+8100079c:	e7f6      	b.n	8100078c <helper_main+0x26c>
+8100079e:	f46f 45e0 	mvn.w	r5, #28672	@ 0x7000
+810007a2:	e771      	b.n	81000688 <helper_main+0x168>
+810007a4:	e857 3f00 	ldrex	r3, [r7]
+810007a8:	42a3      	cmp	r3, r4
+810007aa:	d1b8      	bne.n	8100071e <helper_main+0x1fe>
+810007ac:	e847 5200 	strex	r2, r5, [r7]
+810007b0:	2a00      	cmp	r2, #0
+810007b2:	d0b4      	beq.n	8100071e <helper_main+0x1fe>
+810007b4:	e7f6      	b.n	810007a4 <helper_main+0x284>
+810007b6:	bf00      	nop
+810007b8:	00000000 	.word	0x00000000
+810007bc:	00000001 	.word	0x00000001
+
+810007c0 <vyrRelayYieldTrustedCurrent>:
+810007c0:	b570      	push	{r4, r5, r6, lr}
+810007c2:	4605      	mov	r5, r0
+810007c4:	b082      	sub	sp, #8
+810007c6:	b109      	cbz	r1, 810007cc <vyrRelayYieldTrustedCurrent+0xc>
+810007c8:	2300      	movs	r3, #0
+810007ca:	700b      	strb	r3, [r1, #0]
+810007cc:	2d00      	cmp	r5, #0
+810007ce:	f000 80f8 	beq.w	810009c2 <vyrRelayYieldTrustedCurrent+0x202>
+810007d2:	6a6c      	ldr	r4, [r5, #36]	@ 0x24
+810007d4:	2c00      	cmp	r4, #0
+810007d6:	d162      	bne.n	8100089e <vyrRelayYieldTrustedCurrent+0xde>
+810007d8:	460e      	mov	r6, r1
+810007da:	f000 eb6a 	blx	81000eb0 <sceKernelGetThreadCurrentPriority>
+810007de:	1e02      	subs	r2, r0, #0
+810007e0:	db42      	blt.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810007e2:	696b      	ldr	r3, [r5, #20]
+810007e4:	429a      	cmp	r2, r3
+810007e6:	d14f      	bne.n	81000888 <vyrRelayYieldTrustedCurrent+0xc8>
+810007e8:	4620      	mov	r0, r4
+810007ea:	f000 ebba 	blx	81000f60 <sceKernelGetThreadCpuAffinityMask>
+810007ee:	1e02      	subs	r2, r0, #0
+810007f0:	db3a      	blt.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810007f2:	69ab      	ldr	r3, [r5, #24]
+810007f4:	429a      	cmp	r2, r3
+810007f6:	d147      	bne.n	81000888 <vyrRelayYieldTrustedCurrent+0xc8>
+810007f8:	f105 0438 	add.w	r4, r5, #56	@ 0x38
+810007fc:	f3bf 8f5b 	dmb	ish
+81000800:	6baa      	ldr	r2, [r5, #56]	@ 0x38
+81000802:	f3bf 8f5b 	dmb	ish
+81000806:	bb7a      	cbnz	r2, 81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+81000808:	68a8      	ldr	r0, [r5, #8]
+8100080a:	2101      	movs	r1, #1
+8100080c:	f000 eb60 	blx	81000ed0 <sceKernelLockMutex>
+81000810:	1e02      	subs	r2, r0, #0
+81000812:	db1d      	blt.n	81000850 <vyrRelayYieldTrustedCurrent+0x90>
+81000814:	f3bf 8f5b 	dmb	ish
+81000818:	6baa      	ldr	r2, [r5, #56]	@ 0x38
+8100081a:	f3bf 8f5b 	dmb	ish
+8100081e:	2a00      	cmp	r2, #0
+81000820:	d142      	bne.n	810008a8 <vyrRelayYieldTrustedCurrent+0xe8>
+81000822:	6b6b      	ldr	r3, [r5, #52]	@ 0x34
+81000824:	bbab      	cbnz	r3, 81000892 <vyrRelayYieldTrustedCurrent+0xd2>
+81000826:	6aab      	ldr	r3, [r5, #40]	@ 0x28
+81000828:	bb0b      	cbnz	r3, 8100086e <vyrRelayYieldTrustedCurrent+0xae>
+8100082a:	68a8      	ldr	r0, [r5, #8]
+8100082c:	2101      	movs	r1, #1
+8100082e:	f000 eba8 	blx	81000f80 <sceKernelUnlockMutex>
+81000832:	2800      	cmp	r0, #0
+81000834:	da23      	bge.n	8100087e <vyrRelayYieldTrustedCurrent+0xbe>
+81000836:	f3bf 8f5b 	dmb	ish
+8100083a:	e854 3f00 	ldrex	r3, [r4]
+8100083e:	2b00      	cmp	r3, #0
+81000840:	d103      	bne.n	8100084a <vyrRelayYieldTrustedCurrent+0x8a>
+81000842:	e844 0200 	strex	r2, r0, [r4]
+81000846:	2a00      	cmp	r2, #0
+81000848:	d1f7      	bne.n	8100083a <vyrRelayYieldTrustedCurrent+0x7a>
+8100084a:	f3bf 8f5b 	dmb	ish
+8100084e:	e016      	b.n	8100087e <vyrRelayYieldTrustedCurrent+0xbe>
+81000850:	f3bf 8f5b 	dmb	ish
+81000854:	e854 3f00 	ldrex	r3, [r4]
+81000858:	2b00      	cmp	r3, #0
+8100085a:	d103      	bne.n	81000864 <vyrRelayYieldTrustedCurrent+0xa4>
+8100085c:	e844 2100 	strex	r1, r2, [r4]
+81000860:	2900      	cmp	r1, #0
+81000862:	d1f7      	bne.n	81000854 <vyrRelayYieldTrustedCurrent+0x94>
+81000864:	f3bf 8f5b 	dmb	ish
+81000868:	4610      	mov	r0, r2
+8100086a:	b002      	add	sp, #8
+8100086c:	bd70      	pop	{r4, r5, r6, pc}
+8100086e:	6aeb      	ldr	r3, [r5, #44]	@ 0x2c
+81000870:	b373      	cbz	r3, 810008d0 <vyrRelayYieldTrustedCurrent+0x110>
+81000872:	68a8      	ldr	r0, [r5, #8]
+81000874:	2101      	movs	r1, #1
+81000876:	f000 eb84 	blx	81000f80 <sceKernelUnlockMutex>
+8100087a:	2800      	cmp	r0, #0
+8100087c:	db5a      	blt.n	81000934 <vyrRelayYieldTrustedCurrent+0x174>
+8100087e:	f648 72fa 	movw	r2, #36858	@ 0x8ffa
+81000882:	f6cf 72ff 	movt	r2, #65535	@ 0xffff
+81000886:	e7ef      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+81000888:	f648 72fd 	movw	r2, #36861	@ 0x8ffd
+8100088c:	f6cf 72ff 	movt	r2, #65535	@ 0xffff
+81000890:	e7ea      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+81000892:	68a8      	ldr	r0, [r5, #8]
+81000894:	2101      	movs	r1, #1
+81000896:	f000 eb74 	blx	81000f80 <sceKernelUnlockMutex>
+8100089a:	2800      	cmp	r0, #0
+8100089c:	db0b      	blt.n	810008b6 <vyrRelayYieldTrustedCurrent+0xf6>
+8100089e:	f648 72fc 	movw	r2, #36860	@ 0x8ffc
+810008a2:	f6cf 72ff 	movt	r2, #65535	@ 0xffff
+810008a6:	e7df      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810008a8:	68a8      	ldr	r0, [r5, #8]
+810008aa:	2101      	movs	r1, #1
+810008ac:	9201      	str	r2, [sp, #4]
+810008ae:	f000 eb68 	blx	81000f80 <sceKernelUnlockMutex>
+810008b2:	9a01      	ldr	r2, [sp, #4]
+810008b4:	e7d8      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810008b6:	f3bf 8f5b 	dmb	ish
+810008ba:	e854 3f00 	ldrex	r3, [r4]
+810008be:	2b00      	cmp	r3, #0
+810008c0:	d103      	bne.n	810008ca <vyrRelayYieldTrustedCurrent+0x10a>
+810008c2:	e844 0200 	strex	r2, r0, [r4]
+810008c6:	2a00      	cmp	r2, #0
+810008c8:	d1f7      	bne.n	810008ba <vyrRelayYieldTrustedCurrent+0xfa>
+810008ca:	f3bf 8f5b 	dmb	ish
+810008ce:	e7e6      	b.n	8100089e <vyrRelayYieldTrustedCurrent+0xde>
+810008d0:	f105 022c 	add.w	r2, r5, #44	@ 0x2c
+810008d4:	eddf 0b44 	vldr	d16, [pc, #272]	@ 810009e8 <vyrRelayYieldTrustedCurrent+0x228>
+810008d8:	9301      	str	r3, [sp, #4]
+810008da:	f942 078f 	vst1.32	{d16}, [r2]
+810008de:	68e8      	ldr	r0, [r5, #12]
+810008e0:	f000 eb46 	blx	81000f70 <sceKernelSignalCond>
+810008e4:	1e02      	subs	r2, r0, #0
+810008e6:	db30      	blt.n	8100094a <vyrRelayYieldTrustedCurrent+0x18a>
+810008e8:	b166      	cbz	r6, 81000904 <vyrRelayYieldTrustedCurrent+0x144>
+810008ea:	2302      	movs	r3, #2
+810008ec:	7033      	strb	r3, [r6, #0]
+810008ee:	e009      	b.n	81000904 <vyrRelayYieldTrustedCurrent+0x144>
+810008f0:	6b2b      	ldr	r3, [r5, #48]	@ 0x30
+810008f2:	2b00      	cmp	r3, #0
+810008f4:	d14e      	bne.n	81000994 <vyrRelayYieldTrustedCurrent+0x1d4>
+810008f6:	f3bf 8f5b 	dmb	ish
+810008fa:	6823      	ldr	r3, [r4, #0]
+810008fc:	f3bf 8f5b 	dmb	ish
+81000900:	2b00      	cmp	r3, #0
+81000902:	d146      	bne.n	81000992 <vyrRelayYieldTrustedCurrent+0x1d2>
+81000904:	6928      	ldr	r0, [r5, #16]
+81000906:	2100      	movs	r1, #0
+81000908:	f000 eaf2 	blx	81000ef0 <sceKernelWaitCond>
+8100090c:	1e02      	subs	r2, r0, #0
+8100090e:	daef      	bge.n	810008f0 <vyrRelayYieldTrustedCurrent+0x130>
+81000910:	f3bf 8f5b 	dmb	ish
+81000914:	e854 3f00 	ldrex	r3, [r4]
+81000918:	2b00      	cmp	r3, #0
+8100091a:	d103      	bne.n	81000924 <vyrRelayYieldTrustedCurrent+0x164>
+8100091c:	e844 2100 	strex	r1, r2, [r4]
+81000920:	2900      	cmp	r1, #0
+81000922:	d1f7      	bne.n	81000914 <vyrRelayYieldTrustedCurrent+0x154>
+81000924:	f3bf 8f5b 	dmb	ish
+81000928:	4628      	mov	r0, r5
+8100092a:	9201      	str	r2, [sp, #4]
+8100092c:	f7ff fdd8 	bl	810004e0 <release_owned>
+81000930:	9a01      	ldr	r2, [sp, #4]
+81000932:	e799      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+81000934:	f3bf 8f5b 	dmb	ish
+81000938:	e854 3f00 	ldrex	r3, [r4]
+8100093c:	2b00      	cmp	r3, #0
+8100093e:	d184      	bne.n	8100084a <vyrRelayYieldTrustedCurrent+0x8a>
+81000940:	e844 0200 	strex	r2, r0, [r4]
+81000944:	2a00      	cmp	r2, #0
+81000946:	d080      	beq.n	8100084a <vyrRelayYieldTrustedCurrent+0x8a>
+81000948:	e7f6      	b.n	81000938 <vyrRelayYieldTrustedCurrent+0x178>
+8100094a:	9b01      	ldr	r3, [sp, #4]
+8100094c:	62eb      	str	r3, [r5, #44]	@ 0x2c
+8100094e:	f3bf 8f5b 	dmb	ish
+81000952:	e854 3f00 	ldrex	r3, [r4]
+81000956:	2b00      	cmp	r3, #0
+81000958:	d103      	bne.n	81000962 <vyrRelayYieldTrustedCurrent+0x1a2>
+8100095a:	e844 2100 	strex	r1, r2, [r4]
+8100095e:	2900      	cmp	r1, #0
+81000960:	d1f7      	bne.n	81000952 <vyrRelayYieldTrustedCurrent+0x192>
+81000962:	f3bf 8f5b 	dmb	ish
+81000966:	2101      	movs	r1, #1
+81000968:	68a8      	ldr	r0, [r5, #8]
+8100096a:	9201      	str	r2, [sp, #4]
+8100096c:	f000 eb08 	blx	81000f80 <sceKernelUnlockMutex>
+81000970:	2800      	cmp	r0, #0
+81000972:	9a01      	ldr	r2, [sp, #4]
+81000974:	f6bf af78 	bge.w	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+81000978:	f3bf 8f5b 	dmb	ish
+8100097c:	e854 3f00 	ldrex	r3, [r4]
+81000980:	2b00      	cmp	r3, #0
+81000982:	f47f af6f 	bne.w	81000864 <vyrRelayYieldTrustedCurrent+0xa4>
+81000986:	e844 0100 	strex	r1, r0, [r4]
+8100098a:	2900      	cmp	r1, #0
+8100098c:	f43f af6a 	beq.w	81000864 <vyrRelayYieldTrustedCurrent+0xa4>
+81000990:	e7f4      	b.n	8100097c <vyrRelayYieldTrustedCurrent+0x1bc>
+81000992:	6b2b      	ldr	r3, [r5, #48]	@ 0x30
+81000994:	2b00      	cmp	r3, #0
+81000996:	bf18      	it	ne
+81000998:	2e00      	cmpne	r6, #0
+8100099a:	bf1c      	itt	ne
+8100099c:	2301      	movne	r3, #1
+8100099e:	7033      	strbne	r3, [r6, #0]
+810009a0:	f3bf 8f5b 	dmb	ish
+810009a4:	6bab      	ldr	r3, [r5, #56]	@ 0x38
+810009a6:	9301      	str	r3, [sp, #4]
+810009a8:	f3bf 8f5b 	dmb	ish
+810009ac:	2101      	movs	r1, #1
+810009ae:	68a8      	ldr	r0, [r5, #8]
+810009b0:	f000 eae6 	blx	81000f80 <sceKernelUnlockMutex>
+810009b4:	1e02      	subs	r2, r0, #0
+810009b6:	9b01      	ldr	r3, [sp, #4]
+810009b8:	db06      	blt.n	810009c8 <vyrRelayYieldTrustedCurrent+0x208>
+810009ba:	2b00      	cmp	r3, #0
+810009bc:	bf18      	it	ne
+810009be:	461a      	movne	r2, r3
+810009c0:	e752      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810009c2:	f46f 42e0 	mvn.w	r2, #28672	@ 0x7000
+810009c6:	e74f      	b.n	81000868 <vyrRelayYieldTrustedCurrent+0xa8>
+810009c8:	f3bf 8f5b 	dmb	ish
+810009cc:	e854 1f00 	ldrex	r1, [r4]
+810009d0:	2900      	cmp	r1, #0
+810009d2:	d103      	bne.n	810009dc <vyrRelayYieldTrustedCurrent+0x21c>
+810009d4:	e844 2000 	strex	r0, r2, [r4]
+810009d8:	2800      	cmp	r0, #0
+810009da:	d1f7      	bne.n	810009cc <vyrRelayYieldTrustedCurrent+0x20c>
+810009dc:	f3bf 8f5b 	dmb	ish
+810009e0:	e7eb      	b.n	810009ba <vyrRelayYieldTrustedCurrent+0x1fa>
+810009e2:	bf00      	nop
+810009e4:	f3af 8000 	nop.w
+810009e8:	00000001 	.word	0x00000001
+810009ec:	00000000 	.word	0x00000000
+
+810009f0 <vyrRelayYieldForCurrent>:
+810009f0:	1e0b      	subs	r3, r1, #0
+810009f2:	db05      	blt.n	81000a00 <vyrRelayYieldForCurrent+0x10>
+810009f4:	b188      	cbz	r0, 81000a1a <vyrRelayYieldForCurrent+0x2a>
+810009f6:	6801      	ldr	r1, [r0, #0]
+810009f8:	4299      	cmp	r1, r3
+810009fa:	d106      	bne.n	81000a0a <vyrRelayYieldForCurrent+0x1a>
+810009fc:	4611      	mov	r1, r2
+810009fe:	e6df      	b.n	810007c0 <vyrRelayYieldTrustedCurrent>
+81000a00:	b10a      	cbz	r2, 81000a06 <vyrRelayYieldForCurrent+0x16>
+81000a02:	2100      	movs	r1, #0
+81000a04:	7011      	strb	r1, [r2, #0]
+81000a06:	4618      	mov	r0, r3
+81000a08:	4770      	bx	lr
+81000a0a:	b10a      	cbz	r2, 81000a10 <vyrRelayYieldForCurrent+0x20>
+81000a0c:	2300      	movs	r3, #0
+81000a0e:	7013      	strb	r3, [r2, #0]
+81000a10:	f648 70fe 	movw	r0, #36862	@ 0x8ffe
+81000a14:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000a18:	4770      	bx	lr
+81000a1a:	b102      	cbz	r2, 81000a1e <vyrRelayYieldForCurrent+0x2e>
+81000a1c:	7010      	strb	r0, [r2, #0]
+81000a1e:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+81000a22:	4770      	bx	lr
+
+81000a24 <vitaYieldRelayYieldEx>:
+81000a24:	b510      	push	{r4, lr}
+81000a26:	4604      	mov	r4, r0
+81000a28:	b082      	sub	sp, #8
+81000a2a:	b189      	cbz	r1, 81000a50 <vitaYieldRelayYieldEx+0x2c>
+81000a2c:	2300      	movs	r3, #0
+81000a2e:	700b      	strb	r3, [r1, #0]
+81000a30:	9101      	str	r1, [sp, #4]
+81000a32:	f000 ea46 	blx	81000ec0 <sceKernelGetThreadId>
+81000a36:	2800      	cmp	r0, #0
+81000a38:	db0f      	blt.n	81000a5a <vitaYieldRelayYieldEx+0x36>
+81000a3a:	9901      	ldr	r1, [sp, #4]
+81000a3c:	b1dc      	cbz	r4, 81000a76 <vitaYieldRelayYieldEx+0x52>
+81000a3e:	6822      	ldr	r2, [r4, #0]
+81000a40:	2300      	movs	r3, #0
+81000a42:	4282      	cmp	r2, r0
+81000a44:	d115      	bne.n	81000a72 <vitaYieldRelayYieldEx+0x4e>
+81000a46:	4620      	mov	r0, r4
+81000a48:	b002      	add	sp, #8
+81000a4a:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000a4e:	e6b7      	b.n	810007c0 <vyrRelayYieldTrustedCurrent>
+81000a50:	9101      	str	r1, [sp, #4]
+81000a52:	f000 ea36 	blx	81000ec0 <sceKernelGetThreadId>
+81000a56:	2800      	cmp	r0, #0
+81000a58:	da01      	bge.n	81000a5e <vitaYieldRelayYieldEx+0x3a>
+81000a5a:	b002      	add	sp, #8
+81000a5c:	bd10      	pop	{r4, pc}
+81000a5e:	9901      	ldr	r1, [sp, #4]
+81000a60:	b154      	cbz	r4, 81000a78 <vitaYieldRelayYieldEx+0x54>
+81000a62:	6823      	ldr	r3, [r4, #0]
+81000a64:	4283      	cmp	r3, r0
+81000a66:	d0ee      	beq.n	81000a46 <vitaYieldRelayYieldEx+0x22>
+81000a68:	f648 70fe 	movw	r0, #36862	@ 0x8ffe
+81000a6c:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000a70:	e7f3      	b.n	81000a5a <vitaYieldRelayYieldEx+0x36>
+81000a72:	700b      	strb	r3, [r1, #0]
+81000a74:	e7f8      	b.n	81000a68 <vitaYieldRelayYieldEx+0x44>
+81000a76:	700c      	strb	r4, [r1, #0]
+81000a78:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+81000a7c:	e7ed      	b.n	81000a5a <vitaYieldRelayYieldEx+0x36>
+81000a7e:	bf00      	nop
+
+81000a80 <vitaYieldRelayYield>:
+81000a80:	b510      	push	{r4, lr}
+81000a82:	4604      	mov	r4, r0
+81000a84:	f000 ea1c 	blx	81000ec0 <sceKernelGetThreadId>
+81000a88:	2800      	cmp	r0, #0
+81000a8a:	db0c      	blt.n	81000aa6 <vitaYieldRelayYield+0x26>
+81000a8c:	b164      	cbz	r4, 81000aa8 <vitaYieldRelayYield+0x28>
+81000a8e:	6823      	ldr	r3, [r4, #0]
+81000a90:	4298      	cmp	r0, r3
+81000a92:	d104      	bne.n	81000a9e <vitaYieldRelayYield+0x1e>
+81000a94:	4620      	mov	r0, r4
+81000a96:	2100      	movs	r1, #0
+81000a98:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000a9c:	e690      	b.n	810007c0 <vyrRelayYieldTrustedCurrent>
+81000a9e:	f648 70fe 	movw	r0, #36862	@ 0x8ffe
+81000aa2:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000aa6:	bd10      	pop	{r4, pc}
+81000aa8:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+81000aac:	bd10      	pop	{r4, pc}
+81000aae:	bf00      	nop
+
+81000ab0 <vyrRelayDestroyTrustedCurrent>:
+81000ab0:	2800      	cmp	r0, #0
+81000ab2:	d06c      	beq.n	81000b8e <vyrRelayDestroyTrustedCurrent+0xde>
+81000ab4:	b570      	push	{r4, r5, r6, lr}
+81000ab6:	b082      	sub	sp, #8
+81000ab8:	6804      	ldr	r4, [r0, #0]
+81000aba:	b1fc      	cbz	r4, 81000afc <vyrRelayDestroyTrustedCurrent+0x4c>
+81000abc:	68a3      	ldr	r3, [r4, #8]
+81000abe:	2201      	movs	r2, #1
+81000ac0:	4606      	mov	r6, r0
+81000ac2:	6262      	str	r2, [r4, #36]	@ 0x24
+81000ac4:	2b00      	cmp	r3, #0
+81000ac6:	da1c      	bge.n	81000b02 <vyrRelayDestroyTrustedCurrent+0x52>
+81000ac8:	69e3      	ldr	r3, [r4, #28]
+81000aca:	b113      	cbz	r3, 81000ad2 <vyrRelayDestroyTrustedCurrent+0x22>
+81000acc:	6a22      	ldr	r2, [r4, #32]
+81000ace:	2a00      	cmp	r2, #0
+81000ad0:	d03c      	beq.n	81000b4c <vyrRelayDestroyTrustedCurrent+0x9c>
+81000ad2:	6860      	ldr	r0, [r4, #4]
+81000ad4:	2800      	cmp	r0, #0
+81000ad6:	da1d      	bge.n	81000b14 <vyrRelayDestroyTrustedCurrent+0x64>
+81000ad8:	6920      	ldr	r0, [r4, #16]
+81000ada:	2800      	cmp	r0, #0
+81000adc:	da24      	bge.n	81000b28 <vyrRelayDestroyTrustedCurrent+0x78>
+81000ade:	68e0      	ldr	r0, [r4, #12]
+81000ae0:	2800      	cmp	r0, #0
+81000ae2:	da2b      	bge.n	81000b3c <vyrRelayDestroyTrustedCurrent+0x8c>
+81000ae4:	68a0      	ldr	r0, [r4, #8]
+81000ae6:	2800      	cmp	r0, #0
+81000ae8:	db03      	blt.n	81000af2 <vyrRelayDestroyTrustedCurrent+0x42>
+81000aea:	f000 ea22 	blx	81000f30 <sceKernelDeleteMutex>
+81000aee:	2800      	cmp	r0, #0
+81000af0:	db05      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000af2:	4620      	mov	r0, r4
+81000af4:	f000 ea5c 	blx	81000fb0 <free>
+81000af8:	2300      	movs	r3, #0
+81000afa:	6033      	str	r3, [r6, #0]
+81000afc:	2000      	movs	r0, #0
+81000afe:	b002      	add	sp, #8
+81000b00:	bd70      	pop	{r4, r5, r6, pc}
+81000b02:	4620      	mov	r0, r4
+81000b04:	f7ff fcec 	bl	810004e0 <release_owned>
+81000b08:	2800      	cmp	r0, #0
+81000b0a:	dbf8      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b0c:	69e3      	ldr	r3, [r4, #28]
+81000b0e:	2b00      	cmp	r3, #0
+81000b10:	d1dc      	bne.n	81000acc <vyrRelayDestroyTrustedCurrent+0x1c>
+81000b12:	e7de      	b.n	81000ad2 <vyrRelayDestroyTrustedCurrent+0x22>
+81000b14:	f000 ea14 	blx	81000f40 <sceKernelDeleteThread>
+81000b18:	2800      	cmp	r0, #0
+81000b1a:	dbf0      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b1c:	6920      	ldr	r0, [r4, #16]
+81000b1e:	f04f 33ff 	mov.w	r3, #4294967295	@ 0xffffffff
+81000b22:	6063      	str	r3, [r4, #4]
+81000b24:	2800      	cmp	r0, #0
+81000b26:	dbda      	blt.n	81000ade <vyrRelayDestroyTrustedCurrent+0x2e>
+81000b28:	f000 e9fa 	blx	81000f20 <sceKernelDeleteCond>
+81000b2c:	2800      	cmp	r0, #0
+81000b2e:	dbe6      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b30:	68e0      	ldr	r0, [r4, #12]
+81000b32:	f04f 33ff 	mov.w	r3, #4294967295	@ 0xffffffff
+81000b36:	6123      	str	r3, [r4, #16]
+81000b38:	2800      	cmp	r0, #0
+81000b3a:	dbd3      	blt.n	81000ae4 <vyrRelayDestroyTrustedCurrent+0x34>
+81000b3c:	f000 e9f0 	blx	81000f20 <sceKernelDeleteCond>
+81000b40:	2800      	cmp	r0, #0
+81000b42:	dbdc      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b44:	f04f 33ff 	mov.w	r3, #4294967295	@ 0xffffffff
+81000b48:	60e3      	str	r3, [r4, #12]
+81000b4a:	e7cb      	b.n	81000ae4 <vyrRelayDestroyTrustedCurrent+0x34>
+81000b4c:	68a0      	ldr	r0, [r4, #8]
+81000b4e:	2101      	movs	r1, #1
+81000b50:	9200      	str	r2, [sp, #0]
+81000b52:	f000 e9be 	blx	81000ed0 <sceKernelLockMutex>
+81000b56:	2800      	cmp	r0, #0
+81000b58:	dbd1      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b5a:	2501      	movs	r5, #1
+81000b5c:	68e0      	ldr	r0, [r4, #12]
+81000b5e:	6365      	str	r5, [r4, #52]	@ 0x34
+81000b60:	f000 ea06 	blx	81000f70 <sceKernelSignalCond>
+81000b64:	4629      	mov	r1, r5
+81000b66:	9001      	str	r0, [sp, #4]
+81000b68:	68a0      	ldr	r0, [r4, #8]
+81000b6a:	f000 ea0a 	blx	81000f80 <sceKernelUnlockMutex>
+81000b6e:	9b01      	ldr	r3, [sp, #4]
+81000b70:	2b00      	cmp	r3, #0
+81000b72:	bfb8      	it	lt
+81000b74:	4618      	movlt	r0, r3
+81000b76:	dbc2      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b78:	2800      	cmp	r0, #0
+81000b7a:	dbc0      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b7c:	9a00      	ldr	r2, [sp, #0]
+81000b7e:	6860      	ldr	r0, [r4, #4]
+81000b80:	4611      	mov	r1, r2
+81000b82:	f000 e9be 	blx	81000f00 <sceKernelWaitThreadEnd>
+81000b86:	2800      	cmp	r0, #0
+81000b88:	dbb9      	blt.n	81000afe <vyrRelayDestroyTrustedCurrent+0x4e>
+81000b8a:	6225      	str	r5, [r4, #32]
+81000b8c:	e7a1      	b.n	81000ad2 <vyrRelayDestroyTrustedCurrent+0x22>
+81000b8e:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+81000b92:	4770      	bx	lr
+
+81000b94 <vitaYieldRelayDestroy>:
+81000b94:	b1d0      	cbz	r0, 81000bcc <vitaYieldRelayDestroy+0x38>
+81000b96:	6803      	ldr	r3, [r0, #0]
+81000b98:	b1b3      	cbz	r3, 81000bc8 <vitaYieldRelayDestroy+0x34>
+81000b9a:	b510      	push	{r4, lr}
+81000b9c:	b082      	sub	sp, #8
+81000b9e:	4604      	mov	r4, r0
+81000ba0:	9301      	str	r3, [sp, #4]
+81000ba2:	f000 e98e 	blx	81000ec0 <sceKernelGetThreadId>
+81000ba6:	2800      	cmp	r0, #0
+81000ba8:	db0c      	blt.n	81000bc4 <vitaYieldRelayDestroy+0x30>
+81000baa:	9b01      	ldr	r3, [sp, #4]
+81000bac:	681b      	ldr	r3, [r3, #0]
+81000bae:	4283      	cmp	r3, r0
+81000bb0:	d104      	bne.n	81000bbc <vitaYieldRelayDestroy+0x28>
+81000bb2:	4620      	mov	r0, r4
+81000bb4:	b002      	add	sp, #8
+81000bb6:	e8bd 4010 	ldmia.w	sp!, {r4, lr}
+81000bba:	e779      	b.n	81000ab0 <vyrRelayDestroyTrustedCurrent>
+81000bbc:	f648 70fe 	movw	r0, #36862	@ 0x8ffe
+81000bc0:	f6cf 70ff 	movt	r0, #65535	@ 0xffff
+81000bc4:	b002      	add	sp, #8
+81000bc6:	bd10      	pop	{r4, pc}
+81000bc8:	4618      	mov	r0, r3
+81000bca:	4770      	bx	lr
+81000bcc:	f46f 40e0 	mvn.w	r0, #28672	@ 0x7000
+81000bd0:	4770      	bx	lr
+81000bd2:	bf00      	nop
+
+81000bd4 <vitaYieldRelayCreate>:
+81000bd4:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
+81000bd8:	b088      	sub	sp, #32
+81000bda:	2800      	cmp	r0, #0
+81000bdc:	f000 80c7 	beq.w	81000d6e <vitaYieldRelayCreate+0x19a>
+81000be0:	6805      	ldr	r5, [r0, #0]
+81000be2:	2d00      	cmp	r5, #0
+81000be4:	f040 80c3 	bne.w	81000d6e <vitaYieldRelayCreate+0x19a>
+81000be8:	4680      	mov	r8, r0
+81000bea:	f000 e96a 	blx	81000ec0 <sceKernelGetThreadId>
+81000bee:	1e04      	subs	r4, r0, #0
+81000bf0:	f2c0 80b9 	blt.w	81000d66 <vitaYieldRelayCreate+0x192>
+81000bf4:	f000 e95c 	blx	81000eb0 <sceKernelGetThreadCurrentPriority>
+81000bf8:	1e06      	subs	r6, r0, #0
+81000bfa:	bfb8      	it	lt
+81000bfc:	4634      	movlt	r4, r6
+81000bfe:	f2c0 80b2 	blt.w	81000d66 <vitaYieldRelayCreate+0x192>
+81000c02:	4628      	mov	r0, r5
+81000c04:	f000 e9ac 	blx	81000f60 <sceKernelGetThreadCpuAffinityMask>
+81000c08:	1e07      	subs	r7, r0, #0
+81000c0a:	bfb8      	it	lt
+81000c0c:	463c      	movlt	r4, r7
+81000c0e:	f2c0 80aa 	blt.w	81000d66 <vitaYieldRelayCreate+0x192>
+81000c12:	1e73      	subs	r3, r6, #1
+81000c14:	2bfd      	cmp	r3, #253	@ 0xfd
+81000c16:	f200 80ad 	bhi.w	81000d74 <vitaYieldRelayCreate+0x1a0>
+81000c1a:	f5a7 3380 	sub.w	r3, r7, #65536	@ 0x10000
+81000c1e:	f423 3380 	bic.w	r3, r3, #65536	@ 0x10000
+81000c22:	f5b7 2f80 	cmp.w	r7, #262144	@ 0x40000
+81000c26:	bf18      	it	ne
+81000c28:	42ab      	cmpne	r3, r5
+81000c2a:	bf14      	ite	ne
+81000c2c:	2301      	movne	r3, #1
+81000c2e:	2300      	moveq	r3, #0
+81000c30:	f040 80a0 	bne.w	81000d74 <vitaYieldRelayCreate+0x1a0>
+81000c34:	213c      	movs	r1, #60	@ 0x3c
+81000c36:	2001      	movs	r0, #1
+81000c38:	9304      	str	r3, [sp, #16]
+81000c3a:	f000 e9b2 	blx	81000fa0 <calloc>
+81000c3e:	9007      	str	r0, [sp, #28]
+81000c40:	2800      	cmp	r0, #0
+81000c42:	f000 80de 	beq.w	81000e02 <vitaYieldRelayCreate+0x22e>
+81000c46:	f04f 32ff 	mov.w	r2, #4294967295	@ 0xffffffff
+81000c4a:	9b04      	ldr	r3, [sp, #16]
+81000c4c:	6004      	str	r4, [r0, #0]
+81000c4e:	e9c0 6705 	strd	r6, r7, [r0, #20]
+81000c52:	e9c0 2203 	strd	r2, r2, [r0, #12]
+81000c56:	e9c0 2201 	strd	r2, r2, [r0, #4]
+81000c5a:	6383      	str	r3, [r0, #56]	@ 0x38
+81000c5c:	9d07      	ldr	r5, [sp, #28]
+81000c5e:	f241 0014 	movw	r0, #4116	@ 0x1014
+81000c62:	461a      	mov	r2, r3
+81000c64:	4619      	mov	r1, r3
+81000c66:	f2c8 1000 	movt	r0, #33024	@ 0x8100
+81000c6a:	9305      	str	r3, [sp, #20]
+81000c6c:	f8c8 5000 	str.w	r5, [r8]
+81000c70:	f000 e8fe 	blx	81000e70 <sceKernelCreateMutex>
+81000c74:	9b07      	ldr	r3, [sp, #28]
+81000c76:	60a8      	str	r0, [r5, #8]
+81000c78:	689d      	ldr	r5, [r3, #8]
+81000c7a:	9304      	str	r3, [sp, #16]
+81000c7c:	2d00      	cmp	r5, #0
+81000c7e:	db64      	blt.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000c80:	9b05      	ldr	r3, [sp, #20]
+81000c82:	f241 0028 	movw	r0, #4136	@ 0x1028
+81000c86:	462a      	mov	r2, r5
+81000c88:	f2c8 1000 	movt	r0, #33024	@ 0x8100
+81000c8c:	4619      	mov	r1, r3
+81000c8e:	f000 e8e8 	blx	81000e60 <sceKernelCreateCond>
+81000c92:	9b04      	ldr	r3, [sp, #16]
+81000c94:	9a07      	ldr	r2, [sp, #28]
+81000c96:	60d8      	str	r0, [r3, #12]
+81000c98:	68d5      	ldr	r5, [r2, #12]
+81000c9a:	2d00      	cmp	r5, #0
+81000c9c:	db55      	blt.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000c9e:	2300      	movs	r3, #0
+81000ca0:	f241 0040 	movw	r0, #4160	@ 0x1040
+81000ca4:	4615      	mov	r5, r2
+81000ca6:	4619      	mov	r1, r3
+81000ca8:	6892      	ldr	r2, [r2, #8]
+81000caa:	f2c8 1000 	movt	r0, #33024	@ 0x8100
+81000cae:	f000 e8d8 	blx	81000e60 <sceKernelCreateCond>
+81000cb2:	9b07      	ldr	r3, [sp, #28]
+81000cb4:	6128      	str	r0, [r5, #16]
+81000cb6:	691d      	ldr	r5, [r3, #16]
+81000cb8:	9304      	str	r3, [sp, #16]
+81000cba:	2d00      	cmp	r5, #0
+81000cbc:	db45      	blt.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000cbe:	2100      	movs	r1, #0
+81000cc0:	f241 0054 	movw	r0, #4180	@ 0x1054
+81000cc4:	9102      	str	r1, [sp, #8]
+81000cc6:	f44f 4380 	mov.w	r3, #16384	@ 0x4000
+81000cca:	9100      	str	r1, [sp, #0]
+81000ccc:	f240 5121 	movw	r1, #1313	@ 0x521
+81000cd0:	4632      	mov	r2, r6
+81000cd2:	f2c8 1100 	movt	r1, #33024	@ 0x8100
+81000cd6:	f2c8 1000 	movt	r0, #33024	@ 0x8100
+81000cda:	9701      	str	r7, [sp, #4]
+81000cdc:	f000 e8d0 	blx	81000e80 <sceKernelCreateThread>
+81000ce0:	9b04      	ldr	r3, [sp, #16]
+81000ce2:	6058      	str	r0, [r3, #4]
+81000ce4:	9b07      	ldr	r3, [sp, #28]
+81000ce6:	685d      	ldr	r5, [r3, #4]
+81000ce8:	2d00      	cmp	r5, #0
+81000cea:	db2e      	blt.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000cec:	6898      	ldr	r0, [r3, #8]
+81000cee:	2200      	movs	r2, #0
+81000cf0:	2101      	movs	r1, #1
+81000cf2:	f000 e8ee 	blx	81000ed0 <sceKernelLockMutex>
+81000cf6:	1e05      	subs	r5, r0, #0
+81000cf8:	db27      	blt.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000cfa:	9b07      	ldr	r3, [sp, #28]
+81000cfc:	aa07      	add	r2, sp, #28
+81000cfe:	2104      	movs	r1, #4
+81000d00:	6858      	ldr	r0, [r3, #4]
+81000d02:	f000 e8ee 	blx	81000ee0 <sceKernelStartThread>
+81000d06:	9b07      	ldr	r3, [sp, #28]
+81000d08:	1e05      	subs	r5, r0, #0
+81000d0a:	bfa4      	itt	ge
+81000d0c:	2201      	movge	r2, #1
+81000d0e:	61da      	strge	r2, [r3, #28]
+81000d10:	da0d      	bge.n	81000d2e <vitaYieldRelayCreate+0x15a>
+81000d12:	e061      	b.n	81000dd8 <vitaYieldRelayCreate+0x204>
+81000d14:	f3bf 8f5b 	dmb	ish
+81000d18:	6b99      	ldr	r1, [r3, #56]	@ 0x38
+81000d1a:	f3bf 8f5b 	dmb	ish
+81000d1e:	9b07      	ldr	r3, [sp, #28]
+81000d20:	b941      	cbnz	r1, 81000d34 <vitaYieldRelayCreate+0x160>
+81000d22:	6918      	ldr	r0, [r3, #16]
+81000d24:	f000 e8e4 	blx	81000ef0 <sceKernelWaitCond>
+81000d28:	1e05      	subs	r5, r0, #0
+81000d2a:	9b07      	ldr	r3, [sp, #28]
+81000d2c:	db27      	blt.n	81000d7e <vitaYieldRelayCreate+0x1aa>
+81000d2e:	6a9a      	ldr	r2, [r3, #40]	@ 0x28
+81000d30:	2a00      	cmp	r2, #0
+81000d32:	d0ef      	beq.n	81000d14 <vitaYieldRelayCreate+0x140>
+81000d34:	f3bf 8f5b 	dmb	ish
+81000d38:	6b9d      	ldr	r5, [r3, #56]	@ 0x38
+81000d3a:	f3bf 8f5b 	dmb	ish
+81000d3e:	9b07      	ldr	r3, [sp, #28]
+81000d40:	b375      	cbz	r5, 81000da0 <vitaYieldRelayCreate+0x1cc>
+81000d42:	6898      	ldr	r0, [r3, #8]
+81000d44:	2101      	movs	r1, #1
+81000d46:	f000 e91c 	blx	81000f80 <sceKernelUnlockMutex>
+81000d4a:	f8d8 4000 	ldr.w	r4, [r8]
+81000d4e:	b14c      	cbz	r4, 81000d64 <vitaYieldRelayCreate+0x190>
+81000d50:	f000 e8b6 	blx	81000ec0 <sceKernelGetThreadId>
+81000d54:	2800      	cmp	r0, #0
+81000d56:	db05      	blt.n	81000d64 <vitaYieldRelayCreate+0x190>
+81000d58:	6823      	ldr	r3, [r4, #0]
+81000d5a:	4298      	cmp	r0, r3
+81000d5c:	d102      	bne.n	81000d64 <vitaYieldRelayCreate+0x190>
+81000d5e:	4640      	mov	r0, r8
+81000d60:	f7ff fea6 	bl	81000ab0 <vyrRelayDestroyTrustedCurrent>
+81000d64:	462c      	mov	r4, r5
+81000d66:	4620      	mov	r0, r4
+81000d68:	b008      	add	sp, #32
+81000d6a:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
+81000d6e:	f46f 44e0 	mvn.w	r4, #28672	@ 0x7000
+81000d72:	e7f8      	b.n	81000d66 <vitaYieldRelayCreate+0x192>
+81000d74:	f648 74fd 	movw	r4, #36861	@ 0x8ffd
+81000d78:	f6cf 74ff 	movt	r4, #65535	@ 0xffff
+81000d7c:	e7f3      	b.n	81000d66 <vitaYieldRelayCreate+0x192>
+81000d7e:	3338      	adds	r3, #56	@ 0x38
+81000d80:	f3bf 8f5b 	dmb	ish
+81000d84:	e853 2f00 	ldrex	r2, [r3]
+81000d88:	2a00      	cmp	r2, #0
+81000d8a:	d103      	bne.n	81000d94 <vitaYieldRelayCreate+0x1c0>
+81000d8c:	e843 5100 	strex	r1, r5, [r3]
+81000d90:	2900      	cmp	r1, #0
+81000d92:	d1f7      	bne.n	81000d84 <vitaYieldRelayCreate+0x1b0>
+81000d94:	f3bf 8f5b 	dmb	ish
+81000d98:	9807      	ldr	r0, [sp, #28]
+81000d9a:	f7ff fba1 	bl	810004e0 <release_owned>
+81000d9e:	e7d4      	b.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000da0:	9304      	str	r3, [sp, #16]
+81000da2:	f000 e886 	blx	81000eb0 <sceKernelGetThreadCurrentPriority>
+81000da6:	1e05      	subs	r5, r0, #0
+81000da8:	db1a      	blt.n	81000de0 <vitaYieldRelayCreate+0x20c>
+81000daa:	9b04      	ldr	r3, [sp, #16]
+81000dac:	695a      	ldr	r2, [r3, #20]
+81000dae:	4295      	cmp	r5, r2
+81000db0:	d12c      	bne.n	81000e0c <vitaYieldRelayCreate+0x238>
+81000db2:	4620      	mov	r0, r4
+81000db4:	9304      	str	r3, [sp, #16]
+81000db6:	f000 e8d4 	blx	81000f60 <sceKernelGetThreadCpuAffinityMask>
+81000dba:	9a07      	ldr	r2, [sp, #28]
+81000dbc:	1e05      	subs	r5, r0, #0
+81000dbe:	9b04      	ldr	r3, [sp, #16]
+81000dc0:	6890      	ldr	r0, [r2, #8]
+81000dc2:	db13      	blt.n	81000dec <vitaYieldRelayCreate+0x218>
+81000dc4:	699b      	ldr	r3, [r3, #24]
+81000dc6:	2101      	movs	r1, #1
+81000dc8:	429d      	cmp	r5, r3
+81000dca:	d113      	bne.n	81000df4 <vitaYieldRelayCreate+0x220>
+81000dcc:	f000 e8d8 	blx	81000f80 <sceKernelUnlockMutex>
+81000dd0:	4605      	mov	r5, r0
+81000dd2:	2800      	cmp	r0, #0
+81000dd4:	d1b9      	bne.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000dd6:	e7c5      	b.n	81000d64 <vitaYieldRelayCreate+0x190>
+81000dd8:	4618      	mov	r0, r3
+81000dda:	f7ff fb81 	bl	810004e0 <release_owned>
+81000dde:	e7b4      	b.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000de0:	9b07      	ldr	r3, [sp, #28]
+81000de2:	2101      	movs	r1, #1
+81000de4:	6898      	ldr	r0, [r3, #8]
+81000de6:	f000 e8cc 	blx	81000f80 <sceKernelUnlockMutex>
+81000dea:	e7ae      	b.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000dec:	2101      	movs	r1, #1
+81000dee:	f000 e8c8 	blx	81000f80 <sceKernelUnlockMutex>
+81000df2:	e7aa      	b.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000df4:	f000 e8c4 	blx	81000f80 <sceKernelUnlockMutex>
+81000df8:	f648 75fd 	movw	r5, #36861	@ 0x8ffd
+81000dfc:	f6cf 75ff 	movt	r5, #65535	@ 0xffff
+81000e00:	e7a3      	b.n	81000d4a <vitaYieldRelayCreate+0x176>
+81000e02:	f648 74fb 	movw	r4, #36859	@ 0x8ffb
+81000e06:	f6cf 74ff 	movt	r4, #65535	@ 0xffff
+81000e0a:	e7ac      	b.n	81000d66 <vitaYieldRelayCreate+0x192>
+81000e0c:	9b07      	ldr	r3, [sp, #28]
+81000e0e:	2101      	movs	r1, #1
+81000e10:	6898      	ldr	r0, [r3, #8]
+81000e12:	f000 e8b6 	blx	81000f80 <sceKernelUnlockMutex>
+81000e16:	e7ef      	b.n	81000df8 <vitaYieldRelayCreate+0x224>
+
+81000e18 <__sceKernelExitThread_from_thumb>:
+81000e18:	4778      	bx	pc
+81000e1a:	e7fd      	b.n	81000e18 <__sceKernelExitThread_from_thumb>
+81000e1c:	e59fc000 	ldr	ip, [pc]	@ 81000e24 <__sceKernelExitThread_from_thumb+0xc>
+81000e20:	e08cf00f 	add	pc, ip, pc
+81000e24:	00000168 	.word	0x00000168
+
+81000e28 <__sceKernelDelayThread_from_thumb>:
+81000e28:	4778      	bx	pc
+81000e2a:	e7fd      	b.n	81000e28 <__sceKernelDelayThread_from_thumb>
+81000e2c:	e59fc000 	ldr	ip, [pc]	@ 81000e34 <__sceKernelDelayThread_from_thumb+0xc>
+81000e30:	e08cf00f 	add	pc, ip, pc
+81000e34:	000000d8 	.word	0x000000d8
+
+81000e38 <__sceKernelExitDeleteThread_from_thumb>:
+81000e38:	4778      	bx	pc
+81000e3a:	e7fd      	b.n	81000e38 <__sceKernelExitDeleteThread_from_thumb>
+81000e3c:	e59fc000 	ldr	ip, [pc]	@ 81000e44 <__sceKernelExitDeleteThread_from_thumb+0xc>
+81000e40:	e08cf00f 	add	pc, ip, pc
+81000e44:	00000108 	.word	0x00000108
+
+Disassembly of section .vitalink.fstubs.taihen:
+
+81000e50 <taiHookFunctionImportForUser>:
+81000e50:	00000000 	.word	0x00000000
+81000e54:	203d1a28 	.word	0x203d1a28
+81000e58:	53636e5d 	.word	0x53636e5d
+81000e5c:	e320f000 	nop	{0}
+
+Disassembly of section .vitalink.fstubs.SceLibKernel:
+
+81000e60 <sceKernelCreateCond>:
+81000e60:	00000000 	.word	0x00000000
+81000e64:	cae9ace6 	.word	0xcae9ace6
+81000e68:	50572fda 	.word	0x50572fda
+81000e6c:	e320f000 	nop	{0}
+
+81000e70 <sceKernelCreateMutex>:
+81000e70:	00000000 	.word	0x00000000
+81000e74:	cae9ace6 	.word	0xcae9ace6
+81000e78:	ed53334a 	.word	0xed53334a
+81000e7c:	e320f000 	nop	{0}
+
+81000e80 <sceKernelCreateThread>:
+81000e80:	00000000 	.word	0x00000000
+81000e84:	cae9ace6 	.word	0xcae9ace6
+81000e88:	c5c11ee7 	.word	0xc5c11ee7
+81000e8c:	e320f000 	nop	{0}
+
+81000e90 <sceKernelGetMutexInfo>:
+81000e90:	00000000 	.word	0x00000000
+81000e94:	cae9ace6 	.word	0xcae9ace6
+81000e98:	9a6c43ca 	.word	0x9a6c43ca
+81000e9c:	e320f000 	nop	{0}
+
+81000ea0 <sceKernelGetTLSAddr>:
+81000ea0:	00000000 	.word	0x00000000
+81000ea4:	cae9ace6 	.word	0xcae9ace6
+81000ea8:	b295eb61 	.word	0xb295eb61
+81000eac:	e320f000 	nop	{0}
+
+81000eb0 <sceKernelGetThreadCurrentPriority>:
+81000eb0:	00000000 	.word	0x00000000
+81000eb4:	cae9ace6 	.word	0xcae9ace6
+81000eb8:	c53a9848 	.word	0xc53a9848
+81000ebc:	e320f000 	nop	{0}
+
+81000ec0 <sceKernelGetThreadId>:
+81000ec0:	00000000 	.word	0x00000000
+81000ec4:	cae9ace6 	.word	0xcae9ace6
+81000ec8:	0fb972f9 	.word	0x0fb972f9
+81000ecc:	e320f000 	nop	{0}
+
+81000ed0 <sceKernelLockMutex>:
+81000ed0:	00000000 	.word	0x00000000
+81000ed4:	cae9ace6 	.word	0xcae9ace6
+81000ed8:	1d8d7945 	.word	0x1d8d7945
+81000edc:	e320f000 	nop	{0}
+
+81000ee0 <sceKernelStartThread>:
+81000ee0:	00000000 	.word	0x00000000
+81000ee4:	cae9ace6 	.word	0xcae9ace6
+81000ee8:	f08de149 	.word	0xf08de149
+81000eec:	e320f000 	nop	{0}
+
+81000ef0 <sceKernelWaitCond>:
+81000ef0:	00000000 	.word	0x00000000
+81000ef4:	cae9ace6 	.word	0xcae9ace6
+81000ef8:	c88d44ad 	.word	0xc88d44ad
+81000efc:	e320f000 	nop	{0}
+
+81000f00 <sceKernelWaitThreadEnd>:
+81000f00:	00000000 	.word	0x00000000
+81000f04:	cae9ace6 	.word	0xcae9ace6
+81000f08:	ddb395a9 	.word	0xddb395a9
+81000f0c:	e320f000 	nop	{0}
+
+Disassembly of section .vitalink.fstubs.SceThreadmgr:
+
+81000f10 <sceKernelDelayThread>:
+81000f10:	00000000 	.word	0x00000000
+81000f14:	859a24b1 	.word	0x859a24b1
+81000f18:	4b675d05 	.word	0x4b675d05
+81000f1c:	e320f000 	nop	{0}
+
+81000f20 <sceKernelDeleteCond>:
+81000f20:	00000000 	.word	0x00000000
+81000f24:	859a24b1 	.word	0x859a24b1
+81000f28:	879e6ebd 	.word	0x879e6ebd
+81000f2c:	e320f000 	nop	{0}
+
+81000f30 <sceKernelDeleteMutex>:
+81000f30:	00000000 	.word	0x00000000
+81000f34:	859a24b1 	.word	0x859a24b1
+81000f38:	cb78710d 	.word	0xcb78710d
+81000f3c:	e320f000 	nop	{0}
+
+81000f40 <sceKernelDeleteThread>:
+81000f40:	00000000 	.word	0x00000000
+81000f44:	859a24b1 	.word	0x859a24b1
+81000f48:	1bbde3d9 	.word	0x1bbde3d9
+81000f4c:	e320f000 	nop	{0}
+
+81000f50 <sceKernelExitDeleteThread>:
+81000f50:	00000000 	.word	0x00000000
+81000f54:	859a24b1 	.word	0x859a24b1
+81000f58:	1d17decf 	.word	0x1d17decf
+81000f5c:	e320f000 	nop	{0}
+
+81000f60 <sceKernelGetThreadCpuAffinityMask>:
+81000f60:	00000000 	.word	0x00000000
+81000f64:	859a24b1 	.word	0x859a24b1
+81000f68:	f1ae5654 	.word	0xf1ae5654
+81000f6c:	e320f000 	nop	{0}
+
+81000f70 <sceKernelSignalCond>:
+81000f70:	00000000 	.word	0x00000000
+81000f74:	859a24b1 	.word	0x859a24b1
+81000f78:	6ed2e2dc 	.word	0x6ed2e2dc
+81000f7c:	e320f000 	nop	{0}
+
+81000f80 <sceKernelUnlockMutex>:
+81000f80:	00000000 	.word	0x00000000
+81000f84:	859a24b1 	.word	0x859a24b1
+81000f88:	1a372ec8 	.word	0x1a372ec8
+81000f8c:	e320f000 	nop	{0}
+
+Disassembly of section .vitalink.fstubs.SceThreadmgrCoredumpTime:
+
+81000f90 <sceKernelExitThread>:
+81000f90:	00000000 	.word	0x00000000
+81000f94:	5e8d0e22 	.word	0x5e8d0e22
+81000f98:	0c8a38e1 	.word	0x0c8a38e1
+81000f9c:	e320f000 	nop	{0}
+
+Disassembly of section .vitalink.fstubs.SceLibc:
+
+81000fa0 <calloc>:
+81000fa0:	00000000 	.word	0x00000000
+81000fa4:	be43bb07 	.word	0xbe43bb07
+81000fa8:	e7ec3d0b 	.word	0xe7ec3d0b
+81000fac:	e320f000 	nop	{0}
+
+81000fb0 <free>:
+81000fb0:	00000000 	.word	0x00000000
+81000fb4:	be43bb07 	.word	0xbe43bb07
+81000fb8:	5b9bb802 	.word	0x5b9bb802
+81000fbc:	e320f000 	nop	{0}
+
+81000fc0 <memset>:
+81000fc0:	00000000 	.word	0x00000000
+81000fc4:	be43bb07 	.word	0xbe43bb07
+81000fc8:	6dc1f0d8 	.word	0x6dc1f0d8
+81000fcc:	e320f000 	nop	{0}

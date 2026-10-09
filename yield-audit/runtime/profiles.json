@@ -1,0 +1,1334 @@
+[
+  {
+    "name": "thread360",
+    "id": 864,
+    "kind": "switch",
+    "firmware": "3.60",
+    "path": "/Volumes/data/Downloads/vitadump 3.60 KERNEL/SceKernelThreadMgr.enriched.elf",
+    "switch": 45868,
+    "selector": 42644,
+    "cpu_id": 192708,
+    "guard": 11444228,
+    "elf_sha256": "f3e6e43b29faae22e2dc156caecc02b7d54838ae6537a36c524f4b33fa6655d5",
+    "text_address": 12189696,
+    "text_size": 229284,
+    "data_address": 11018240,
+    "data_size": 4712,
+    "regions": [
+      {
+        "label": "pending",
+        "offset": 5500,
+        "size": 40,
+        "sha256": "796ccdc050a2254fbc3c65a4697126dcbb5c076bc58fbacff706e97c3ed3a905",
+        "pairs": []
+      },
+      {
+        "label": "tail",
+        "offset": 5540,
+        "size": 320,
+        "sha256": "5b0f36039a7439ea72ca26137df781e4f3db73caf6dbc9b02a49d7d5a5dc3015",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 352
+          },
+          {
+            "low": 44,
+            "high": 48,
+            "segment": 0,
+            "encoding": 1,
+            "target": 200168
+          },
+          {
+            "low": 60,
+            "high": 68,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 180,
+            "high": 184,
+            "segment": 1,
+            "encoding": 1,
+            "target": 52
+          },
+          {
+            "low": 192,
+            "high": 200,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 222,
+            "high": 232,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205412
+          }
+        ]
+      },
+      {
+        "label": "drain",
+        "offset": 5860,
+        "size": 168,
+        "sha256": "e25827622fc23adf4a3fe21706f010d38fb631682ca491de18118d38cec1b882",
+        "pairs": []
+      },
+      {
+        "label": "head",
+        "offset": 6028,
+        "size": 320,
+        "sha256": "9d206c9e33fb27de2a3f4c56d92a23ef68041ee1859b016fb905188b55f9a5d6",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 192
+          },
+          {
+            "low": 44,
+            "high": 48,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205220
+          },
+          {
+            "low": 60,
+            "high": 68,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 180,
+            "high": 184,
+            "segment": 1,
+            "encoding": 1,
+            "target": 380
+          },
+          {
+            "low": 192,
+            "high": 200,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 222,
+            "high": 232,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205020
+          }
+        ]
+      },
+      {
+        "label": "global_remove",
+        "offset": 6348,
+        "size": 150,
+        "sha256": "28ad484c34c9709879c951820e28d88d51bfeb0bfa1042ee42267547b2330717",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 408
+          },
+          {
+            "low": 46,
+            "high": 50,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 64,
+            "high": 68,
+            "segment": 0,
+            "encoding": 1,
+            "target": 201596
+          },
+          {
+            "low": 90,
+            "high": 98,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "remove",
+        "offset": 6500,
+        "size": 194,
+        "sha256": "269be425912ca9f52df6fc7b348b5111b912cb85b28db4cbf1d8e5ea777d5e3c",
+        "pairs": [
+          {
+            "low": 36,
+            "high": 40,
+            "segment": 1,
+            "encoding": 1,
+            "target": 56
+          },
+          {
+            "low": 52,
+            "high": 56,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 66,
+            "high": 80,
+            "segment": 0,
+            "encoding": 1,
+            "target": 201192
+          },
+          {
+            "low": 102,
+            "high": 106,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "signal",
+        "offset": 41288,
+        "size": 116,
+        "sha256": "44e1fa8c4e87e4a47712298796422c404e9d49d7b5b1ce3ee26e89ea12923395",
+        "pairs": [
+          {
+            "low": 2,
+            "high": 6,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 30,
+            "high": 34,
+            "segment": 1,
+            "encoding": 1,
+            "target": 12
+          },
+          {
+            "low": 72,
+            "high": 78,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205620
+          },
+          {
+            "low": 102,
+            "high": 108,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205596
+          }
+        ]
+      },
+      {
+        "label": "trace",
+        "offset": 42232,
+        "size": 76,
+        "sha256": "27a889a9f6a3340c29a75f3c3aed1b87c9615efc1ad87c436d344745adff5cc8",
+        "pairs": [
+          {
+            "low": 4,
+            "high": 12,
+            "segment": 1,
+            "encoding": 1,
+            "target": 12
+          }
+        ]
+      },
+      {
+        "label": "selector",
+        "offset": 42644,
+        "size": 778,
+        "sha256": "7a21d34aa7a754dc091062e0004f3aa928cd425573aac7eab0575924672410c8",
+        "pairs": [
+          {
+            "low": 60,
+            "high": 64,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "account",
+        "offset": 45724,
+        "size": 142,
+        "sha256": "13f2d677ca7d48914cd388b36602721da7185f0e67454337f367fb0aa9125ea5",
+        "pairs": [
+          {
+            "low": 14,
+            "high": 18,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4596
+          },
+          {
+            "low": 26,
+            "high": 30,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206052
+          },
+          {
+            "low": 36,
+            "high": 40,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4592
+          },
+          {
+            "low": 50,
+            "high": 54,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206460
+          },
+          {
+            "low": 74,
+            "high": 78,
+            "segment": 1,
+            "encoding": 1,
+            "target": 8
+          },
+          {
+            "low": 88,
+            "high": 92,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4584
+          },
+          {
+            "low": 102,
+            "high": 106,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206172
+          }
+        ]
+      },
+      {
+        "label": "switch",
+        "offset": 45868,
+        "size": 1132,
+        "sha256": "04252f54048d9ace3a8d741ed7127ceaa69d8ce33bfa3a008ee8613fe3398138",
+        "pairs": [
+          {
+            "low": 120,
+            "high": 124,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 384,
+            "high": 388,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 442,
+            "high": 448,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205980
+          },
+          {
+            "low": 582,
+            "high": 586,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4624
+          },
+          {
+            "low": 594,
+            "high": 598,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206268
+          },
+          {
+            "low": 604,
+            "high": 608,
+            "segment": 1,
+            "encoding": 1,
+            "target": 16
+          },
+          {
+            "low": 620,
+            "high": 624,
+            "segment": 1,
+            "encoding": 1,
+            "target": 24
+          },
+          {
+            "low": 666,
+            "high": 670,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4564
+          },
+          {
+            "low": 678,
+            "high": 682,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206004
+          },
+          {
+            "low": 702,
+            "high": 706,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4620
+          },
+          {
+            "low": 718,
+            "high": 724,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206132
+          },
+          {
+            "low": 870,
+            "high": 876,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 882,
+            "high": 888,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205792
+          },
+          {
+            "low": 948,
+            "high": 954,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205768
+          },
+          {
+            "low": 982,
+            "high": 986,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4572
+          },
+          {
+            "low": 998,
+            "high": 1002,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206380
+          }
+        ]
+      },
+      {
+        "label": "user_stack_check",
+        "offset": 22464,
+        "size": 126,
+        "sha256": "6f4dbd37a9411299d07505f58584210a924fcbd0c681ccefdff944becb982ec3",
+        "pairs": [
+          {
+            "low": 2,
+            "high": 6,
+            "segment": 2,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      }
+    ],
+    "calls": [
+      {
+        "offset": 40,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5860
+      },
+      {
+        "offset": 76,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192804
+      },
+      {
+        "offset": 98,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192852
+      },
+      {
+        "offset": 132,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192484
+      },
+      {
+        "offset": 202,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 42232
+      },
+      {
+        "offset": 208,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 45724
+      },
+      {
+        "offset": 352,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5500
+      },
+      {
+        "offset": 360,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192852
+      },
+      {
+        "offset": 372,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 41288
+      },
+      {
+        "offset": 452,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193108
+      },
+      {
+        "offset": 466,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192804
+      },
+      {
+        "offset": 490,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192804
+      },
+      {
+        "offset": 502,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192852
+      },
+      {
+        "offset": 512,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192484
+      },
+      {
+        "offset": 552,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 42232
+      },
+      {
+        "offset": 746,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5860
+      },
+      {
+        "offset": 760,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 41288
+      },
+      {
+        "offset": 788,
+        "thumb": 1,
+        "replacement": 2,
+        "target": 6028
+      },
+      {
+        "offset": 842,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192852
+      },
+      {
+        "offset": 892,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193108
+      },
+      {
+        "offset": 908,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192820
+      },
+      {
+        "offset": 938,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 64112
+      },
+      {
+        "offset": 958,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193108
+      },
+      {
+        "offset": 964,
+        "thumb": 1,
+        "replacement": 1,
+        "target": 42644
+      },
+      {
+        "offset": 1010,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 22464
+      },
+      {
+        "offset": 1076,
+        "thumb": 1,
+        "replacement": 2,
+        "target": 6028
+      }
+    ]
+  },
+  {
+    "name": "thread365",
+    "id": 869,
+    "kind": "switch",
+    "firmware": "3.65",
+    "path": ".reverse-tmp/threadmgr-3.65-etype4.elf",
+    "switch": 46008,
+    "selector": 42784,
+    "cpu_id": 192848,
+    "guard": 0,
+    "elf_sha256": "8df01058ca5dde798fd8a08e1410b71abc7de27acb63baf71cace0b479486e08",
+    "text_address": 2164260864,
+    "text_size": 229412,
+    "data_address": 2164494336,
+    "data_size": 4712,
+    "regions": [
+      {
+        "label": "pending",
+        "offset": 5500,
+        "size": 40,
+        "sha256": "e33717fa57b862112fe96e2636b5cc161fcc9a503fd1c4224abacc611a748565",
+        "pairs": []
+      },
+      {
+        "label": "tail",
+        "offset": 5540,
+        "size": 320,
+        "sha256": "509fbb956d5dc77835d42abdb1078a57fbc8adcc63ea1c46985f8927e693ddd4",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 48
+          },
+          {
+            "low": 44,
+            "high": 48,
+            "segment": 0,
+            "encoding": 1,
+            "target": 204636
+          },
+          {
+            "low": 60,
+            "high": 68,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 180,
+            "high": 184,
+            "segment": 1,
+            "encoding": 1,
+            "target": 180
+          },
+          {
+            "low": 192,
+            "high": 200,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 222,
+            "high": 232,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205540
+          }
+        ]
+      },
+      {
+        "label": "drain",
+        "offset": 5860,
+        "size": 168,
+        "sha256": "c12acc94b96d5c68880aa3e2a897797423e197d0880134b496faf81eddf31a8b",
+        "pairs": []
+      },
+      {
+        "label": "head",
+        "offset": 6028,
+        "size": 320,
+        "sha256": "06572cbf6f7048852e4f5557f31ee8197a59dbed99d8badd51c91f4f46842ab0",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 244
+          },
+          {
+            "low": 44,
+            "high": 48,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205348
+          },
+          {
+            "low": 60,
+            "high": 68,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 180,
+            "high": 184,
+            "segment": 1,
+            "encoding": 1,
+            "target": 212
+          },
+          {
+            "low": 192,
+            "high": 200,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 222,
+            "high": 232,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205108
+          }
+        ]
+      },
+      {
+        "label": "global_remove",
+        "offset": 6348,
+        "size": 150,
+        "sha256": "28ad484c34c9709879c951820e28d88d51bfeb0bfa1042ee42267547b2330717",
+        "pairs": [
+          {
+            "low": 16,
+            "high": 20,
+            "segment": 1,
+            "encoding": 1,
+            "target": 248
+          },
+          {
+            "low": 46,
+            "high": 50,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 64,
+            "high": 68,
+            "segment": 0,
+            "encoding": 1,
+            "target": 201764
+          },
+          {
+            "low": 90,
+            "high": 98,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "remove",
+        "offset": 6500,
+        "size": 194,
+        "sha256": "9988c0d25720a922960aa5280fdc08be8bcb13a87cde2b3d3d12482526363431",
+        "pairs": [
+          {
+            "low": 36,
+            "high": 40,
+            "segment": 1,
+            "encoding": 1,
+            "target": 256
+          },
+          {
+            "low": 52,
+            "high": 56,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 66,
+            "high": 80,
+            "segment": 0,
+            "encoding": 1,
+            "target": 201588
+          },
+          {
+            "low": 102,
+            "high": 106,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "signal",
+        "offset": 41428,
+        "size": 116,
+        "sha256": "44e1fa8c4e87e4a47712298796422c404e9d49d7b5b1ce3ee26e89ea12923395",
+        "pairs": [
+          {
+            "low": 2,
+            "high": 6,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 30,
+            "high": 34,
+            "segment": 1,
+            "encoding": 1,
+            "target": 12
+          },
+          {
+            "low": 72,
+            "high": 78,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205724
+          },
+          {
+            "low": 102,
+            "high": 108,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205700
+          }
+        ]
+      },
+      {
+        "label": "trace",
+        "offset": 42372,
+        "size": 76,
+        "sha256": "27a889a9f6a3340c29a75f3c3aed1b87c9615efc1ad87c436d344745adff5cc8",
+        "pairs": [
+          {
+            "low": 4,
+            "high": 12,
+            "segment": 1,
+            "encoding": 1,
+            "target": 12
+          }
+        ]
+      },
+      {
+        "label": "selector",
+        "offset": 42784,
+        "size": 778,
+        "sha256": "95b90ac0f2a9a534894df7d751d1401e6e45d26de58145cc191f157e48e11ffb",
+        "pairs": [
+          {
+            "low": 60,
+            "high": 64,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      },
+      {
+        "label": "account",
+        "offset": 45864,
+        "size": 142,
+        "sha256": "13f2d677ca7d48914cd388b36602721da7185f0e67454337f367fb0aa9125ea5",
+        "pairs": [
+          {
+            "low": 14,
+            "high": 18,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4608
+          },
+          {
+            "low": 26,
+            "high": 30,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206148
+          },
+          {
+            "low": 36,
+            "high": 40,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4584
+          },
+          {
+            "low": 50,
+            "high": 54,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206428
+          },
+          {
+            "low": 74,
+            "high": 78,
+            "segment": 1,
+            "encoding": 1,
+            "target": 8
+          },
+          {
+            "low": 88,
+            "high": 92,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4588
+          },
+          {
+            "low": 102,
+            "high": 106,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206252
+          }
+        ]
+      },
+      {
+        "label": "switch",
+        "offset": 46008,
+        "size": 1132,
+        "sha256": "3dbb6ff540b86da03a6760fff94491f6c5c0c60ecd9fe2076c43f68c3e27426b",
+        "pairs": [
+          {
+            "low": 120,
+            "high": 124,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 384,
+            "high": 388,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 442,
+            "high": 448,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205956
+          },
+          {
+            "low": 582,
+            "high": 586,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4612
+          },
+          {
+            "low": 594,
+            "high": 598,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206332
+          },
+          {
+            "low": 604,
+            "high": 608,
+            "segment": 1,
+            "encoding": 1,
+            "target": 16
+          },
+          {
+            "low": 620,
+            "high": 624,
+            "segment": 1,
+            "encoding": 1,
+            "target": 24
+          },
+          {
+            "low": 666,
+            "high": 670,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4544
+          },
+          {
+            "low": 678,
+            "high": 682,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206068
+          },
+          {
+            "low": 702,
+            "high": 706,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4548
+          },
+          {
+            "low": 718,
+            "high": 724,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206108
+          },
+          {
+            "low": 870,
+            "high": 876,
+            "segment": 1,
+            "encoding": 1,
+            "target": 0
+          },
+          {
+            "low": 882,
+            "high": 888,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206228
+          },
+          {
+            "low": 948,
+            "high": 954,
+            "segment": 0,
+            "encoding": 1,
+            "target": 205872
+          },
+          {
+            "low": 982,
+            "high": 986,
+            "segment": 1,
+            "encoding": 1,
+            "target": 4616
+          },
+          {
+            "low": 998,
+            "high": 1002,
+            "segment": 0,
+            "encoding": 1,
+            "target": 206508
+          }
+        ]
+      },
+      {
+        "label": "user_stack_check",
+        "offset": 22568,
+        "size": 126,
+        "sha256": "151966f792fdb05643f5b8c6fa427d016e83460b833bc52472e353edc8d1dd5d",
+        "pairs": [
+          {
+            "low": 2,
+            "high": 6,
+            "segment": 2,
+            "encoding": 1,
+            "target": 0
+          }
+        ]
+      }
+    ],
+    "calls": [
+      {
+        "offset": 40,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5860
+      },
+      {
+        "offset": 76,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192960
+      },
+      {
+        "offset": 98,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193008
+      },
+      {
+        "offset": 132,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192624
+      },
+      {
+        "offset": 202,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 42372
+      },
+      {
+        "offset": 208,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 45864
+      },
+      {
+        "offset": 352,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5500
+      },
+      {
+        "offset": 360,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193008
+      },
+      {
+        "offset": 372,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 41428
+      },
+      {
+        "offset": 452,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193248
+      },
+      {
+        "offset": 466,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192960
+      },
+      {
+        "offset": 490,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192960
+      },
+      {
+        "offset": 502,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193008
+      },
+      {
+        "offset": 512,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192624
+      },
+      {
+        "offset": 552,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 42372
+      },
+      {
+        "offset": 746,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 5860
+      },
+      {
+        "offset": 760,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 41428
+      },
+      {
+        "offset": 788,
+        "thumb": 1,
+        "replacement": 2,
+        "target": 6028
+      },
+      {
+        "offset": 842,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193008
+      },
+      {
+        "offset": 892,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193248
+      },
+      {
+        "offset": 908,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 192976
+      },
+      {
+        "offset": 938,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 64252
+      },
+      {
+        "offset": 958,
+        "thumb": 0,
+        "replacement": 0,
+        "target": 193248
+      },
+      {
+        "offset": 964,
+        "thumb": 1,
+        "replacement": 1,
+        "target": 42784
+      },
+      {
+        "offset": 1010,
+        "thumb": 1,
+        "replacement": 0,
+        "target": 22568
+      },
+      {
+        "offset": 1076,
+        "thumb": 1,
+        "replacement": 2,
+        "target": 6028
+      }
+    ]
+  },
+  {
+    "name": "intr360",
+    "id": 864,
+    "kind": "context",
+    "path": "/Volumes/data/Downloads/vitadump 3.60 KERNEL/SceKernelIntrMgr.enriched.elf",
+    "save": 2328,
+    "restore": 2692,
+    "guard": 0,
+    "elf_sha256": "808e42d16fb07de23cb1f5c7fe0d8eee8b0b307820455d43cd8bd5276e326b51",
+    "text_address": 10698752,
+    "text_size": 12996,
+    "data_address": 11534336,
+    "data_size": 541432,
+    "regions": [
+      {
+        "label": "save",
+        "offset": 2328,
+        "size": 364,
+        "sha256": "8715bdb391fff0538fa81ecae096ad30f3baee0398b97f52ce987ac3e579db9f",
+        "pairs": [
+          {
+            "low": 336,
+            "high": 340,
+            "segment": 1,
+            "encoding": 2,
+            "target": 541392
+          }
+        ]
+      },
+      {
+        "label": "restore",
+        "offset": 2692,
+        "size": 856,
+        "sha256": "678637aae88a6c49117161639bd995d28080abfaddfb88891e5823e57989a1ba",
+        "pairs": [
+          {
+            "low": 20,
+            "high": 24,
+            "segment": 1,
+            "encoding": 2,
+            "target": 541392
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "intr365",
+    "id": 869,
+    "kind": "context",
+    "path": ".reverse-tmp/intrmgr-3.65-etype4.elf",
+    "save": 2328,
+    "restore": 2692,
+    "guard": 0,
+    "elf_sha256": "31ea874abc6b8702fa58a41cb80ab63893d5c52f5245bcbf3b9ade70b729b599",
+    "text_address": 2164260864,
+    "text_size": 13108,
+    "data_address": 2164277248,
+    "data_size": 541432,
+    "regions": [
+      {
+        "label": "save",
+        "offset": 2328,
+        "size": 364,
+        "sha256": "8715bdb391fff0538fa81ecae096ad30f3baee0398b97f52ce987ac3e579db9f",
+        "pairs": [
+          {
+            "low": 336,
+            "high": 340,
+            "segment": 1,
+            "encoding": 2,
+            "target": 541392
+          }
+        ]
+      },
+      {
+        "label": "restore",
+        "offset": 2692,
+        "size": 856,
+        "sha256": "c9ab4ad9185ecba1f91229f07c729dd081eff518cd1a6323700f9ad0e81e86a4",
+        "pairs": [
+          {
+            "low": 20,
+            "high": 24,
+            "segment": 1,
+            "encoding": 2,
+            "target": 541392
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Assertion failed: (import_calls == 3), function main, file plugin_lifetime_tests.c, line 110.

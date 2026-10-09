@@ -1,0 +1,29 @@
+{
+  "scope": "Mutation tests for completed-transition invariants, not in-flight snapshots.",
+  "results": [
+    {
+      "firmware": "3.60",
+      "mutations_detected": [
+        "foreign_cached_next",
+        "invalid_cached_next",
+        "ready_current",
+        "wrong_running_cpu",
+        "wrong_local_priority_bucket",
+        "wrong_global_priority_bucket"
+      ],
+      "status": "PASS"
+    },
+    {
+      "firmware": "3.65",
+      "mutations_detected": [
+        "foreign_cached_next",
+        "invalid_cached_next",
+        "ready_current",
+        "wrong_running_cpu",
+        "wrong_local_priority_bucket",
+        "wrong_global_priority_bucket"
+      ],
+      "status": "PASS"
+    }
+  ]
+}

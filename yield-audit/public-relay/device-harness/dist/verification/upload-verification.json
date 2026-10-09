@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-08 11:42:26 UTC",
+  "operation": "UPLOAD_ONLY",
+  "host": "192.168.1.146",
+  "service": "Vita Companion FTP",
+  "port": 1337,
+  "preferred_remote_path": "ux0:/0VPK/vita-yield-relay-device-test.vpk",
+  "legacy_remote_path": "ux0:/data/vita-yield-relay-device-test.vpk",
+  "local_path": "yield-audit/public-relay/device-harness/dist/vita-yield-relay-device-test.vpk",
+  "size_bytes": 56085,
+  "local_sha256": "d1491582f3d49e5a3c782102ca57805419dbd3928c24d8949cfafc60b6022a4d",
+  "preferred_remote_sha256": "d1491582f3d49e5a3c782102ca57805419dbd3928c24d8949cfafc60b6022a4d",
+  "legacy_remote_sha256": "d1491582f3d49e5a3c782102ca57805419dbd3928c24d8949cfafc60b6022a4d",
+  "preferred_remote_byte_for_byte_verification": "PASS",
+  "legacy_remote_byte_for_byte_verification": "PASS",
+  "installed": false,
+  "promoted": false,
+  "launched": false,
+  "command_port_used": false,
+  "future_vpk_upload_directory": "ux0:/0VPK/",
+  "future_installed_app_updates": "replace eboot.bin after initial installation when explicitly requested"
+}

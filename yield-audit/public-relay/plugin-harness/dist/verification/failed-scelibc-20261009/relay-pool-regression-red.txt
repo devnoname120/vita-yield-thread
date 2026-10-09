@@ -1,0 +1,1 @@
+Assertion failed: (vitaYieldRelayCreate(&third) == VYR_MEMORY && !third), function main, file relay_pool_tests.c, line 20.

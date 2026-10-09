@@ -1,0 +1,228 @@
+{
+  "scope": "Idealized fixed-priority/FIFO relay model; not firmware or SMP execution.",
+  "results": [
+    {
+      "priority": 1,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 1,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 1,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 1,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 64,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 64,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 64,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 64,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 127,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 127,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 127,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 127,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 128,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 128,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 128,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 128,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 160,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 160,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 160,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 160,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 224,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 224,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 224,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 224,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 251,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 251,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 251,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 251,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 252,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 252,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 252,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 252,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 254,
+      "owners": 1,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 254,
+      "owners": 2,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 254,
+      "owners": 3,
+      "rounds": 16,
+      "status": "PASS"
+    },
+    {
+      "priority": 254,
+      "owners": 8,
+      "rounds": 16,
+      "status": "PASS"
+    }
+  ],
+  "lower_priority_helper_counterexample": {
+    "trace": [
+      0
+    ],
+    "lower_ran": true,
+    "helpers": 0
+  }
+}

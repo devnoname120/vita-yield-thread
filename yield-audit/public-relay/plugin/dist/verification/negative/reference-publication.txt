@@ -1,0 +1,1 @@
+Assertion failed: (reference != 0), function vyrHostContinue, file plugin_lifetime_tests.c, line 56.

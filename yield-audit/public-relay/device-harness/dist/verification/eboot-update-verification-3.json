@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "timestamp_utc": "2026-10-08 21:18:28 UTC",
+  "operation": "INSTALLED_EBOOT_READBACK_VERIFICATION",
+  "host": "192.168.1.146",
+  "port": 1337,
+  "remote_path": "ux0:/app/VYRL00001/eboot.bin",
+  "local_path": "yield-audit/public-relay/device-harness/dist/vita-yield-relay-device-test.self",
+  "local_size_bytes": 59649,
+  "remote_size_bytes": 59649,
+  "local_sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c",
+  "remote_sha256": "724e428a81973e10fe0f3a5864e6d86d59eaa9f616b196b4a2d2672a7f86d95c",
+  "byte_for_byte_verification": "PASS"
+}
