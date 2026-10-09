@@ -11,6 +11,44 @@ PS Vita. It contains three distinct layers:
 The working implementation is user mode. The separate private kernel-switch
 prototype remains research code and is not a deployable SKPRX.
 
+## How to use
+
+### Link it into an application
+
+Add `yield-audit/public-relay/` to the application build and link the
+`vita-yield-relay` CMake target:
+
+```cmake
+add_subdirectory(path/to/vita-yield-thread/yield-audit/public-relay)
+target_link_libraries(your-app PRIVATE vita-yield-relay)
+```
+
+Call the one-shot frontend from a thread with a stable priority and exactly one
+user CPU in its affinity mask, then clean up before that thread exits:
+
+```c
+#include <vita_yield_thread.h>
+
+int result = vitaYieldThread();
+/* ...later, on the same thread... */
+vitaYieldThreadCleanup();
+```
+
+### Redirect `sceKernelDelayThread(1)` in an existing title
+
+Copy `yield-audit/public-relay/plugin/dist/vita-yield-thread.suprx` to
+`ur0:tai/`, add a title-specific taiHEN section, and reboot or reload the
+configuration:
+
+```text
+*TITLEID
+ur0:tai/vita-yield-thread.suprx
+```
+
+The SUPRX replaces only the main module's `sceKernelDelayThread(1)` calls;
+other delay values pass through to the original function. Use the hard-float or
+soft-float build matching the target application.
+
 ## Delivered components
 
 | Component | Path | Status |
